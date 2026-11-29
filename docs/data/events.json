@@ -2952,6 +2952,27 @@
     "origin": "labelled aggregator structured candidate — review source"
   },
   {
+    "title": "International Conference on Education, Business and Social Science ICONFEBSS on January 30, 2027 in Melbourne, Australia — abstract submission deadline",
+    "source_url": "https://conferenceindex.org/event/international-conference-on-education-business-and-social-science-iconfebss-2027-january-melbourne-au",
+    "start": "2027-01-08",
+    "end": "2027-01-08",
+    "location": "",
+    "kind": "논문 마감",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled official-page candidate — review source",
+    "evidence": "abstract submission deadline 8 January 2027"
+  },
+  {
     "title": "1월 2027.01.11~2027.01.13 제14회 NAPA 국제학술대회 개최 NAPA",
     "source_url": "https://www.bioin.or.kr/index.do",
     "start": "2027-01-11",
@@ -3590,6 +3611,26 @@
     "evidence": "2027-01-29 ~  01-29 | 11884 예정 제19회 대한암학회 동계 워크샵 대한암학회 2027-01-29 ~  01-29 2026-11-25 ~ 2027-01-15 가톨릭의대 성의회관 마리아홀"
   },
   {
+    "title": "International Conference on Education, Business and Social Science",
+    "source_url": "https://conferenceindex.org/event/international-conference-on-education-business-and-social-science-iconfebss-2027-january-melbourne-au",
+    "start": "2027-01-30",
+    "end": "2027-01-30",
+    "location": "Melbourne, Australia, Melbourne, Australia",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled aggregator structured candidate — review source"
+  },
+  {
     "title": "Superconducting Qubit Readout Workshop 2027 — Registration",
     "start": "2027-01-31",
     "end": "2027-01-31",
@@ -3754,6 +3795,48 @@
     "evidence": "February 04, 2027 | February 04, 2027 International Conference on Computational Intelligence and Software Engineering (ICCISE) - Guangzhou, China"
   },
   {
+    "title": "International Conference on Economics, Financial and Industrial Systems (ICEFIS)",
+    "source_url": "https://conferenceindex.org/event/international-conference-on-education-business-and-social-science-iconfebss-2027-january-melbourne-au",
+    "start": "2027-02-04",
+    "end": "2027-02-04",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "February 04, 2027 | February 04, 2027 International Conference on Economics, Financial and Industrial Systems (ICEFIS) - Melbourne, Australia"
+  },
+  {
+    "title": "International Conference on Innovation and Educational Transformation (ICIET)",
+    "source_url": "https://conferenceindex.org/event/international-conference-on-education-business-and-social-science-iconfebss-2027-january-melbourne-au",
+    "start": "2027-02-04",
+    "end": "2027-02-04",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "February 04, 2027 | February 04, 2027 International Conference on Innovation and Educational Transformation (ICIET) - Melbourne, Australia"
+  },
+  {
     "title": "International Conference on Machine Learning and Pattern Recognition (ICMLPR)",
     "source_url": "https://conferenceindex.org/event/international-conference-on-computer-science-and-mathematics-iccsm-2027-february-tokyo-jp",
     "start": "2027-02-04",
@@ -3773,6 +3856,27 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "February 04, 2027 | February 04, 2027 International Conference on Machine Learning and Pattern Recognition (ICMLPR) - Guangzhou, China"
+  },
+  {
+    "title": "International Conference on Mechanical and Materials Engineering (ICMME)",
+    "source_url": "https://conferenceindex.org/event/international-conference-on-education-business-and-social-science-iconfebss-2027-january-melbourne-au",
+    "start": "2027-02-04",
+    "end": "2027-02-04",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "February 04, 2027 | February 04, 2027 International Conference on Mechanical and Materials Engineering (ICMME) - Melbourne, Australia"
   },
   {
     "title": "International Conference on Wireless and Mobile Communication Systems (ICWMCS)",
@@ -4327,6 +4431,26 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "February 25, 2027 | February 25, 2027 International Conference on Computer Science and Mathematics (ICCSM) - Tokyo, Japan"
+  },
+  {
+    "title": "International Conference on Educational and Developmental Psychology",
+    "source_url": "https://conferenceindex.org/event/international-conference-on-educational-and-developmental-psychology-icedp-2027-february-tokyo-jp",
+    "start": "2027-02-25",
+    "end": "2027-02-26",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled aggregator structured candidate — review source"
   },
   {
     "title": "International Conference on Educational and Developmental Psychology (ICEDP)",
