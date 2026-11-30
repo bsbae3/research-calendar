@@ -839,6 +839,19 @@
     "origin": "labelled aggregator structured candidate — review source"
   },
   {
+    "title": "[취창업지원처] 2026 지역 청년 고용 활성화 포럼 개최 안내",
+    "source_url": "https://dankook.ac.kr/home",
+    "start": "2026-11-30",
+    "end": "2026-11-30",
+    "location": "",
+    "kind": "세미나",
+    "fields": [
+      "반도체 소자 및 공정"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-11-30 | 2026-11-30 [취창업지원처] 2026 지역 청년 고용 활성화 포럼 개최 안내"
+  },
+  {
     "title": "기술 NAMs를 위한 줄기세포 기반 3D 모델과 AI 플랫폼의 필요성, 활용 및 전망 한국분자·세포생물학회 2026-11-30",
     "source_url": "https://www.bioin.or.kr/index.do",
     "start": "2026-11-30",
@@ -1403,6 +1416,48 @@
     "evidence": "December 03, 2026 | December 03, 2026 International Conference on Obstetrics and Gynaecology (ICOG) - Auckland, New Zealand"
   },
   {
+    "title": "International Conference on Pharmacy and Pharmacology (ICPP)",
+    "source_url": "https://conferenceindex.org/event/international-conference-on-medicine-and-pharmacological-sciences-icmps-2027-march-istanbul-tr",
+    "start": "2026-12-03",
+    "end": "2026-12-03",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "December 03, 2026 | December 03, 2026 International Conference on Pharmacy and Pharmacology (ICPP) - Auckland, New Zealand"
+  },
+  {
+    "title": "International Conference on Psychiatry and Psychology (ICPP)",
+    "source_url": "https://conferenceindex.org/event/eaba-conference-science-community-impact-eaba-2027-october-bucharest-ro",
+    "start": "2026-12-03",
+    "end": "2026-12-03",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "December 03, 2026 | December 03, 2026 International Conference on Psychiatry and Psychology (ICPP) - Auckland, New Zealand"
+  },
+  {
     "title": "International Conference on Sustainable Economic Development (ICSED)",
     "source_url": "https://conferenceindex.org/event/international-conference-on-multidisciplinary-research-in-management-and-education-icmrme-2027-january-tokyo-jp",
     "start": "2026-12-03",
@@ -1601,6 +1656,27 @@
     "evidence": "2026-12-06 – 2026-12-12 |  2026-12-06 – 2026-12-12"
   },
   {
+    "title": "12월 2026.12.07~2026.12.07 [고용노동부]인사담당자 역량강화 실무교육 개최(12.7) Korn Ferry, 나킴컨설팅",
+    "source_url": "https://www.bioin.or.kr/index.do",
+    "start": "2026-12-07",
+    "end": "2026-12-07",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026.12.07~2026.12.07 | 12월 2026.12.07~2026.12.07 [고용노동부]인사담당자 역량강화 실무교육 개최(12.7) Korn Ferry, 나킴컨설팅"
+  },
+  {
     "title": "Gallium Nitride: The Next Silicon? &#8211; Nadine Collaert | SSCS December Technical Webinar",
     "source_url": "https://sscs.ieee.org/events/category/upcoming-events/",
     "start": "2026-12-07",
@@ -1632,6 +1708,27 @@
     ],
     "origin": "labelled official-page candidate — review source",
     "evidence": "Event dates 2026-12-07 – 2026-12-10"
+  },
+  {
+    "title": "[고용노동부]인사담당자 역량강화 실무교육 개최(12.7)",
+    "source_url": "https://www.bioin.or.kr/EventEdc.do?bid=semina",
+    "start": "2026-12-07",
+    "end": "2026-12-07",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-07 ~  12-07 | 11891 예정 [고용노동부]인사담당자 역량강화 실무교육 개최(12.7) Korn Ferry, 나킴컨설팅 2026-12-07 ~  12-07 비즈허브 서울센터 계단형강의장"
   },
   {
     "title": "12월 2026.12.08~2026.12.08 [무료] 전북 바이오 얼라이언스 해양바이오 기술세미나 (12/8) 전북테크노파크",
@@ -1869,6 +1966,27 @@
     "evidence": "December 09, 2026 | December 09, 2026 World Congress on Ecological Agriculture, Biodiversity & Public Health - Lisbon, Portugal"
   },
   {
+    "title": "12월 2026.12.10~2026.12.10 2026년 국가 R&D 연구자 대상 mRNA 백신 규제과학 전문교육(하반기) 가천대학교, 식품의약품안전처",
+    "source_url": "https://www.bioin.or.kr/index.do",
+    "start": "2026-12-10",
+    "end": "2026-12-10",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026.12.10~2026.12.10 | 12월 2026.12.10~2026.12.10 2026년 국가 R&D 연구자 대상 mRNA 백신 규제과학 전문교육(하반기) 가천대학교, 식품의약품안전처"
+  },
+  {
     "title": "12월 2026.12.10~2026.12.10 2026년 국가 R&D 연구자 대상 mRNA 백신 규제과학 전문교육(하반기) 가천대학교/식품의약품안전처",
     "source_url": "https://www.bioin.or.kr/index.do",
     "start": "2026-12-10",
@@ -2089,6 +2207,48 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "2026.12.11 | [행사/세미나]\n\t\t\t\tIUC 10주년 기념 국제학술대회 (2026.12.11） 11.24"
+  },
+  {
+    "title": "12월 2026.12.16~2026.12.16 2026 Waters Informatics Educational Seminar 워터스코리아",
+    "source_url": "https://www.bioin.or.kr/index.do",
+    "start": "2026-12-16",
+    "end": "2026-12-16",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026.12.16~2026.12.16 | 12월 2026.12.16~2026.12.16 2026 Waters Informatics Educational Seminar 워터스코리아"
+  },
+  {
+    "title": "2026 Waters Informatics Educational Seminar",
+    "source_url": "https://www.bioin.or.kr/EventEdc.do?bid=semina",
+    "start": "2026-12-16",
+    "end": "2026-12-16",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-16 ~  12-16 | 11890 예정 2026 Waters Informatics Educational Seminar 워터스코리아 2026-12-16 ~  12-16 이비스 앰버서더 수원 6층 리옹1"
   },
   {
     "title": "Bali – International Conference on Social Science & Humanities, 16-17 December 2026",
@@ -2577,6 +2737,27 @@
     "evidence": "December 24, 2026 | December 24, 2026 International Conference on Image and Pattern Recognition (ICIPR) - Istanbul, Turkey"
   },
   {
+    "title": "International Conference on Psychology and Behavioral Sciences (ICPBS)",
+    "source_url": "https://conferenceindex.org/event/eaba-conference-science-community-impact-eaba-2027-october-bucharest-ro",
+    "start": "2026-12-24",
+    "end": "2026-12-24",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "December 24, 2026 | December 24, 2026 International Conference on Psychology and Behavioral Sciences (ICPBS) - Istanbul, Turkey"
+  },
+  {
     "title": "International Conference on Robotics, Machine Learning and Artificial Intelligence (ICRMLAI)",
     "source_url": "https://conferenceindex.org/event/international-conference-on-intelligent-robotics-and-applications-icira-2027-january-singapore-sg",
     "start": "2026-12-24",
@@ -2843,6 +3024,27 @@
     "evidence": "December 30, 2026 | December 30, 2026 International Conference on Intelligent Systems (ICIS) - Vienna, Austria"
   },
   {
+    "title": "International Conference on Medicine and Pharmacological Sciences (ICMPS)",
+    "source_url": "https://conferenceindex.org/event/international-conference-on-medicine-and-pharmacological-sciences-icmps-2027-march-istanbul-tr",
+    "start": "2026-12-30",
+    "end": "2026-12-30",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "December 30, 2026 | December 30, 2026 International Conference on Medicine and Pharmacological Sciences (ICMPS) - Dubai, United Arab Emirates"
+  },
+  {
     "title": "International Conference on Pattern Recognition and Computer Vision (ICPRCV)",
     "source_url": "https://conferenceindex.org/event/international-conference-on-cognitive-wireless-networks-and-communications-iccwnc-2027-january-paris-fr",
     "start": "2026-12-30",
@@ -2862,6 +3064,27 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "December 30, 2026 | December 30, 2026 International Conference on Pattern Recognition and Computer Vision (ICPRCV) - Dubai, United Arab Emirates"
+  },
+  {
+    "title": "International Conference on Pharmacology and Pharmaceutical Medicine (ICPPM)",
+    "source_url": "https://conferenceindex.org/event/international-conference-on-medicine-and-pharmacological-sciences-icmps-2027-march-istanbul-tr",
+    "start": "2026-12-30",
+    "end": "2026-12-30",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "December 30, 2026 | December 30, 2026 International Conference on Pharmacology and Pharmaceutical Medicine (ICPPM) - Dubai, United Arab Emirates"
   },
   {
     "title": "International Conference on Power, Energy and Electrical Engineering (ICPEEE)",
@@ -3220,6 +3443,26 @@
     "origin": "structured feed"
   },
   {
+    "title": "Integrate MRI Into Drug Development to Strengthen Decision-Making",
+    "source_url": "https://conferenceindex.org/event/integrate-mri-into-drug-development-to-strengthen-decision-making-xtalks-2027-january-toronto-ca",
+    "start": "2027-01-20",
+    "end": "2027-01-20",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled aggregator structured candidate — review source"
+  },
+  {
     "title": "QIP 2027 — Registration closes",
     "start": "2027-01-20",
     "end": "2027-01-20",
@@ -3410,6 +3653,27 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "January 21, 2027 | January 21, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - London, United Kingdom"
+  },
+  {
+    "title": "International Conference on Medicine and Pharmacological Sciences (ICMPS)",
+    "source_url": "https://conferenceindex.org/event/international-conference-on-medicine-and-pharmacological-sciences-icmps-2027-march-istanbul-tr",
+    "start": "2027-01-21",
+    "end": "2027-01-21",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "January 21, 2027 | January 21, 2027 International Conference on Medicine and Pharmacological Sciences (ICMPS) - Mandalay, Myanmar"
   },
   {
     "title": "International Conference on Obstetrics and Gynaecology (ICOG)",
@@ -4557,6 +4821,27 @@
     "origin": "labelled aggregator structured candidate — review source"
   },
   {
+    "title": "International Conference on Pharmacy and Pharmacology (ICPP)",
+    "source_url": "https://conferenceindex.org/event/international-conference-on-medicine-and-pharmacological-sciences-icmps-2027-march-istanbul-tr",
+    "start": "2027-02-25",
+    "end": "2027-02-25",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "February 25, 2027 | February 25, 2027 International Conference on Pharmacy and Pharmacology (ICPP) - Paris, France"
+  },
+  {
     "title": "International Conference on Software Engineering and Technology (ICSET)",
     "source_url": "https://conferenceindex.org/event/international-conference-on-computer-science-and-mathematics-iccsm-2027-february-tokyo-jp",
     "start": "2027-02-25",
@@ -4694,6 +4979,27 @@
     "evidence": "March 11, 2027 | March 11, 2027 International Conference on Image and Pattern Recognition (ICIPR) - Miami, United States"
   },
   {
+    "title": "International Conference on Psychology and Behavioral Sciences (ICPBS)",
+    "source_url": "https://conferenceindex.org/event/eaba-conference-science-community-impact-eaba-2027-october-bucharest-ro",
+    "start": "2027-03-11",
+    "end": "2027-03-11",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "March 11, 2027 | March 11, 2027 International Conference on Psychology and Behavioral Sciences (ICPBS) - Miami, United States"
+  },
+  {
     "title": "International Conference on Systems and Software Engineering (ICSSE)",
     "source_url": "https://conferenceindex.org/event/international-conference-on-intelligent-information-and-engineering-systems-iciies-2027-january-london-gb",
     "start": "2027-03-11",
@@ -4785,6 +5091,67 @@
     ],
     "origin": "official page checked 2026-11-26",
     "fee": "무료"
+  },
+  {
+    "title": "International Conference on Medicine and Pharmacological Sciences",
+    "source_url": "https://conferenceindex.org/event/international-conference-on-medicine-and-pharmacological-sciences-icmps-2027-march-istanbul-tr",
+    "start": "2027-03-18",
+    "end": "2027-03-19",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled aggregator structured candidate — review source"
+  },
+  {
+    "title": "International Conference on Pharmacology and Pharmaceutical Medicine",
+    "source_url": "https://conferenceindex.org/event/international-conference-on-pharmacology-and-pharmaceutical-medicine-icppm-2027-march-istanbul-tr",
+    "start": "2027-03-18",
+    "end": "2027-03-19",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled aggregator structured candidate — review source"
+  },
+  {
+    "title": "International Conference on Pharmacology and Pharmaceutical Medicine (ICPPM)",
+    "source_url": "https://conferenceindex.org/event/international-conference-on-medicine-and-pharmacological-sciences-icmps-2027-march-istanbul-tr",
+    "start": "2027-03-18",
+    "end": "2027-03-18",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "March 18, 2027 | March 18, 2027 International Conference on Pharmacology and Pharmaceutical Medicine (ICPPM) - Istanbul, Turkey"
   },
   {
     "title": "IEEE IRPS 2027",
@@ -5151,6 +5518,27 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "April 08, 2027 | April 08, 2027 International Conference on Marketing, Product Management and Technology (ICMPMT) - Venice, Italy"
+  },
+  {
+    "title": "International Conference on Psychiatry and Psychology (ICPP)",
+    "source_url": "https://conferenceindex.org/event/eaba-conference-science-community-impact-eaba-2027-october-bucharest-ro",
+    "start": "2027-04-08",
+    "end": "2027-04-08",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "April 08, 2027 | April 08, 2027 International Conference on Psychiatry and Psychology (ICPP) - Lisbon, Portugal"
   },
   {
     "title": "DAC 2027 — Author registration",
@@ -5728,6 +6116,48 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "05-06 May 2027 | 5th Ho Chi Minh International Conference on Research in Life-Science & Healthcare, 05-06 May 2027 Ho Chi Minh, Vietnam online and in-person"
+  },
+  {
+    "title": "International Conference on Applied Physics (ICAP)",
+    "source_url": "https://conferenceindex.org/event/eaba-conference-science-community-impact-eaba-2027-october-bucharest-ro",
+    "start": "2027-05-06",
+    "end": "2027-05-06",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "May 06, 2027 | May 06, 2027 International Conference on Applied Physics (ICAP) - Bucharest, Romania"
+  },
+  {
+    "title": "International Conference on Biological and Environmental Engineering (ICBEE)",
+    "source_url": "https://conferenceindex.org/event/eaba-conference-science-community-impact-eaba-2027-october-bucharest-ro",
+    "start": "2027-05-06",
+    "end": "2027-05-06",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "May 06, 2027 | May 06, 2027 International Conference on Biological and Environmental Engineering (ICBEE) - Bucharest, Romania"
   },
   {
     "title": "ALD/ALE 2027 — Early registration",
@@ -6439,6 +6869,26 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "September 27, 2027 |  June – September 27, 2027"
+  },
+  {
+    "title": "EABA Conference: Science · Community · Impact",
+    "source_url": "https://conferenceindex.org/event/eaba-conference-science-community-impact-eaba-2027-october-bucharest-ro",
+    "start": "2027-10-08",
+    "end": "2027-10-09",
+    "location": "Bucharest, Romania, Bucharest, Romania",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled aggregator structured candidate — review source"
   },
   {
     "title": "IEEE Quantum Week 2027",
