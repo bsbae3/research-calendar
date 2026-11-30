@@ -839,6 +839,48 @@
     "origin": "labelled aggregator structured candidate — review source"
   },
   {
+    "title": "기술 NAMs를 위한 줄기세포 기반 3D 모델과 AI 플랫폼의 필요성, 활용 및 전망 한국분자·세포생물학회 2026-11-30",
+    "source_url": "https://www.bioin.or.kr/index.do",
+    "start": "2026-11-30",
+    "end": "2026-11-30",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-11-30 | 기술 NAMs를 위한 줄기세포 기반 3D 모델과 AI 플랫폼의 필요성, 활용 및 전망 한국분자·세포생물학회 2026-11-30"
+  },
+  {
+    "title": "식약처, 체외진단 인사이트 포럼 2026 개최 식품의약품안전처 2026-11-30",
+    "source_url": "https://www.bioin.or.kr/index.do",
+    "start": "2026-11-30",
+    "end": "2026-11-30",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-11-30 | 식약처, 체외진단 인사이트 포럼 2026 개최 식품의약품안전처 2026-11-30"
+  },
+  {
     "title": "IDEC — High-Speed Interface: Clock Generation Basics — 교육 신청 마감",
     "start": "2026-12-01",
     "end": "2026-12-01",
@@ -1590,6 +1632,27 @@
     ],
     "origin": "labelled official-page candidate — review source",
     "evidence": "Event dates 2026-12-07 – 2026-12-10"
+  },
+  {
+    "title": "12월 2026.12.08~2026.12.08 [무료] 전북 바이오 얼라이언스 해양바이오 기술세미나 (12/8) 전북테크노파크",
+    "source_url": "https://www.bioin.or.kr/index.do",
+    "start": "2026-12-08",
+    "end": "2026-12-08",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026.12.08~2026.12.08 | 12월 2026.12.08~2026.12.08 [무료] 전북 바이오 얼라이언스 해양바이오 기술세미나 (12/8) 전북테크노파크"
   },
   {
     "title": "AVS e-Talk: Molybdenum for Next-Generation Thin Film Deposition: Material Properties, Process Considerations, and Delivery Challenges",
@@ -5613,6 +5676,19 @@
     "evidence": "Registration Deadline: 1 May 2027"
   },
   {
+    "title": "251st ECS Meeting Key Deadlines — Early registration",
+    "source_url": "https://www.electrochem.org/251/deadlines",
+    "start": "2027-05-03",
+    "end": "2027-05-03",
+    "location": "",
+    "kind": "등록 마감",
+    "fields": [
+      "반도체 소자 및 공정"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "May 3, 2027 |  February–May 3, 2027"
+  },
+  {
     "title": "IEEE HOST 2027",
     "source_url": "https://calendar.vlsi.kr/events/host-2027/",
     "start": "2027-05-03",
@@ -6352,6 +6428,19 @@
     "evidence": "23-24 September 2027 | 23rd Osaka International Conference on Research in Life-Science and Healthcare, 23-24 September 2027 Osaka, Japan online and in-person"
   },
   {
+    "title": "252nd ECS Meeting planning deadlines — Early registration",
+    "source_url": "https://www.electrochem.org/252/deadlines",
+    "start": "2027-09-27",
+    "end": "2027-09-27",
+    "location": "",
+    "kind": "등록 마감",
+    "fields": [
+      "반도체 소자 및 공정"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "September 27, 2027 |  June – September 27, 2027"
+  },
+  {
     "title": "IEEE Quantum Week 2027",
     "start": "2027-10-10",
     "end": "2027-10-15",
@@ -6472,5 +6561,18 @@
       "소재 및 나노 기술"
     ],
     "origin": "legacy V3.1 import — review source"
+  },
+  {
+    "title": "253rd ECS Meeting Key Deadlines — Early registration",
+    "source_url": "https://www.electrochem.org/253/deadlines",
+    "start": "2028-04-24",
+    "end": "2028-04-24",
+    "location": "",
+    "kind": "등록 마감",
+    "fields": [
+      "반도체 소자 및 공정"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "April 24, 2028 |  February–April 24, 2028"
   }
 ]
