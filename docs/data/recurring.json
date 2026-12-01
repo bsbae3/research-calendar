@@ -198,5 +198,29 @@
     "field": "센서",
     "status": "예상 개최 월 · 공식 날짜 미확정",
     "location": ""
+  },
+  {
+    "title": "IDW 2029",
+    "month": "2029-12",
+    "source_url": "https://www.idw.or.jp/",
+    "field": "LCD / OLED / Display",
+    "status": "예상 개최 월 · 공식 날짜 미확정",
+    "location": ""
+  },
+  {
+    "title": "IEDM 2029",
+    "month": "2029-12",
+    "source_url": "https://ieee-iedm.org/",
+    "field": "반도체 소자 및 공정",
+    "status": "예상 개최 월 · 공식 날짜 미확정",
+    "location": ""
+  },
+  {
+    "title": "NeurIPS 2029",
+    "month": "2029-12",
+    "source_url": "https://neurips.cc/",
+    "field": "AI 반도체",
+    "status": "예상 개최 월 · 공식 날짜 미확정",
+    "location": ""
   }
 ]
