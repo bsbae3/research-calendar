@@ -1166,6 +1166,19 @@
     "evidence": "December 02, 2026 | December 02, 2026 International Conference on Big Data and Education (ICBDE) - Bangkok, Thailand"
   },
   {
+    "title": "[단국대학교평생교육원] 포토아트아카데미 제32기 수료 사진전 「첫 번째 시선」 전시안내",
+    "source_url": "https://dankook.ac.kr/home",
+    "start": "2026-12-02",
+    "end": "2026-12-02",
+    "location": "",
+    "kind": "세미나",
+    "fields": [
+      "반도체 소자 및 공정"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-02 | 2026-12-02 [단국대학교평생교육원] 포토아트아카데미 제32기 수료 사진전 「첫 번째 시선」 전시안내"
+  },
+  {
     "title": "International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME)",
     "source_url": "https://conferenceindex.org/event/international-conference-on-intelligent-unmanned-systems-icius-2027-march-rome-it",
     "start": "2026-12-03",
@@ -1185,6 +1198,27 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "December 03, 2026 | December 03, 2026 International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME) - Auckland, New Zealand"
+  },
+  {
+    "title": "International Conference on Anesthesiology and Critical Care Medicine (ICACCM)",
+    "source_url": "https://conferenceindex.org/event/space-biostasis-summit-sbs-2027-february-houston-us",
+    "start": "2026-12-03",
+    "end": "2026-12-03",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "December 03, 2026 | December 03, 2026 International Conference on Anesthesiology and Critical Care Medicine (ICACCM) - Auckland, New Zealand"
   },
   {
     "title": "International Conference on Applied Aerodynamics and Aeromechanics (ICAAA)",
@@ -1481,6 +1515,27 @@
     "evidence": "December 03, 2026 | December 03, 2026 International Conference on Migration, Development and Human Security (ICMDHS) - Tokyo, Japan"
   },
   {
+    "title": "International Conference on Neurology and Epidemiology (ICNE)",
+    "source_url": "https://conferenceindex.org/event/international-conference-on-anesthesiology-and-critical-care-medicine-icaccm-2027-april-london-gb",
+    "start": "2026-12-03",
+    "end": "2026-12-03",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "December 03, 2026 | December 03, 2026 International Conference on Neurology and Epidemiology (ICNE) - Auckland, New Zealand"
+  },
+  {
     "title": "International Conference on Obstetrics and Gynaecology (ICOG)",
     "source_url": "https://conferenceindex.org/event/pcos-nutrition-and-lifestyle-medicine-conference-pcos-2027-november-dubai-ae",
     "start": "2026-12-03",
@@ -1544,6 +1599,27 @@
     "evidence": "December 03, 2026 | December 03, 2026 International Conference on Psychiatry and Psychology (ICPP) - Auckland, New Zealand"
   },
   {
+    "title": "International Conference on Social Sciences, Arts and Humanities (ICSSAH)",
+    "source_url": "https://conferenceindex.org/event/international-academic-course-in-quranic-studies-quranic-2027-january-goshen-ca",
+    "start": "2026-12-03",
+    "end": "2026-12-03",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "December 03, 2026 | December 03, 2026 International Conference on Social Sciences, Arts and Humanities (ICSSAH) - Sydney, Australia"
+  },
+  {
     "title": "International Conference on Sustainable Economic Development (ICSED)",
     "source_url": "https://conferenceindex.org/event/international-conference-on-multidisciplinary-research-in-management-and-education-icmrme-2027-january-tokyo-jp",
     "start": "2026-12-03",
@@ -1563,6 +1639,27 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "December 03, 2026 | December 03, 2026 International Conference on Sustainable Economic Development (ICSED) - Tokyo, Japan"
+  },
+  {
+    "title": "International Conference on Theology and Religious Studies (ICTRS)",
+    "source_url": "https://conferenceindex.org/event/international-academic-course-in-quranic-studies-quranic-2027-january-goshen-ca",
+    "start": "2026-12-03",
+    "end": "2026-12-03",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "December 03, 2026 | December 03, 2026 International Conference on Theology and Religious Studies (ICTRS) - Auckland, New Zealand"
   },
   {
     "title": "SEMIEXPO Vietnam 2026",
@@ -1913,6 +2010,27 @@
     "evidence": "2026-12-08 | ⦁ [12.08] [AI Ready Lab] 실험 데이터 통합관리와 AI 기반 연구혁신 실무 활용 세미나 2026-12-08"
   },
   {
+    "title": "12월 2026.12.09~2026.12.09 「의약품 신속개발 지원 가이드라인 개발 사업」 워크숍 개최 알림 식품의약품안전평가원, 한국제약바이오협회",
+    "source_url": "https://www.bioin.or.kr/index.do",
+    "start": "2026-12-09",
+    "end": "2026-12-09",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026.12.09~2026.12.09 | 12월 2026.12.09~2026.12.09 「의약품 신속개발 지원 가이드라인 개발 사업」 워크숍 개최 알림 식품의약품안전평가원, 한국제약바이오협회"
+  },
+  {
     "title": "12월 2026.12.09~2026.12.09 제7회 나고야의정서 현안 대응 정책 세미나 개최 한국생명공학연구원 ABS연구지원센터",
     "source_url": "https://www.bioin.or.kr/index.do",
     "start": "2026-12-09",
@@ -2246,6 +2364,48 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "December 10, 2026 | December 10, 2026 International Conference on Educational and Developmental Psychology (ICEDP) - New York, United States"
+  },
+  {
+    "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
+    "source_url": "https://conferenceindex.org/event/international-conference-on-anesthesiology-and-critical-care-medicine-icaccm-2027-april-london-gb",
+    "start": "2026-12-10",
+    "end": "2026-12-10",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "December 10, 2026 | December 10, 2026 International Conference on Gender, Sex and Healthcare (ICGSH) - Goa, India"
+  },
+  {
+    "title": "International Conference on Management, Humanities and Social Sciences (ICMHSS)",
+    "source_url": "https://conferenceindex.org/event/international-academic-course-in-quranic-studies-quranic-2027-january-goshen-ca",
+    "start": "2026-12-10",
+    "end": "2026-12-10",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "December 10, 2026 | December 10, 2026 International Conference on Management, Humanities and Social Sciences (ICMHSS) - London, United Kingdom"
   },
   {
     "title": "International Conference on Mechatronics, Manufacturing and Industrial Engineering (ICMIE)",
@@ -2736,6 +2896,27 @@
     "evidence": "December 17, 2026 | December 17, 2026 International Conference on Energy Systems (ICES) - Cairo, Egypt"
   },
   {
+    "title": "International Conference on Islam and Democracy (ICID)",
+    "source_url": "https://conferenceindex.org/event/international-academic-course-in-quranic-studies-quranic-2027-january-goshen-ca",
+    "start": "2026-12-17",
+    "end": "2026-12-17",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "December 17, 2026 | December 17, 2026 International Conference on Islam and Democracy (ICID) - Vientiane, Laos"
+  },
+  {
     "title": "International Conference on Power and Energy Engineering (ICPEE)",
     "source_url": "https://conferenceindex.org/event/international-conference-on-power-and-energy-systems-engineering-icpese-2027-april-paris-fr",
     "start": "2026-12-17",
@@ -2884,6 +3065,27 @@
       "소재 및 나노 기술"
     ],
     "origin": "legacy V3.1 import — review source"
+  },
+  {
+    "title": "International Conference on Arabic Studies and Islamic Civilization (ICASIC)",
+    "source_url": "https://conferenceindex.org/event/international-academic-course-in-quranic-studies-quranic-2027-january-goshen-ca",
+    "start": "2026-12-24",
+    "end": "2026-12-24",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "December 24, 2026 | December 24, 2026 International Conference on Arabic Studies and Islamic Civilization (ICASIC) - Istanbul, Turkey"
   },
   {
     "title": "International Conference on Computer Science and Information Technology (ICCSIT)",
@@ -3236,6 +3438,27 @@
     "evidence": "December 30, 2026 | December 30, 2026 International Conference on Medicine and Pharmacological Sciences (ICMPS) - Dubai, United Arab Emirates"
   },
   {
+    "title": "International Conference on Nuclear Medicine and Biology (ICNMB)",
+    "source_url": "https://conferenceindex.org/event/international-conference-on-anesthesiology-and-critical-care-medicine-icaccm-2027-april-london-gb",
+    "start": "2026-12-30",
+    "end": "2026-12-30",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "December 30, 2026 | December 30, 2026 International Conference on Nuclear Medicine and Biology (ICNMB) - Vienna, Austria"
+  },
+  {
     "title": "International Conference on Pattern Recognition and Computer Vision (ICPRCV)",
     "source_url": "https://conferenceindex.org/event/international-conference-on-cognitive-wireless-networks-and-communications-iccwnc-2027-january-paris-fr",
     "start": "2026-12-30",
@@ -3377,6 +3600,26 @@
     "fee": "무료",
     "audience": "학부 졸업(예정)자",
     "delivery": "오프라인"
+  },
+  {
+    "title": "International Academic Course in Qur’anic Studies",
+    "source_url": "https://conferenceindex.org/event/international-academic-course-in-quranic-studies-quranic-2027-january-goshen-ca",
+    "start": "2027-01-04",
+    "end": "2027-01-22",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled aggregator structured candidate — review source"
   },
   {
     "title": "2027年1月5日 理研よこはまキャンパス 冬の見学会",
@@ -3546,6 +3789,27 @@
     "origin": "structured feed"
   },
   {
+    "title": "International Conference on Anthropology of Religion (ICAR)",
+    "source_url": "https://conferenceindex.org/event/international-academic-course-in-quranic-studies-quranic-2027-january-goshen-ca",
+    "start": "2027-01-14",
+    "end": "2027-01-14",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "January 14, 2027 | January 14, 2027 International Conference on Anthropology of Religion (ICAR) - Nicosia, Cyprus"
+  },
+  {
     "title": "International Conference on Computer Science and Information Technology",
     "source_url": "https://conferenceindex.org/event/international-conference-on-computer-science-and-information-technology-iccsit-2027-january-montevideo-uy",
     "start": "2027-01-14",
@@ -3608,6 +3872,27 @@
     "evidence": "January 14, 2027 | January 14, 2027 International Conference on Neural Networks and Engineering Applications (ICNNEA) - Montevideo, Uruguay"
   },
   {
+    "title": "International Conference on Neurology and Epidemiology (ICNE)",
+    "source_url": "https://conferenceindex.org/event/international-conference-on-anesthesiology-and-critical-care-medicine-icaccm-2027-april-london-gb",
+    "start": "2027-01-14",
+    "end": "2027-01-14",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "January 14, 2027 | January 14, 2027 International Conference on Neurology and Epidemiology (ICNE) - Rome, Italy"
+  },
+  {
     "title": "International Conference on Power, Energy and Electrical Engineering (ICPEEE)",
     "source_url": "https://conferenceindex.org/event/international-conference-on-power-and-energy-systems-engineering-icpese-2027-april-paris-fr",
     "start": "2027-01-14",
@@ -3627,6 +3912,19 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "January 14, 2027 | January 14, 2027 International Conference on Power, Energy and Electrical Engineering (ICPEEE) - Rome, Italy"
+  },
+  {
+    "title": "First Workshop on Programming Language Exploration into Rust PLRust 2027 — Submission Deadline",
+    "source_url": "https://2027.programmingconference.org/home/plrust-2027",
+    "start": "2027-01-15",
+    "end": "2027-01-15",
+    "location": "",
+    "kind": "논문 마감",
+    "fields": [
+      "양자컴퓨팅 / Quantum Computing"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "15 Jan 2027 |  Fri 15 Jan 2027 Author Notification"
   },
   {
     "title": "International Conference on Intelligent Signal and Image Processing",
@@ -3784,6 +4082,27 @@
     "evidence": "2027.01.21~2027.01.21 | 1월 2027.01.21~2027.01.21 제1회 한국뇌신경과학회 환경신경분과 학술대회 한국뇌신경과학회 환경신경분과"
   },
   {
+    "title": "International Conference on Anesthesiology and Critical Care Medicine (ICACCM)",
+    "source_url": "https://conferenceindex.org/event/space-biostasis-summit-sbs-2027-february-houston-us",
+    "start": "2027-01-21",
+    "end": "2027-01-21",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "January 21, 2027 | January 21, 2027 International Conference on Anesthesiology and Critical Care Medicine (ICACCM) - Amsterdam, Netherlands"
+  },
+  {
     "title": "International Conference on Business Administration, Management and Economics (ICBAME)",
     "source_url": "https://conferenceindex.org/event/balkan-ecommerce-summit-2027-april-sofia-bg",
     "start": "2027-01-21",
@@ -3929,6 +4248,27 @@
     "evidence": "January 21, 2027 | January 21, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - London, United Kingdom"
   },
   {
+    "title": "International Conference on Management, Humanities and Social Sciences (ICMHSS)",
+    "source_url": "https://conferenceindex.org/event/international-academic-course-in-quranic-studies-quranic-2027-january-goshen-ca",
+    "start": "2027-01-21",
+    "end": "2027-01-21",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "January 21, 2027 | January 21, 2027 International Conference on Management, Humanities and Social Sciences (ICMHSS) - London, United Kingdom"
+  },
+  {
     "title": "International Conference on Medicine and Pharmacological Sciences (ICMPS)",
     "source_url": "https://conferenceindex.org/event/international-conference-on-medicine-and-pharmacological-sciences-icmps-2027-march-istanbul-tr",
     "start": "2027-01-21",
@@ -3969,6 +4309,27 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "January 21, 2027 | January 21, 2027 International Conference on Obstetrics and Gynaecology (ICOG) - Amsterdam, Netherlands"
+  },
+  {
+    "title": "International Conference on Science, Society and Culture (ICSSC)",
+    "source_url": "https://conferenceindex.org/event/international-academic-course-in-quranic-studies-quranic-2027-january-goshen-ca",
+    "start": "2027-01-21",
+    "end": "2027-01-21",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "January 21, 2027 | January 21, 2027 International Conference on Science, Society and Culture (ICSSC) - Maldives, Maldives"
   },
   {
     "title": "ICEIC 2027",
@@ -4541,6 +4902,26 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "February 04, 2027 | February 04, 2027 International Conference on Wireless and Mobile Communication Systems (ICWMCS) - Guangzhou, China"
+  },
+  {
+    "title": "Space Biostasis Summit",
+    "source_url": "https://conferenceindex.org/event/space-biostasis-summit-sbs-2027-february-houston-us",
+    "start": "2027-02-09",
+    "end": "2027-02-10",
+    "location": "Houston, United States, Houston, United States",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled aggregator structured candidate — review source"
   },
   {
     "title": "IEEE ISSCC 2027",
@@ -5240,6 +5621,27 @@
     "origin": "labelled aggregator structured candidate — review source"
   },
   {
+    "title": "International Conference on Social Sciences, Arts and Humanities (ICSSAH)",
+    "source_url": "https://conferenceindex.org/event/international-academic-course-in-quranic-studies-quranic-2027-january-goshen-ca",
+    "start": "2027-03-04",
+    "end": "2027-03-04",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "March 04, 2027 | March 04, 2027 International Conference on Social Sciences, Arts and Humanities (ICSSAH) - Barcelona, Spain"
+  },
+  {
     "title": "RIKEN AGIS-BDR-R-CCS International Symposium “AI for Science”",
     "source_url": "https://www.riken.jp/pr/events/",
     "start": "2027-03-07",
@@ -5409,6 +5811,61 @@
     "fee": "무료"
   },
   {
+    "title": "The 11th International Workshop on Modern Language Runtimes, Ecosystems, and VMs MoreVMs 2027 — Submission Deadline",
+    "source_url": "https://2027.programmingconference.org/home/MoreVMs-2027",
+    "start": "2027-03-16",
+    "end": "2027-03-16",
+    "location": "",
+    "kind": "논문 마감",
+    "fields": [
+      "양자컴퓨팅 / Quantum Computing"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "16 Mar 2027 |  Fri 15 Jan 2027 Author Notification Tue 16 Mar 2027 Workshop"
+  },
+  {
+    "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
+    "source_url": "https://conferenceindex.org/event/international-conference-on-anesthesiology-and-critical-care-medicine-icaccm-2027-april-london-gb",
+    "start": "2027-03-18",
+    "end": "2027-03-18",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "March 18, 2027 | March 18, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Istanbul, Turkey"
+  },
+  {
+    "title": "International Conference on Islam and Democracy (ICID)",
+    "source_url": "https://conferenceindex.org/event/international-academic-course-in-quranic-studies-quranic-2027-january-goshen-ca",
+    "start": "2027-03-18",
+    "end": "2027-03-18",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "March 18, 2027 | March 18, 2027 International Conference on Islam and Democracy (ICID) - Istanbul, Turkey"
+  },
+  {
     "title": "International Conference on Medicine and Pharmacological Sciences",
     "source_url": "https://conferenceindex.org/event/international-conference-on-medicine-and-pharmacological-sciences-icmps-2027-march-istanbul-tr",
     "start": "2027-03-18",
@@ -5574,6 +6031,27 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "2027.03.25~2027.03.27 | 3월 2027.03.25~2027.03.27 대한피부연구학회 2027년 34차 Annual Meeting 개최 안내 대한피부연구학회 (Korean Society for Investigative Dermatology, KSID)"
+  },
+  {
+    "title": "International Conference on Theology and Religious Studies (ICTRS)",
+    "source_url": "https://conferenceindex.org/event/international-academic-course-in-quranic-studies-quranic-2027-january-goshen-ca",
+    "start": "2027-03-25",
+    "end": "2027-03-25",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "March 25, 2027 | March 25, 2027 International Conference on Theology and Religious Studies (ICTRS) - Tokyo, Japan"
   },
   {
     "title": "Melbourne International Conference on Research in Life-Science & Healthcare, 25-26 March 2027",
@@ -5814,6 +6292,27 @@
     "evidence": "April 08, 2027 | April 08, 2027 International Conference on Artificial Intelligence and Soft Computing (ICAISC) - Lisbon, Portugal"
   },
   {
+    "title": "International Conference on Arts, Humanities and Social Sciences (ICAHSS)",
+    "source_url": "https://conferenceindex.org/event/international-academic-course-in-quranic-studies-quranic-2027-january-goshen-ca",
+    "start": "2027-04-08",
+    "end": "2027-04-08",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "April 08, 2027 | April 08, 2027 International Conference on Arts, Humanities and Social Sciences (ICAHSS) - Lisbon, Portugal"
+  },
+  {
     "title": "International Conference on Broadband Communications, Networks, and Systems (ICBCNS)",
     "source_url": "https://conferenceindex.org/event/international-conference-on-intelligent-signal-processing-and-communication-systems-icispcs-2027-february-paris-fr",
     "start": "2027-04-08",
@@ -5833,6 +6332,27 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "April 08, 2027 | April 08, 2027 International Conference on Broadband Communications, Networks, and Systems (ICBCNS) - Venice, Italy"
+  },
+  {
+    "title": "International Conference on Communication, Arts and Human Sciences (ICCAHS)",
+    "source_url": "https://conferenceindex.org/event/international-academic-course-in-quranic-studies-quranic-2027-january-goshen-ca",
+    "start": "2027-04-08",
+    "end": "2027-04-08",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "April 08, 2027 | April 08, 2027 International Conference on Communication, Arts and Human Sciences (ICCAHS) - Cape Town, South Africa"
   },
   {
     "title": "International Conference on Marketing, Product Management and Technology (ICMPMT)",
@@ -6018,6 +6538,26 @@
     "evidence": "14-15 April 2027 | 14th Pure & Applied Sciences International Conference, 14-15 April 2027, Tokyo Tokyo, Japan online and in-person"
   },
   {
+    "title": "International Conference on Anesthesiology and Critical Care Medicine",
+    "source_url": "https://conferenceindex.org/event/international-conference-on-anesthesiology-and-critical-care-medicine-icaccm-2027-april-london-gb",
+    "start": "2027-04-15",
+    "end": "2027-04-16",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled aggregator structured candidate — review source"
+  },
+  {
     "title": "International Conference on Educational Sciences",
     "source_url": "https://conferenceindex.org/event/international-conference-on-educational-sciences-ices-2027-april-london-gb",
     "start": "2027-04-15",
@@ -6080,6 +6620,48 @@
     "evidence": "April 15, 2027 | April 15, 2027 International Conference on Electronics, Information and Communication Engineering (ICEICE) - Seoul, Republic of Korea"
   },
   {
+    "title": "International Conference on Humanities, Society and Culture (ICHSC)",
+    "source_url": "https://conferenceindex.org/event/international-academic-course-in-quranic-studies-quranic-2027-january-goshen-ca",
+    "start": "2027-04-15",
+    "end": "2027-04-15",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "April 15, 2027 | April 15, 2027 International Conference on Humanities, Society and Culture (ICHSC) - London, United Kingdom"
+  },
+  {
+    "title": "International Conference on Islamic Studies (ICIS)",
+    "source_url": "https://conferenceindex.org/event/international-academic-course-in-quranic-studies-quranic-2027-january-goshen-ca",
+    "start": "2027-04-15",
+    "end": "2027-04-15",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "April 15, 2027 | April 15, 2027 International Conference on Islamic Studies (ICIS) - London, United Kingdom"
+  },
+  {
     "title": "International Conference on Pattern Recognition and Computer Vision (ICPRCV)",
     "source_url": "https://conferenceindex.org/event/international-conference-on-cognitive-wireless-networks-and-communications-iccwnc-2027-january-paris-fr",
     "start": "2027-04-15",
@@ -6119,6 +6701,27 @@
       "Computer Science"
     ],
     "origin": "labelled aggregator structured candidate — review source"
+  },
+  {
+    "title": "International Conference on Social Science and Humanity (ICSSH)",
+    "source_url": "https://conferenceindex.org/event/international-academic-course-in-quranic-studies-quranic-2027-january-goshen-ca",
+    "start": "2027-04-15",
+    "end": "2027-04-15",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "April 15, 2027 | April 15, 2027 International Conference on Social Science and Humanity (ICSSH) - Seville, Spain"
   },
   {
     "title": "Balkan eCommerce Summit",
@@ -6188,6 +6791,27 @@
       "반도체 소자 및 공정"
     ],
     "origin": "legacy V3.1 import — review source"
+  },
+  {
+    "title": "International Conference on Arabic and Islamic Studies (ICAIS)",
+    "source_url": "https://conferenceindex.org/event/international-academic-course-in-quranic-studies-quranic-2027-january-goshen-ca",
+    "start": "2027-04-22",
+    "end": "2027-04-22",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "April 22, 2027 | April 22, 2027 International Conference on Arabic and Islamic Studies (ICAIS) - New York, United States"
   },
   {
     "title": "International Conference on Artificial Intelligence and Neural Networks (ICAINN)",
