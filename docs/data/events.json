@@ -2057,6 +2057,27 @@
     "origin": "structured feed"
   },
   {
+    "title": "NXP Technology Summit Taipei 2026",
+    "source_url": "https://calendar.vlsi.kr/en/events/nxp-technology-summit-taipei-2026/",
+    "start": "2026-12-08",
+    "end": "2026-12-08",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-08 |  2026-12-08"
+  },
+  {
     "title": "Pure & Applied Sciences International Conference, 08-09 December 2026, Kuala Lumpur",
     "source_url": "https://conferencealerts.com/topic-listing?topic=Architecture",
     "start": "2026-12-08",
@@ -2076,6 +2097,26 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "08-09 December 2026 | 8th Pure & Applied Sciences International Conference, 08-09 December 2026, Kuala Lumpur Kuala Lumpur, Malaysia online and in-person"
+  },
+  {
+    "title": "VMware Explore 2026 — Washington, D.C.",
+    "source_url": "https://calendar.vlsi.kr/en/events/broadcom-vmware-explore-washington-2026/",
+    "start": "2026-12-08",
+    "end": "2026-12-08",
+    "location": "Ronald Reagan Building and International Trade Center, Washington, D.C., US",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled aggregator structured candidate — review source"
   },
   {
     "title": "[12.08] [AI Ready Lab] 실험 데이터 통합관리와 AI 기반 연구혁신 실무 활용 세미나",

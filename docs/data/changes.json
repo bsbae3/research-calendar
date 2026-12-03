@@ -1,5 +1,143 @@
 [
   {
+    "title": "International Conference on Intelligent Signal Processing and Communication Systems (ICISPCS)",
+    "before": {
+      "title": "International Conference on Intelligent Signal Processing and Communication Systems (ICISPCS)",
+      "source_url": "https://conferenceindex.org/event/international-conference-on-cognitive-wireless-networks-and-communications-iccwnc-2027-january-paris-fr",
+      "start": "2027-05-13",
+      "end": "2027-05-13",
+      "location": "",
+      "kind": "학회",
+      "fields": [
+        "TFT / Oxide TFT",
+        "LCD / OLED / Display",
+        "반도체 소자 및 공정",
+        "TFT 집적회로",
+        "AI 반도체",
+        "Micro LED / AR / VR",
+        "소재 및 나노 기술",
+        "센서",
+        "Computer Science"
+      ],
+      "origin": "labelled multi-source candidate — review source",
+      "evidence": "May 13, 2027 | May 13, 2027 International Conference on Intelligent Signal Processing and Communication Systems (ICISPCS) - Amsterdam, Netherlands"
+    },
+    "after": {
+      "title": "International Conference on Intelligent Signal Processing and Communication Systems (ICISPCS)",
+      "source_url": "https://conferenceindex.org/event/international-conference-on-intelligent-signal-processing-and-communication-systems-icispcs-2027-february-paris-fr",
+      "start": "2027-02-18",
+      "end": "2027-02-18",
+      "location": "",
+      "kind": "학회",
+      "fields": [
+        "TFT / Oxide TFT",
+        "LCD / OLED / Display",
+        "반도체 소자 및 공정",
+        "TFT 집적회로",
+        "AI 반도체",
+        "Micro LED / AR / VR",
+        "소재 및 나노 기술",
+        "센서",
+        "Computer Science"
+      ],
+      "origin": "labelled multi-source candidate — review source",
+      "evidence": "February 18, 2027 | February 18, 2027 International Conference on Intelligent Signal Processing and Communication Systems (ICISPCS) - Bogota, Colombia"
+    },
+    "checked": "2026-12-03"
+  },
+  {
+    "title": "International Conference on Electronics, Information and Communication Engineering (ICEICE)",
+    "before": {
+      "title": "International Conference on Electronics, Information and Communication Engineering (ICEICE)",
+      "source_url": "https://conferenceindex.org/event/international-conference-on-intelligent-signal-processing-and-communication-systems-icispcs-2027-february-paris-fr",
+      "start": "2027-04-15",
+      "end": "2027-04-15",
+      "location": "",
+      "kind": "학회",
+      "fields": [
+        "TFT / Oxide TFT",
+        "LCD / OLED / Display",
+        "반도체 소자 및 공정",
+        "TFT 집적회로",
+        "AI 반도체",
+        "Micro LED / AR / VR",
+        "소재 및 나노 기술",
+        "센서",
+        "Computer Science"
+      ],
+      "origin": "labelled multi-source candidate — review source",
+      "evidence": "April 15, 2027 | April 15, 2027 International Conference on Electronics, Information and Communication Engineering (ICEICE) - Seoul, Republic of Korea"
+    },
+    "after": {
+      "title": "International Conference on Electronics, Information and Communication Engineering (ICEICE)",
+      "source_url": "https://conferenceindex.org/event/international-conference-on-intelligent-signal-processing-and-communication-systems-icispcs-2027-february-paris-fr",
+      "start": "2027-05-06",
+      "end": "2027-05-06",
+      "location": "",
+      "kind": "학회",
+      "fields": [
+        "TFT / Oxide TFT",
+        "LCD / OLED / Display",
+        "반도체 소자 및 공정",
+        "TFT 집적회로",
+        "AI 반도체",
+        "Micro LED / AR / VR",
+        "소재 및 나노 기술",
+        "센서",
+        "Computer Science"
+      ],
+      "origin": "labelled multi-source candidate — review source",
+      "evidence": "May 06, 2027 | May 06, 2027 International Conference on Electronics, Information and Communication Engineering (ICEICE) - Istanbul, Turkey"
+    },
+    "checked": "2026-12-03"
+  },
+  {
+    "title": "International Conference on Electronics, Information and Communication Engineering (ICEICE)",
+    "before": {
+      "title": "International Conference on Electronics, Information and Communication Engineering (ICEICE)",
+      "source_url": "https://conferenceindex.org/event/international-conference-on-intelligent-signal-processing-and-communication-systems-icispcs-2027-february-paris-fr",
+      "start": "2027-04-15",
+      "end": "2027-04-15",
+      "location": "",
+      "kind": "학회",
+      "fields": [
+        "TFT / Oxide TFT",
+        "LCD / OLED / Display",
+        "반도체 소자 및 공정",
+        "TFT 집적회로",
+        "AI 반도체",
+        "Micro LED / AR / VR",
+        "소재 및 나노 기술",
+        "센서",
+        "Computer Science"
+      ],
+      "origin": "labelled multi-source candidate — review source",
+      "evidence": "April 15, 2027 | April 15, 2027 International Conference on Electronics, Information and Communication Engineering (ICEICE) - Seoul, Republic of Korea"
+    },
+    "after": {
+      "title": "International Conference on Electronics, Information and Communication Engineering (ICEICE)",
+      "source_url": "https://conferenceindex.org/event/international-conference-on-intelligent-signal-processing-and-communication-systems-icispcs-2027-february-paris-fr",
+      "start": "2027-02-11",
+      "end": "2027-02-11",
+      "location": "",
+      "kind": "학회",
+      "fields": [
+        "TFT / Oxide TFT",
+        "LCD / OLED / Display",
+        "반도체 소자 및 공정",
+        "TFT 집적회로",
+        "AI 반도체",
+        "Micro LED / AR / VR",
+        "소재 및 나노 기술",
+        "센서",
+        "Computer Science"
+      ],
+      "origin": "labelled multi-source candidate — review source",
+      "evidence": "February 11, 2027 | February 11, 2027 International Conference on Electronics, Information and Communication Engineering (ICEICE) - London, United Kingdom"
+    },
+    "checked": "2026-12-03"
+  },
+  {
     "title": "International Conference on Electronics, Information and Communication Engineering (ICEICE)",
     "before": {
       "title": "International Conference on Electronics, Information and Communication Engineering (ICEICE)",
@@ -43,7 +181,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Electronics, Information and Communication Engineering (ICEICE) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Electronics, Information and Communication Engineering (ICEICE)",
@@ -89,7 +227,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 22, 2027 | April 22, 2027 International Conference on Electronics, Information and Communication Engineering (ICEICE) - Tokyo, Japan"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Communication and Information Technology and Engineering (ICCITE)",
@@ -135,7 +273,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 24, 2026 | December 24, 2026 International Conference on Communication and Information Technology and Engineering (ICCITE) - Barcelona, Spain"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Communication and Information Technology and Engineering (ICCITE)",
@@ -181,7 +319,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 30, 2026 | December 30, 2026 International Conference on Communication and Information Technology and Engineering (ICCITE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Communication and Information Technology and Engineering (ICCITE)",
@@ -227,7 +365,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Communication and Information Technology and Engineering (ICCITE) - Istanbul, Turkey"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Communication and Information Technology and Engineering (ICCITE)",
@@ -273,7 +411,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Communication and Information Technology and Engineering (ICCITE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Communication and Information Technology and Engineering (ICCITE)",
@@ -319,7 +457,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 04, 2027 | March 04, 2027 International Conference on Communication and Information Technology and Engineering (ICCITE) - Barcelona, Spain"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Communication and Information Technology and Engineering (ICCITE)",
@@ -365,7 +503,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 22, 2027 | April 22, 2027 International Conference on Communication and Information Technology and Engineering (ICCITE) - Tokyo, Japan"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Communication and Information Technology and Engineering (ICCITE)",
@@ -411,7 +549,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Communication and Information Technology and Engineering (ICCITE) - Tokyo, Japan"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Communication and Electronic Information Engineering (ICCEIE)",
@@ -457,7 +595,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Communication and Electronic Information Engineering (ICCEIE) - Istanbul, Turkey"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Communication and Electronic Information Engineering (ICCEIE)",
@@ -503,7 +641,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Communication and Electronic Information Engineering (ICCEIE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Communication and Electronic Information Engineering (ICCEIE)",
@@ -549,7 +687,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 22, 2027 | April 22, 2027 International Conference on Communication and Electronic Information Engineering (ICCEIE) - Tokyo, Japan"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Communication and Electronic Information Engineering (ICCEIE)",
@@ -595,7 +733,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 18, 2027 | March 18, 2027 International Conference on Communication and Electronic Information Engineering (ICCEIE) - Istanbul, Turkey"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Communication and Electronic Information Engineering (ICCEIE)",
@@ -641,7 +779,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Communication and Electronic Information Engineering (ICCEIE) - Tokyo, Japan"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Communication Systems, Networks and Digital Signal Processing (ICCSNDSP)",
@@ -687,7 +825,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Communication Systems, Networks and Digital Signal Processing (ICCSNDSP) - Istanbul, Turkey"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Communication Systems, Networks and Digital Signal Processing (ICCSNDSP)",
@@ -733,7 +871,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Communication Systems, Networks and Digital Signal Processing (ICCSNDSP) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Communication Systems, Networks and Digital Signal Processing (ICCSNDSP)",
@@ -779,7 +917,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Communication Systems, Networks and Digital Signal Processing (ICCSNDSP) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Communication Systems, Networks and Digital Signal Processing (ICCSNDSP)",
@@ -825,7 +963,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 22, 2027 | April 22, 2027 International Conference on Communication Systems, Networks and Digital Signal Processing (ICCSNDSP) - Tokyo, Japan"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Communication Systems, Networks and Digital Signal Processing (ICCSNDSP)",
@@ -871,7 +1009,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 18, 2027 | March 18, 2027 International Conference on Communication Systems, Networks and Digital Signal Processing (ICCSNDSP) - Istanbul, Turkey"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Communication Systems, Networks and Digital Signal Processing (ICCSNDSP)",
@@ -917,7 +1055,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Communication Systems, Networks and Digital Signal Processing (ICCSNDSP) - Tokyo, Japan"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Wireless and Mobile Communication Systems (ICWMCS)",
@@ -963,7 +1101,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 01, 2027 | April 01, 2027 International Conference on Wireless and Mobile Communication Systems (ICWMCS) - Cancún, Mexico"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Communications, Networking and Mobile Computing (ICCNMC)",
@@ -1009,7 +1147,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 30, 2026 | December 30, 2026 International Conference on Communications, Networking and Mobile Computing (ICCNMC) - Dubai, United Arab Emirates"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Communications, Networking and Mobile Computing (ICCNMC)",
@@ -1055,7 +1193,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 29, 2027 | April 29, 2027 International Conference on Communications, Networking and Mobile Computing (ICCNMC) - Jerusalem, Israel"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Communications, Networking and Mobile Computing (ICCNMC)",
@@ -1101,7 +1239,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 15, 2027 | April 15, 2027 International Conference on Communications, Networking and Mobile Computing (ICCNMC) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Communications, Networking and Mobile Computing (ICCNMC)",
@@ -1147,7 +1285,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 11, 2027 | March 11, 2027 International Conference on Communications, Networking and Mobile Computing (ICCNMC) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Communications, Networking and Mobile Computing (ICCNMC)",
@@ -1193,7 +1331,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Communications, Networking and Mobile Computing (ICCNMC) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Communications, Networking and Mobile Computing (ICCNMC)",
@@ -1239,7 +1377,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Communications, Networking and Mobile Computing (ICCNMC) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Communications, Networking and Mobile Computing (ICCNMC)",
@@ -1285,7 +1423,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Communications, Networking and Mobile Computing (ICCNMC) - Istanbul, Turkey"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Communications, Networking and Mobile Computing (ICCNMC)",
@@ -1331,7 +1469,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Communications, Networking and Mobile Computing (ICCNMC) - Rome, Italy"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Communications, Networking and Mobile Computing (ICCNMC)",
@@ -1377,7 +1515,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 18, 2027 | March 18, 2027 International Conference on Communications, Networking and Mobile Computing (ICCNMC) - Prague, Czechia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -1423,7 +1561,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -1469,7 +1607,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -1515,7 +1653,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -1561,7 +1699,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -1607,7 +1745,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME)",
@@ -1653,7 +1791,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 10, 2026 | December 10, 2026 International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME) - Kuala Lumpur, Malaysia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME)",
@@ -1699,7 +1837,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 17, 2026 | December 17, 2026 International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME) - Cairo, Egypt"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME)",
@@ -1745,7 +1883,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 24, 2026 | December 24, 2026 International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME) - Bangkok, Thailand"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME)",
@@ -1791,7 +1929,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 30, 2026 | December 30, 2026 International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME) - Vienna, Austria"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME)",
@@ -1837,7 +1975,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 11, 2027 | March 11, 2027 International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME) - Miami, United States"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME)",
@@ -1883,7 +2021,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME)",
@@ -1929,7 +2067,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME)",
@@ -1975,7 +2113,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 18, 2027 | March 18, 2027 International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME) - Prague, Czechia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME)",
@@ -2021,7 +2159,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME) - Istanbul, Turkey"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME)",
@@ -2067,7 +2205,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME)",
@@ -2113,7 +2251,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME) - Melbourne, Australia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME)",
@@ -2159,7 +2297,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME) - Sydney, Australia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME)",
@@ -2205,7 +2343,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 29, 2027 | April 29, 2027 International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME) - Jerusalem, Israel"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME)",
@@ -2251,7 +2389,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 15, 2027 | April 15, 2027 International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME)",
@@ -2297,7 +2435,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME)",
@@ -2343,7 +2481,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME)",
@@ -2389,7 +2527,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 14, 2027 | January 14, 2027 International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME) - Rome, Italy"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME)",
@@ -2435,7 +2573,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME) - Rome, Italy"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -2481,7 +2619,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -2527,7 +2665,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -2573,7 +2711,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -2619,7 +2757,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Anesthesiology and Critical Care Medicine",
@@ -2663,7 +2801,7 @@
       ],
       "origin": "labelled aggregator structured candidate — review source"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Nuclear Medicine and Biology (ICNMB)",
@@ -2709,7 +2847,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Nuclear Medicine and Biology (ICNMB) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Nuclear Medicine and Biology (ICNMB)",
@@ -2755,7 +2893,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Nuclear Medicine and Biology (ICNMB) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -2801,7 +2939,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 30, 2026 | December 30, 2026 International Conference on Gender, Sex and Healthcare (ICGSH) - Dubai, United Arab Emirates"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -2847,7 +2985,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Kuala Lumpur, Malaysia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -2893,7 +3031,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Buenos Aires, Argentina"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -2939,7 +3077,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -2985,7 +3123,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 10, 2026 | December 10, 2026 International Conference on Neurology and Epidemiology (ICNE) - Kuala Lumpur, Malaysia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -3031,7 +3169,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 17, 2026 | December 17, 2026 International Conference on Neurology and Epidemiology (ICNE) - Cairo, Egypt"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -3077,7 +3215,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 24, 2026 | December 24, 2026 International Conference on Neurology and Epidemiology (ICNE) - Bangkok, Thailand"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -3123,7 +3261,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 30, 2026 | December 30, 2026 International Conference on Neurology and Epidemiology (ICNE) - Vienna, Austria"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -3169,7 +3307,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 11, 2027 | March 11, 2027 International Conference on Neurology and Epidemiology (ICNE) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -3215,7 +3353,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Neurology and Epidemiology (ICNE) - Istanbul, Turkey"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -3261,7 +3399,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Neurology and Epidemiology (ICNE) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -3307,7 +3445,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 18, 2027 | March 18, 2027 International Conference on Neurology and Epidemiology (ICNE) - Dubai, United Arab Emirates"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -3353,7 +3491,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Neurology and Epidemiology (ICNE) - Istanbul, Turkey"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -3399,7 +3537,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Neurology and Epidemiology (ICNE) - Tokyo, Japan"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -3445,7 +3583,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Neurology and Epidemiology (ICNE) - Melbourne, Australia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -3491,7 +3629,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Neurology and Epidemiology (ICNE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -3537,7 +3675,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 15, 2027 | April 15, 2027 International Conference on Neurology and Epidemiology (ICNE) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -3583,7 +3721,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Neurology and Epidemiology (ICNE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -3629,7 +3767,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Neurology and Epidemiology (ICNE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -3675,7 +3813,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -3721,7 +3859,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -3767,7 +3905,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Mumbai, India"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -3813,7 +3951,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -3859,7 +3997,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Lisbon, Portugal"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -3905,7 +4043,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -3951,7 +4089,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Anesthesiology and Critical Care Medicine",
@@ -3995,7 +4133,7 @@
       ],
       "origin": "labelled aggregator structured candidate — review source"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Nuclear Medicine and Biology (ICNMB)",
@@ -4041,7 +4179,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Nuclear Medicine and Biology (ICNMB) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Nuclear Medicine and Biology (ICNMB)",
@@ -4087,7 +4225,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Nuclear Medicine and Biology (ICNMB) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -4133,7 +4271,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 30, 2026 | December 30, 2026 International Conference on Gender, Sex and Healthcare (ICGSH) - Dubai, United Arab Emirates"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -4179,7 +4317,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Kuala Lumpur, Malaysia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -4225,7 +4363,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Buenos Aires, Argentina"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -4271,7 +4409,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -4317,7 +4455,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 10, 2026 | December 10, 2026 International Conference on Neurology and Epidemiology (ICNE) - Kuala Lumpur, Malaysia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -4363,7 +4501,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 17, 2026 | December 17, 2026 International Conference on Neurology and Epidemiology (ICNE) - Cairo, Egypt"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -4409,7 +4547,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 24, 2026 | December 24, 2026 International Conference on Neurology and Epidemiology (ICNE) - Bangkok, Thailand"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -4455,7 +4593,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 30, 2026 | December 30, 2026 International Conference on Neurology and Epidemiology (ICNE) - Vienna, Austria"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -4501,7 +4639,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 11, 2027 | March 11, 2027 International Conference on Neurology and Epidemiology (ICNE) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -4547,7 +4685,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Neurology and Epidemiology (ICNE) - Istanbul, Turkey"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -4593,7 +4731,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Neurology and Epidemiology (ICNE) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -4639,7 +4777,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 18, 2027 | March 18, 2027 International Conference on Neurology and Epidemiology (ICNE) - Dubai, United Arab Emirates"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -4685,7 +4823,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Neurology and Epidemiology (ICNE) - Istanbul, Turkey"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -4731,7 +4869,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Neurology and Epidemiology (ICNE) - Tokyo, Japan"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -4777,7 +4915,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Neurology and Epidemiology (ICNE) - Melbourne, Australia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -4823,7 +4961,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Neurology and Epidemiology (ICNE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -4869,7 +5007,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 15, 2027 | April 15, 2027 International Conference on Neurology and Epidemiology (ICNE) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -4915,7 +5053,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Neurology and Epidemiology (ICNE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -4961,7 +5099,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Neurology and Epidemiology (ICNE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -5007,7 +5145,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -5053,7 +5191,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -5099,7 +5237,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Mumbai, India"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -5145,7 +5283,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -5191,7 +5329,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Lisbon, Portugal"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -5237,7 +5375,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -5283,7 +5421,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Anesthesiology and Critical Care Medicine",
@@ -5327,7 +5465,7 @@
       ],
       "origin": "labelled aggregator structured candidate — review source"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Nuclear Medicine and Biology (ICNMB)",
@@ -5373,7 +5511,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Nuclear Medicine and Biology (ICNMB) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Nuclear Medicine and Biology (ICNMB)",
@@ -5419,7 +5557,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Nuclear Medicine and Biology (ICNMB) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -5465,7 +5603,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 30, 2026 | December 30, 2026 International Conference on Gender, Sex and Healthcare (ICGSH) - Dubai, United Arab Emirates"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -5511,7 +5649,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Kuala Lumpur, Malaysia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -5557,7 +5695,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Buenos Aires, Argentina"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -5603,7 +5741,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -5649,7 +5787,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 10, 2026 | December 10, 2026 International Conference on Neurology and Epidemiology (ICNE) - Kuala Lumpur, Malaysia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -5695,7 +5833,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 17, 2026 | December 17, 2026 International Conference on Neurology and Epidemiology (ICNE) - Cairo, Egypt"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -5741,7 +5879,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 24, 2026 | December 24, 2026 International Conference on Neurology and Epidemiology (ICNE) - Bangkok, Thailand"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -5787,7 +5925,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 30, 2026 | December 30, 2026 International Conference on Neurology and Epidemiology (ICNE) - Vienna, Austria"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -5833,7 +5971,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 11, 2027 | March 11, 2027 International Conference on Neurology and Epidemiology (ICNE) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -5879,7 +6017,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Neurology and Epidemiology (ICNE) - Istanbul, Turkey"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -5925,7 +6063,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Neurology and Epidemiology (ICNE) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -5971,7 +6109,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 18, 2027 | March 18, 2027 International Conference on Neurology and Epidemiology (ICNE) - Dubai, United Arab Emirates"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -6017,7 +6155,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Neurology and Epidemiology (ICNE) - Istanbul, Turkey"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -6063,7 +6201,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Neurology and Epidemiology (ICNE) - Tokyo, Japan"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -6109,7 +6247,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Neurology and Epidemiology (ICNE) - Melbourne, Australia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -6155,7 +6293,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Neurology and Epidemiology (ICNE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -6201,7 +6339,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 15, 2027 | April 15, 2027 International Conference on Neurology and Epidemiology (ICNE) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -6247,7 +6385,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Neurology and Epidemiology (ICNE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -6293,7 +6431,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Neurology and Epidemiology (ICNE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -6339,7 +6477,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -6385,7 +6523,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -6431,7 +6569,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Mumbai, India"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -6477,7 +6615,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -6523,7 +6661,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Lisbon, Portugal"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -6569,7 +6707,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -6615,7 +6753,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Anesthesiology and Critical Care Medicine",
@@ -6659,7 +6797,7 @@
       ],
       "origin": "labelled aggregator structured candidate — review source"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Nuclear Medicine and Biology (ICNMB)",
@@ -6705,7 +6843,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Nuclear Medicine and Biology (ICNMB) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Nuclear Medicine and Biology (ICNMB)",
@@ -6751,7 +6889,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Nuclear Medicine and Biology (ICNMB) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -6797,7 +6935,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 30, 2026 | December 30, 2026 International Conference on Gender, Sex and Healthcare (ICGSH) - Dubai, United Arab Emirates"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -6843,7 +6981,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Kuala Lumpur, Malaysia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -6889,7 +7027,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Buenos Aires, Argentina"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -6935,7 +7073,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -6981,7 +7119,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 10, 2026 | December 10, 2026 International Conference on Neurology and Epidemiology (ICNE) - Kuala Lumpur, Malaysia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -7027,7 +7165,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 17, 2026 | December 17, 2026 International Conference on Neurology and Epidemiology (ICNE) - Cairo, Egypt"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -7073,7 +7211,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 24, 2026 | December 24, 2026 International Conference on Neurology and Epidemiology (ICNE) - Bangkok, Thailand"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -7119,7 +7257,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 30, 2026 | December 30, 2026 International Conference on Neurology and Epidemiology (ICNE) - Vienna, Austria"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -7165,7 +7303,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 11, 2027 | March 11, 2027 International Conference on Neurology and Epidemiology (ICNE) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -7211,7 +7349,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Neurology and Epidemiology (ICNE) - Istanbul, Turkey"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -7257,7 +7395,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Neurology and Epidemiology (ICNE) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -7303,7 +7441,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 18, 2027 | March 18, 2027 International Conference on Neurology and Epidemiology (ICNE) - Dubai, United Arab Emirates"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -7349,7 +7487,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Neurology and Epidemiology (ICNE) - Istanbul, Turkey"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -7395,7 +7533,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Neurology and Epidemiology (ICNE) - Tokyo, Japan"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -7441,7 +7579,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Neurology and Epidemiology (ICNE) - Melbourne, Australia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -7487,7 +7625,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Neurology and Epidemiology (ICNE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -7533,7 +7671,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 15, 2027 | April 15, 2027 International Conference on Neurology and Epidemiology (ICNE) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -7579,7 +7717,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Neurology and Epidemiology (ICNE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -7625,7 +7763,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Neurology and Epidemiology (ICNE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -7671,7 +7809,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -7717,7 +7855,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -7763,7 +7901,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Mumbai, India"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -7809,7 +7947,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -7855,7 +7993,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Lisbon, Portugal"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -7901,7 +8039,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -7947,7 +8085,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Anesthesiology and Critical Care Medicine",
@@ -7991,7 +8129,7 @@
       ],
       "origin": "labelled aggregator structured candidate — review source"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Nuclear Medicine and Biology (ICNMB)",
@@ -8037,7 +8175,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Nuclear Medicine and Biology (ICNMB) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Nuclear Medicine and Biology (ICNMB)",
@@ -8083,7 +8221,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Nuclear Medicine and Biology (ICNMB) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -8129,7 +8267,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 30, 2026 | December 30, 2026 International Conference on Gender, Sex and Healthcare (ICGSH) - Dubai, United Arab Emirates"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -8175,7 +8313,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Kuala Lumpur, Malaysia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -8221,7 +8359,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Buenos Aires, Argentina"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -8267,7 +8405,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -8313,7 +8451,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 10, 2026 | December 10, 2026 International Conference on Neurology and Epidemiology (ICNE) - Kuala Lumpur, Malaysia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -8359,7 +8497,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 17, 2026 | December 17, 2026 International Conference on Neurology and Epidemiology (ICNE) - Cairo, Egypt"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -8405,7 +8543,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 24, 2026 | December 24, 2026 International Conference on Neurology and Epidemiology (ICNE) - Bangkok, Thailand"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -8451,7 +8589,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 30, 2026 | December 30, 2026 International Conference on Neurology and Epidemiology (ICNE) - Vienna, Austria"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -8497,7 +8635,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 11, 2027 | March 11, 2027 International Conference on Neurology and Epidemiology (ICNE) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -8543,7 +8681,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Neurology and Epidemiology (ICNE) - Istanbul, Turkey"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -8589,7 +8727,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Neurology and Epidemiology (ICNE) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -8635,7 +8773,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 18, 2027 | March 18, 2027 International Conference on Neurology and Epidemiology (ICNE) - Dubai, United Arab Emirates"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -8681,7 +8819,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Neurology and Epidemiology (ICNE) - Istanbul, Turkey"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -8727,7 +8865,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Neurology and Epidemiology (ICNE) - Tokyo, Japan"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -8773,7 +8911,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Neurology and Epidemiology (ICNE) - Melbourne, Australia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -8819,7 +8957,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Neurology and Epidemiology (ICNE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -8865,7 +9003,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 15, 2027 | April 15, 2027 International Conference on Neurology and Epidemiology (ICNE) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -8911,7 +9049,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Neurology and Epidemiology (ICNE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -8957,7 +9095,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Neurology and Epidemiology (ICNE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -9003,7 +9141,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -9049,7 +9187,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -9095,7 +9233,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Mumbai, India"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -9141,7 +9279,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -9187,7 +9325,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Lisbon, Portugal"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -9233,7 +9371,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -9279,7 +9417,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Anesthesiology and Critical Care Medicine",
@@ -9323,7 +9461,7 @@
       ],
       "origin": "labelled aggregator structured candidate — review source"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Nuclear Medicine and Biology (ICNMB)",
@@ -9369,7 +9507,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Nuclear Medicine and Biology (ICNMB) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Nuclear Medicine and Biology (ICNMB)",
@@ -9415,7 +9553,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Nuclear Medicine and Biology (ICNMB) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -9461,7 +9599,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 30, 2026 | December 30, 2026 International Conference on Gender, Sex and Healthcare (ICGSH) - Dubai, United Arab Emirates"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -9507,7 +9645,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Kuala Lumpur, Malaysia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -9553,7 +9691,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Buenos Aires, Argentina"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -9599,7 +9737,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -9645,7 +9783,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 10, 2026 | December 10, 2026 International Conference on Neurology and Epidemiology (ICNE) - Kuala Lumpur, Malaysia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -9691,7 +9829,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 17, 2026 | December 17, 2026 International Conference on Neurology and Epidemiology (ICNE) - Cairo, Egypt"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -9737,7 +9875,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 24, 2026 | December 24, 2026 International Conference on Neurology and Epidemiology (ICNE) - Bangkok, Thailand"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -9783,7 +9921,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 30, 2026 | December 30, 2026 International Conference on Neurology and Epidemiology (ICNE) - Vienna, Austria"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -9829,7 +9967,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 11, 2027 | March 11, 2027 International Conference on Neurology and Epidemiology (ICNE) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -9875,7 +10013,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Neurology and Epidemiology (ICNE) - Istanbul, Turkey"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -9921,7 +10059,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Neurology and Epidemiology (ICNE) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -9967,7 +10105,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 18, 2027 | March 18, 2027 International Conference on Neurology and Epidemiology (ICNE) - Dubai, United Arab Emirates"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -10013,7 +10151,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Neurology and Epidemiology (ICNE) - Istanbul, Turkey"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -10059,7 +10197,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Neurology and Epidemiology (ICNE) - Tokyo, Japan"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -10105,7 +10243,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Neurology and Epidemiology (ICNE) - Melbourne, Australia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -10151,7 +10289,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Neurology and Epidemiology (ICNE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -10197,7 +10335,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 15, 2027 | April 15, 2027 International Conference on Neurology and Epidemiology (ICNE) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -10243,7 +10381,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Neurology and Epidemiology (ICNE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -10289,7 +10427,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Neurology and Epidemiology (ICNE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -10335,7 +10473,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -10381,7 +10519,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -10427,7 +10565,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Mumbai, India"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -10473,7 +10611,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -10519,7 +10657,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Lisbon, Portugal"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -10565,7 +10703,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -10611,7 +10749,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Anesthesiology and Critical Care Medicine",
@@ -10655,7 +10793,7 @@
       ],
       "origin": "labelled aggregator structured candidate — review source"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Nuclear Medicine and Biology (ICNMB)",
@@ -10701,7 +10839,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Nuclear Medicine and Biology (ICNMB) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Nuclear Medicine and Biology (ICNMB)",
@@ -10747,7 +10885,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Nuclear Medicine and Biology (ICNMB) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -10793,7 +10931,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 30, 2026 | December 30, 2026 International Conference on Gender, Sex and Healthcare (ICGSH) - Dubai, United Arab Emirates"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -10839,7 +10977,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Kuala Lumpur, Malaysia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -10885,7 +11023,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Buenos Aires, Argentina"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -10931,7 +11069,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -10977,7 +11115,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 10, 2026 | December 10, 2026 International Conference on Neurology and Epidemiology (ICNE) - Kuala Lumpur, Malaysia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -11023,7 +11161,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 17, 2026 | December 17, 2026 International Conference on Neurology and Epidemiology (ICNE) - Cairo, Egypt"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -11069,7 +11207,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 24, 2026 | December 24, 2026 International Conference on Neurology and Epidemiology (ICNE) - Bangkok, Thailand"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -11115,7 +11253,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 30, 2026 | December 30, 2026 International Conference on Neurology and Epidemiology (ICNE) - Vienna, Austria"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -11161,7 +11299,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 11, 2027 | March 11, 2027 International Conference on Neurology and Epidemiology (ICNE) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -11207,7 +11345,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Neurology and Epidemiology (ICNE) - Istanbul, Turkey"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -11253,7 +11391,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Neurology and Epidemiology (ICNE) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -11299,7 +11437,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 18, 2027 | March 18, 2027 International Conference on Neurology and Epidemiology (ICNE) - Dubai, United Arab Emirates"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -11345,7 +11483,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Neurology and Epidemiology (ICNE) - Istanbul, Turkey"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -11391,7 +11529,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Neurology and Epidemiology (ICNE) - Tokyo, Japan"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -11437,7 +11575,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Neurology and Epidemiology (ICNE) - Melbourne, Australia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -11483,7 +11621,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Neurology and Epidemiology (ICNE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -11529,7 +11667,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 15, 2027 | April 15, 2027 International Conference on Neurology and Epidemiology (ICNE) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -11575,7 +11713,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Neurology and Epidemiology (ICNE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -11621,7 +11759,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Neurology and Epidemiology (ICNE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -11667,7 +11805,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -11713,7 +11851,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -11759,7 +11897,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Mumbai, India"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -11805,7 +11943,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -11851,7 +11989,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Lisbon, Portugal"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -11897,7 +12035,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -11943,7 +12081,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Anesthesiology and Critical Care Medicine",
@@ -11987,7 +12125,7 @@
       ],
       "origin": "labelled aggregator structured candidate — review source"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Nuclear Medicine and Biology (ICNMB)",
@@ -12033,7 +12171,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Nuclear Medicine and Biology (ICNMB) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Nuclear Medicine and Biology (ICNMB)",
@@ -12079,7 +12217,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Nuclear Medicine and Biology (ICNMB) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -12125,7 +12263,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 30, 2026 | December 30, 2026 International Conference on Gender, Sex and Healthcare (ICGSH) - Dubai, United Arab Emirates"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -12171,7 +12309,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Kuala Lumpur, Malaysia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -12217,7 +12355,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Buenos Aires, Argentina"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -12263,7 +12401,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -12309,7 +12447,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 10, 2026 | December 10, 2026 International Conference on Neurology and Epidemiology (ICNE) - Kuala Lumpur, Malaysia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -12355,7 +12493,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 17, 2026 | December 17, 2026 International Conference on Neurology and Epidemiology (ICNE) - Cairo, Egypt"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -12401,7 +12539,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 24, 2026 | December 24, 2026 International Conference on Neurology and Epidemiology (ICNE) - Bangkok, Thailand"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -12447,7 +12585,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 30, 2026 | December 30, 2026 International Conference on Neurology and Epidemiology (ICNE) - Vienna, Austria"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -12493,7 +12631,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 11, 2027 | March 11, 2027 International Conference on Neurology and Epidemiology (ICNE) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -12539,7 +12677,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Neurology and Epidemiology (ICNE) - Istanbul, Turkey"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -12585,7 +12723,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Neurology and Epidemiology (ICNE) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -12631,7 +12769,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 18, 2027 | March 18, 2027 International Conference on Neurology and Epidemiology (ICNE) - Dubai, United Arab Emirates"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -12677,7 +12815,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Neurology and Epidemiology (ICNE) - Istanbul, Turkey"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -12723,7 +12861,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Neurology and Epidemiology (ICNE) - Tokyo, Japan"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -12769,7 +12907,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Neurology and Epidemiology (ICNE) - Melbourne, Australia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -12815,7 +12953,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Neurology and Epidemiology (ICNE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -12861,7 +12999,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 15, 2027 | April 15, 2027 International Conference on Neurology and Epidemiology (ICNE) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -12907,7 +13045,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Neurology and Epidemiology (ICNE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -12953,7 +13091,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Neurology and Epidemiology (ICNE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -12999,7 +13137,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -13045,7 +13183,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -13091,7 +13229,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Mumbai, India"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -13137,7 +13275,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -13183,7 +13321,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Lisbon, Portugal"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -13229,7 +13367,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -13275,7 +13413,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Anesthesiology and Critical Care Medicine",
@@ -13319,7 +13457,7 @@
       ],
       "origin": "labelled aggregator structured candidate — review source"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Nuclear Medicine and Biology (ICNMB)",
@@ -13365,7 +13503,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Nuclear Medicine and Biology (ICNMB) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Nuclear Medicine and Biology (ICNMB)",
@@ -13411,7 +13549,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Nuclear Medicine and Biology (ICNMB) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -13457,7 +13595,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 30, 2026 | December 30, 2026 International Conference on Gender, Sex and Healthcare (ICGSH) - Dubai, United Arab Emirates"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -13503,7 +13641,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Kuala Lumpur, Malaysia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -13549,7 +13687,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Buenos Aires, Argentina"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -13595,7 +13733,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -13641,7 +13779,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 10, 2026 | December 10, 2026 International Conference on Neurology and Epidemiology (ICNE) - Kuala Lumpur, Malaysia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -13687,7 +13825,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 17, 2026 | December 17, 2026 International Conference on Neurology and Epidemiology (ICNE) - Cairo, Egypt"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -13733,7 +13871,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 24, 2026 | December 24, 2026 International Conference on Neurology and Epidemiology (ICNE) - Bangkok, Thailand"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -13779,7 +13917,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 30, 2026 | December 30, 2026 International Conference on Neurology and Epidemiology (ICNE) - Vienna, Austria"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -13825,7 +13963,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 11, 2027 | March 11, 2027 International Conference on Neurology and Epidemiology (ICNE) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -13871,7 +14009,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Neurology and Epidemiology (ICNE) - Istanbul, Turkey"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -13917,7 +14055,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Neurology and Epidemiology (ICNE) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -13963,7 +14101,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 18, 2027 | March 18, 2027 International Conference on Neurology and Epidemiology (ICNE) - Dubai, United Arab Emirates"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -14009,7 +14147,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Neurology and Epidemiology (ICNE) - Istanbul, Turkey"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -14055,7 +14193,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Neurology and Epidemiology (ICNE) - Tokyo, Japan"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -14101,7 +14239,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Neurology and Epidemiology (ICNE) - Melbourne, Australia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -14147,7 +14285,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Neurology and Epidemiology (ICNE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -14193,7 +14331,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 15, 2027 | April 15, 2027 International Conference on Neurology and Epidemiology (ICNE) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -14239,7 +14377,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Neurology and Epidemiology (ICNE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -14285,7 +14423,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Neurology and Epidemiology (ICNE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -14331,7 +14469,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -14377,7 +14515,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -14423,7 +14561,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Mumbai, India"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -14469,7 +14607,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -14515,7 +14653,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Lisbon, Portugal"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -14561,7 +14699,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -14607,7 +14745,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Anesthesiology and Critical Care Medicine",
@@ -14651,7 +14789,7 @@
       ],
       "origin": "labelled aggregator structured candidate — review source"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Nuclear Medicine and Biology (ICNMB)",
@@ -14697,7 +14835,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Nuclear Medicine and Biology (ICNMB) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Nuclear Medicine and Biology (ICNMB)",
@@ -14743,7 +14881,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Nuclear Medicine and Biology (ICNMB) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -14789,7 +14927,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 30, 2026 | December 30, 2026 International Conference on Gender, Sex and Healthcare (ICGSH) - Dubai, United Arab Emirates"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -14835,7 +14973,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Kuala Lumpur, Malaysia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -14881,7 +15019,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Buenos Aires, Argentina"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -14927,7 +15065,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -14973,7 +15111,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 10, 2026 | December 10, 2026 International Conference on Neurology and Epidemiology (ICNE) - Kuala Lumpur, Malaysia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -15019,7 +15157,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 17, 2026 | December 17, 2026 International Conference on Neurology and Epidemiology (ICNE) - Cairo, Egypt"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -15065,7 +15203,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 24, 2026 | December 24, 2026 International Conference on Neurology and Epidemiology (ICNE) - Bangkok, Thailand"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -15111,7 +15249,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 30, 2026 | December 30, 2026 International Conference on Neurology and Epidemiology (ICNE) - Vienna, Austria"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -15157,7 +15295,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 11, 2027 | March 11, 2027 International Conference on Neurology and Epidemiology (ICNE) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -15203,7 +15341,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Neurology and Epidemiology (ICNE) - Istanbul, Turkey"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -15249,7 +15387,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Neurology and Epidemiology (ICNE) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -15295,7 +15433,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 18, 2027 | March 18, 2027 International Conference on Neurology and Epidemiology (ICNE) - Dubai, United Arab Emirates"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -15341,7 +15479,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Neurology and Epidemiology (ICNE) - Istanbul, Turkey"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -15387,7 +15525,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Neurology and Epidemiology (ICNE) - Tokyo, Japan"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -15433,7 +15571,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Neurology and Epidemiology (ICNE) - Melbourne, Australia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -15479,7 +15617,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Neurology and Epidemiology (ICNE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -15525,7 +15663,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 15, 2027 | April 15, 2027 International Conference on Neurology and Epidemiology (ICNE) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -15571,7 +15709,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Neurology and Epidemiology (ICNE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -15617,7 +15755,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Neurology and Epidemiology (ICNE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -15663,7 +15801,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -15709,7 +15847,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -15755,7 +15893,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Mumbai, India"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -15801,7 +15939,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -15847,7 +15985,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Lisbon, Portugal"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -15893,7 +16031,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -15939,7 +16077,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Anesthesiology and Critical Care Medicine",
@@ -15983,7 +16121,7 @@
       ],
       "origin": "labelled aggregator structured candidate — review source"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Nuclear Medicine and Biology (ICNMB)",
@@ -16029,7 +16167,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Nuclear Medicine and Biology (ICNMB) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Nuclear Medicine and Biology (ICNMB)",
@@ -16075,7 +16213,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Nuclear Medicine and Biology (ICNMB) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -16121,7 +16259,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 30, 2026 | December 30, 2026 International Conference on Gender, Sex and Healthcare (ICGSH) - Dubai, United Arab Emirates"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -16167,7 +16305,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Kuala Lumpur, Malaysia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -16213,7 +16351,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Buenos Aires, Argentina"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -16259,7 +16397,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -16305,7 +16443,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 10, 2026 | December 10, 2026 International Conference on Neurology and Epidemiology (ICNE) - Kuala Lumpur, Malaysia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -16351,7 +16489,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 17, 2026 | December 17, 2026 International Conference on Neurology and Epidemiology (ICNE) - Cairo, Egypt"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -16397,7 +16535,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 24, 2026 | December 24, 2026 International Conference on Neurology and Epidemiology (ICNE) - Bangkok, Thailand"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -16443,7 +16581,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 30, 2026 | December 30, 2026 International Conference on Neurology and Epidemiology (ICNE) - Vienna, Austria"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -16489,7 +16627,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 11, 2027 | March 11, 2027 International Conference on Neurology and Epidemiology (ICNE) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -16535,7 +16673,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Neurology and Epidemiology (ICNE) - Istanbul, Turkey"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -16581,7 +16719,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Neurology and Epidemiology (ICNE) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -16627,7 +16765,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 18, 2027 | March 18, 2027 International Conference on Neurology and Epidemiology (ICNE) - Dubai, United Arab Emirates"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -16673,7 +16811,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Neurology and Epidemiology (ICNE) - Istanbul, Turkey"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -16719,7 +16857,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Neurology and Epidemiology (ICNE) - Tokyo, Japan"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -16765,7 +16903,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Neurology and Epidemiology (ICNE) - Melbourne, Australia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -16811,7 +16949,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Neurology and Epidemiology (ICNE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -16857,7 +16995,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 15, 2027 | April 15, 2027 International Conference on Neurology and Epidemiology (ICNE) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -16903,7 +17041,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Neurology and Epidemiology (ICNE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -16949,7 +17087,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Neurology and Epidemiology (ICNE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -16995,7 +17133,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -17041,7 +17179,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -17087,7 +17225,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Mumbai, India"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -17133,7 +17271,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -17179,7 +17317,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Lisbon, Portugal"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -17225,7 +17363,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -17271,7 +17409,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Nuclear Medicine and Biology (ICNMB)",
@@ -17317,7 +17455,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Nuclear Medicine and Biology (ICNMB) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Nuclear Medicine and Biology (ICNMB)",
@@ -17363,7 +17501,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Nuclear Medicine and Biology (ICNMB) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -17409,7 +17547,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 30, 2026 | December 30, 2026 International Conference on Gender, Sex and Healthcare (ICGSH) - Dubai, United Arab Emirates"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -17455,7 +17593,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Kuala Lumpur, Malaysia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -17501,7 +17639,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Buenos Aires, Argentina"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
@@ -17547,7 +17685,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Gender, Sex and Healthcare (ICGSH) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -17593,7 +17731,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 10, 2026 | December 10, 2026 International Conference on Neurology and Epidemiology (ICNE) - Kuala Lumpur, Malaysia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -17639,7 +17777,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 17, 2026 | December 17, 2026 International Conference on Neurology and Epidemiology (ICNE) - Cairo, Egypt"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -17685,7 +17823,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 24, 2026 | December 24, 2026 International Conference on Neurology and Epidemiology (ICNE) - Bangkok, Thailand"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -17731,7 +17869,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 30, 2026 | December 30, 2026 International Conference on Neurology and Epidemiology (ICNE) - Vienna, Austria"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -17777,7 +17915,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 11, 2027 | March 11, 2027 International Conference on Neurology and Epidemiology (ICNE) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -17823,7 +17961,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Neurology and Epidemiology (ICNE) - Istanbul, Turkey"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -17869,7 +18007,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Neurology and Epidemiology (ICNE) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -17915,7 +18053,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 18, 2027 | March 18, 2027 International Conference on Neurology and Epidemiology (ICNE) - Dubai, United Arab Emirates"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -17961,7 +18099,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Neurology and Epidemiology (ICNE) - Istanbul, Turkey"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -18007,7 +18145,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Neurology and Epidemiology (ICNE) - Tokyo, Japan"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -18053,7 +18191,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Neurology and Epidemiology (ICNE) - Melbourne, Australia"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -18099,7 +18237,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Neurology and Epidemiology (ICNE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -18145,7 +18283,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 15, 2027 | April 15, 2027 International Conference on Neurology and Epidemiology (ICNE) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -18191,7 +18329,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Neurology and Epidemiology (ICNE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Neurology and Epidemiology (ICNE)",
@@ -18237,7 +18375,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Neurology and Epidemiology (ICNE) - Paris, France"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -18283,7 +18421,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - London, United Kingdom"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -18329,7 +18467,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Singapore, Singapore"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -18375,7 +18513,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Mumbai, India"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -18421,7 +18559,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -18467,7 +18605,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Lisbon, Portugal"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -18513,7 +18651,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -18559,67 +18697,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-02"
-  },
-  {
-    "title": "The 11th International Workshop on Modern Language Runtimes, Ecosystems, and VMs MoreVMs 2027 — Submission Deadline",
-    "before": {
-      "title": "The 11th International Workshop on Modern Language Runtimes, Ecosystems, and VMs MoreVMs 2027 — Submission Deadline",
-      "source_url": "https://2027.programmingconference.org/home/MoreVMs-2027",
-      "start": "2027-03-16",
-      "end": "2027-03-16",
-      "location": "",
-      "kind": "논문 마감",
-      "fields": [
-        "양자컴퓨팅 / Quantum Computing"
-      ],
-      "origin": "labelled multi-source candidate — review source",
-      "evidence": "16 Mar 2027 |  Fri 15 Jan 2027 Author Notification Tue 16 Mar 2027 Workshop"
-    },
-    "after": {
-      "title": "The 11th International Workshop on Modern Language Runtimes, Ecosystems, and VMs MoreVMs 2027 — Submission Deadline",
-      "source_url": "https://2027.programmingconference.org/home/MoreVMs-2027",
-      "start": "2027-01-15",
-      "end": "2027-01-15",
-      "location": "",
-      "kind": "논문 마감",
-      "fields": [
-        "양자컴퓨팅 / Quantum Computing"
-      ],
-      "origin": "labelled multi-source candidate — review source",
-      "evidence": "15 Jan 2027 |  Fri 15 Jan 2027 Author Notification Tue 16 Mar 2027 Workshop"
-    },
-    "checked": "2026-12-02"
-  },
-  {
-    "title": "First Workshop on Programming Language Exploration into Rust PLRust 2027 — submission deadline",
-    "before": {
-      "title": "First Workshop on Programming Language Exploration into Rust PLRust 2027 — Submission Deadline",
-      "source_url": "https://2027.programmingconference.org/home/plrust-2027",
-      "start": "2027-01-15",
-      "end": "2027-01-15",
-      "location": "",
-      "kind": "논문 마감",
-      "fields": [
-        "양자컴퓨팅 / Quantum Computing"
-      ],
-      "origin": "labelled multi-source candidate — review source",
-      "evidence": "15 Jan 2027 |  Fri 15 Jan 2027 Author Notification"
-    },
-    "after": {
-      "title": "First Workshop on Programming Language Exploration into Rust PLRust 2027 — submission deadline",
-      "source_url": "https://2027.programmingconference.org/home/plrust-2027",
-      "start": "2026-12-14",
-      "end": "2026-12-14",
-      "location": "",
-      "kind": "논문 마감",
-      "fields": [
-        "양자컴퓨팅 / Quantum Computing"
-      ],
-      "origin": "labelled multi-source candidate — review source",
-      "evidence": "December 14, 2026 |  is Monday, December 14, 2026 (AoE). Please don’t miss it!"
-    },
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   {
     "title": "2026 MRS Fall Meeting & Exhibit",
@@ -18650,51 +18728,6 @@
       "start": "2026-11-29",
       "end": "2026-12-04",
       "location": "Hynes Convention Center, Boston, MA, MA, US",
-      "kind": "학회",
-      "fields": [
-        "TFT / Oxide TFT",
-        "LCD / OLED / Display",
-        "반도체 소자 및 공정",
-        "TFT 집적회로",
-        "AI 반도체",
-        "Micro LED / AR / VR",
-        "소재 및 나노 기술",
-        "센서",
-        "Computer Science"
-      ],
-      "origin": "labelled aggregator structured candidate — review source"
-    },
-    "checked": "2026-12-03"
-  },
-  {
-    "title": "IEEE Asian Test Symposium 2026",
-    "before": {
-      "title": "IEEE Asian Test Symposium 2026",
-      "source_url": "https://calendar.vlsi.kr/en/events/ats-2026/",
-      "start": "2026-12-01",
-      "end": "2026-12-03",
-      "location": "",
-      "kind": "학회",
-      "fields": [
-        "TFT / Oxide TFT",
-        "LCD / OLED / Display",
-        "반도체 소자 및 공정",
-        "TFT 집적회로",
-        "AI 반도체",
-        "Micro LED / AR / VR",
-        "소재 및 나노 기술",
-        "센서",
-        "Computer Science"
-      ],
-      "origin": "labelled official-page candidate — review source",
-      "evidence": "Event dates 2026-12-01 – 2026-12-03"
-    },
-    "after": {
-      "title": "IEEE Asian Test Symposium 2026",
-      "source_url": "https://calendar.vlsi.kr/en/events/ats-2026/",
-      "start": "2026-12-01",
-      "end": "2026-12-03",
-      "location": "Hotel Nikko Kaohsiung, Kaohsiung, TW",
       "kind": "학회",
       "fields": [
         "TFT / Oxide TFT",
