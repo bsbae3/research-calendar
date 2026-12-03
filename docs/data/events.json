@@ -1724,6 +1724,61 @@
     "evidence": "December 03, 2026 | December 03, 2026 World Congress on Gynecology and Obstetrics (OBSRETRICS) - Dubai, United Arab Emirates"
   },
   {
+    "title": "[교수학습센터]2026학년도 2학기 대학원생을 위한 학습법 특강 - 국제 학술 발표를 위한 영어 프레젠테이션 스킬",
+    "source_url": "https://knu.ac.kr/wbbs/wbbs/bbs/btin/list.action?bbs_cde=1&menu_idx=67",
+    "start": "2026-12-03",
+    "end": "2026-12-03",
+    "location": "",
+    "kind": "세미나",
+    "fields": [
+      "반도체 소자 및 공정"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026/12/03 | 259 [교수학습센터]2026학년도 2학기 대학원생을 위한 학습법 특강 - 국제 학술 발표를 위한 영어 프레젠테이션 스킬 교수학습센터 2026/12/03 49"
+  },
+  {
+    "title": "‘의료 AI와 인간, 공존의 조건을 묻다’ 2026 ELSI 포럼 개최 보건복지부 2026-12-03",
+    "source_url": "https://www.bioin.or.kr/index.do",
+    "start": "2026-12-03",
+    "end": "2026-12-03",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-03 | ‘의료 AI와 인간, 공존의 조건을 묻다’ 2026 ELSI 포럼 개최 보건복지부 2026-12-03"
+  },
+  {
+    "title": "기술 통계물리학자의 렌즈로 들여다본 세포 분자 기반 생명정보의 오케스트라와 복잡계과학 한국분자·세포생물학회 2026-12-03",
+    "source_url": "https://www.bioin.or.kr/index.do",
+    "start": "2026-12-03",
+    "end": "2026-12-03",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-03 | 기술 통계물리학자의 렌즈로 들여다본 세포 분자 기반 생명정보의 오케스트라와 복잡계과학 한국분자·세포생물학회 2026-12-03"
+  },
+  {
     "title": "제11회 MicroLED Display Seminar",
     "source_url": "https://k-ids.or.kr/Conference/Conferencelist_new.asp?AC=0&B_CATE=",
     "start": "2026-12-03",
@@ -1735,6 +1790,19 @@
       "LCD / OLED / Display"
     ],
     "origin": "manual import"
+  },
+  {
+    "title": "충남형 공유대학 에너지융합전공 해외 산업·학술탐방(대만) 운영 용역",
+    "source_url": "https://dankook.ac.kr/home",
+    "start": "2026-12-03",
+    "end": "2026-12-03",
+    "location": "",
+    "kind": "세미나",
+    "fields": [
+      "반도체 소자 및 공정"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-03 | 2026-12-03 충남형 공유대학 에너지융합전공 해외 산업·학술탐방(대만) 운영 용역"
   },
   {
     "title": "IDEC — Analog IC 양산 설계 실무 (제목 일부) — 교육 신청 마감",
@@ -1893,6 +1961,27 @@
     "origin": "structured feed"
   },
   {
+    "title": "International Conference on Humanities, Education, Social Science and Teaching (AGRC-CHEST)",
+    "source_url": "https://conferenceindex.org/event/international-conference-on-human-computer-interaction-ichci-2027-january-bangkok-th",
+    "start": "2026-12-07",
+    "end": "2026-12-07",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "December 07, 2026 | December 07, 2026 International Conference on Humanities, Education, Social Science and Teaching (AGRC-CHEST) - Bangkok, Thailand"
+  },
+  {
     "title": "International Conference on Microelectronics 2026",
     "source_url": "https://calendar.vlsi.kr/en/events/icm-2026/",
     "start": "2026-12-07",
@@ -2010,6 +2099,27 @@
     "evidence": "2026-12-08 | ⦁ [12.08] [AI Ready Lab] 실험 데이터 통합관리와 AI 기반 연구혁신 실무 활용 세미나 2026-12-08"
   },
   {
+    "title": "12월 2026.12.09~2026.12.09 2026 미래융합포럼 개최 안내 한국연구재단, 한국과학기술연구원, 한국생산기술연구원, ACER 미래융합협의회",
+    "source_url": "https://www.bioin.or.kr/index.do",
+    "start": "2026-12-09",
+    "end": "2026-12-09",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026.12.09~2026.12.09 | 12월 2026.12.09~2026.12.09 2026 미래융합포럼 개최 안내 한국연구재단, 한국과학기술연구원, 한국생산기술연구원, ACER 미래융합협의회"
+  },
+  {
     "title": "12월 2026.12.09~2026.12.09 「의약품 신속개발 지원 가이드라인 개발 사업」 워크숍 개최 알림 식품의약품안전평가원, 한국제약바이오협회",
     "source_url": "https://www.bioin.or.kr/index.do",
     "start": "2026-12-09",
@@ -2050,6 +2160,27 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "2026.12.09~2026.12.09 | 12월 2026.12.09~2026.12.09 제7회 나고야의정서 현안 대응 정책 세미나 개최 한국생명공학연구원 ABS연구지원센터"
+  },
+  {
+    "title": "2026 미래융합포럼 개최 안내",
+    "source_url": "https://www.bioin.or.kr/EventEdc.do?bid=semina",
+    "start": "2026-12-09",
+    "end": "2026-12-09",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-09 ~  12-09 | 11905 예정 2026 미래융합포럼 개최 안내 한국연구재단, 한국과학기술연구원, 한국생산기술연구원, ACER 미래융합협의회 2026-12-09 ~  12-09 jw 메리어트 동대문 스퀘어 서울"
   },
   {
     "title": "Event 2026년 제3차 PILP 교육 \"AI가 일을 하는 나만의 에이전트 시스템 만들기(실습)\" 2026-12-09 13:30 안내",
@@ -3038,6 +3169,27 @@
     "evidence": "21-22 December 2026 | 21st Pure & Applied Sciences International Conference, 21-22 December 2026, Bangkok Bangkok, Thailand online and in-person"
   },
   {
+    "title": "12월 2026.12.22~2026.12.22 제4회 SNU Bio Symposium 행사 안내 서울대학교 자연과학대학 생명과학부 대학원 자치회",
+    "source_url": "https://www.bioin.or.kr/index.do",
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026.12.22~2026.12.22 | 12월 2026.12.22~2026.12.22 제4회 SNU Bio Symposium 행사 안내 서울대학교 자연과학대학 생명과학부 대학원 자치회"
+  },
+  {
     "title": "Call for Workshops — Submission deadline",
     "source_url": "https://www.vlsisymposium.org/call-for-workshop.html",
     "start": "2026-12-22",
@@ -3583,6 +3735,19 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "December 30, 2026 | December 30, 2026 International Conference on Telecommunications and Data Communications (ICTDC) - Dubai, United Arab Emirates"
+  },
+  {
+    "title": "[글로벌교육센터][토익]2027년 1월 1:1 전화·화상 외국어 프로그램 모집",
+    "source_url": "https://knu.ac.kr/wbbs/wbbs/main/main.action",
+    "start": "2027-01-01",
+    "end": "2027-01-01",
+    "location": "",
+    "kind": "세미나",
+    "fields": [
+      "반도체 소자 및 공정"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2027년 1월 1 | [글로벌교육센터][토익]2027년 1월 1:1 전화·화상 외국어 프로그램 모집 26-12-03"
   },
   {
     "title": "IDEC — 제14기 시스템반도체설계실무인력양성",
@@ -4678,6 +4843,27 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "February 03, 2027 | February 03, 2027 International Conference on Advanced Computing, Engineering and Cybersecurity (ACEC-) - Lisbon, Portugal"
+  },
+  {
+    "title": "International Conference on Science, Engineering, Technology & Natural Resources (SETNR)",
+    "source_url": "https://conferenceindex.org/event/international-conference-on-intelligent-information-and-engineering-systems-iciies-2027-january-london-gb",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "February 03, 2027 | February 03, 2027 International Conference on Science, Engineering, Technology & Natural Resources (SETNR) - Lisbon, Portugal"
   },
   {
     "title": "International Congress on Food, Agricultural & Environmental Sciences Research (FAESR)",
@@ -7719,6 +7905,27 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "24–25 June 2027 | 24th Seventeenth International Conference on Religion & Spirituality in Society, University of Grenoble-Alpes, Grenoble, France (24–25 June 2027) Grenoble, France online and in-person"
+  },
+  {
+    "title": "Seventeenth International Conference on Religion and Spirituality in Society, University of Grenoble-Alpes, Grenoble, France (24–25 June 2027)",
+    "source_url": "https://conferencealerts.com/topic-listing?topic=Anthropology",
+    "start": "2027-06-24",
+    "end": "2027-06-25",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "24–25 June 2027 | 24th Seventeenth International Conference on Religion and Spirituality in Society, University of Grenoble-Alpes, Grenoble, France (24–25 June 2027) Grenoble, France online and in-person"
   },
   {
     "title": "Pure & Applied Sciences International Conference, 06-07 July 2027, Singapore",
