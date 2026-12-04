@@ -791,6 +791,18 @@
     "origin": "legacy V3.1 import — review source"
   },
   {
+    "title": "MRS Fall Meeting",
+    "source_url": "https://www.ibm.com/quantum/events",
+    "start": "2026-11-29",
+    "end": "2026-12-04",
+    "location": "Boston, MA, US",
+    "kind": "교육",
+    "fields": [
+      "양자컴퓨팅 / Quantum Computing"
+    ],
+    "origin": "structured feed"
+  },
+  {
     "title": "IDEC — Digital LDO Regulator: Reactive to Predictive — 교육 신청 마감",
     "start": "2026-11-30",
     "end": "2026-11-30",
@@ -2110,6 +2122,18 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "08-09 December 2026 | 8th Pure & Applied Sciences International Conference, 08-09 December 2026, Kuala Lumpur Kuala Lumpur, Malaysia online and in-person"
+  },
+  {
+    "title": "Q2B Chicago (co-hosted with Chicago Quantum Exchange)",
+    "source_url": "https://www.ibm.com/quantum/events",
+    "start": "2026-12-08",
+    "end": "2026-12-10",
+    "location": "Chicago, Illinois, USA",
+    "kind": "교육",
+    "fields": [
+      "양자컴퓨팅 / Quantum Computing"
+    ],
+    "origin": "structured feed"
   },
   {
     "title": "VMware Explore 2026 — Washington, D.C.",
