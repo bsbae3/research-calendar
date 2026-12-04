@@ -1886,6 +1886,19 @@
     "origin": "labelled aggregator structured candidate — review source"
   },
   {
+    "title": "포토뉴스 지산학연협력기술연구소, 日 IT 전시회서 공동관 운영… 약 90억원 수출 상담 대구 지역 인공지능·빅데이터·블록체인(ABB) 기업들이 일본 IT 전시회에서 약 90억원 규모의 수출 상담 실적을 거뒀다. 2026-12-04",
+    "source_url": "https://knu.ac.kr/wbbs/wbbs/main/main.action",
+    "start": "2026-12-04",
+    "end": "2026-12-04",
+    "location": "",
+    "kind": "세미나",
+    "fields": [
+      "반도체 소자 및 공정"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-04 | 포토뉴스 지산학연협력기술연구소, 日 IT 전시회서 공동관 운영… 약 90억원 수출 상담 대구 지역 인공지능·빅데이터·블록체인(ABB) 기업들이 일본 IT 전시회에서 약 90억원 규모의 수출 상담 실적을 거뒀다. 2026-12-04"
+  },
+  {
     "title": "NeurIPS 2026",
     "source_url": "https://calendar.vlsi.kr/events/neurips-2026/",
     "start": "2026-12-06",
@@ -5901,6 +5914,27 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "09-10 March 2027 | 9th Singapore International Conference on Research in Life-Science & Healthcare, 09-10 March 2027 Singapore, Singapore online and in-person"
+  },
+  {
+    "title": "International Conference on Computer and Software Engineering (ICCSE)",
+    "source_url": "https://conferenceindex.org/event/international-conference-on-human-computer-interaction-ichci-2027-january-bangkok-th",
+    "start": "2027-03-11",
+    "end": "2027-03-11",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "March 11, 2027 | March 11, 2027 International Conference on Computer and Software Engineering (ICCSE) - London, United Kingdom"
   },
   {
     "title": "International Conference on Image and Pattern Recognition (ICIPR)",
