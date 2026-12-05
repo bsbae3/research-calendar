@@ -2103,6 +2103,27 @@
     "origin": "structured feed"
   },
   {
+    "title": "International Summit on Trade, Legislation, Cognitive Science and Literature (AGRC-ISTLCL)",
+    "source_url": "https://conferenceindex.org/event/international-conference-on-human-computer-interaction-ichci-2027-january-bangkok-th",
+    "start": "2026-12-08",
+    "end": "2026-12-08",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "December 08, 2026 | December 08, 2026 International Summit on Trade, Legislation, Cognitive Science and Literature (AGRC-ISTLCL) - Bangkok, Thailand"
+  },
+  {
     "title": "NXP Technology Summit Taipei 2026",
     "source_url": "https://calendar.vlsi.kr/en/events/nxp-technology-summit-taipei-2026/",
     "start": "2026-12-08",
@@ -2259,6 +2280,27 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "2026.12.09~2026.12.09 | 12월 2026.12.09~2026.12.09 「의약품 신속개발 지원 가이드라인 개발 사업」 워크숍 개최 알림 식품의약품안전평가원, 한국제약바이오협회"
+  },
+  {
+    "title": "12월 2026.12.09~2026.12.09 부산대학교 공동실험실습관과 함께하는 Confocal & FLIM Imaging Workshop with Leica STELLARIS Leica Microsystems, 부산대학교 공동실험실습관",
+    "source_url": "https://www.bioin.or.kr/index.do",
+    "start": "2026-12-09",
+    "end": "2026-12-09",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026.12.09~2026.12.09 | 12월 2026.12.09~2026.12.09 부산대학교 공동실험실습관과 함께하는 Confocal & FLIM Imaging Workshop with Leica STELLARIS Leica Microsystems, 부산대학교 공동실험실습관"
   },
   {
     "title": "12월 2026.12.09~2026.12.09 제7회 나고야의정서 현안 대응 정책 세미나 개최 한국생명공학연구원 ABS연구지원센터",
@@ -2523,6 +2565,27 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "December 09, 2026 | December 09, 2026 World Congress on Ecological Agriculture, Biodiversity & Public Health - Lisbon, Portugal"
+  },
+  {
+    "title": "부산대학교 공동실험실습관과 함께하는 Confocal & FLIM Imaging Workshop with Leica STELLARIS",
+    "source_url": "https://www.bioin.or.kr/EventEdc.do?bid=semina",
+    "start": "2026-12-09",
+    "end": "2026-12-09",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-09 ~  12-09 | 11911 예정 부산대학교 공동실험실습관과 함께하는 Confocal & FLIM Imaging Workshop with Leica STELLARIS Leica Microsystems, 부산대학교 공동실험실습관 2026-12-09 ~  12-09 부산광역시 부산대학교 정보화교육관(314동) 101호 강의실"
   },
   {
     "title": "제7회 나고야의정서 현안 대응 정책 세미나 개최",
@@ -2973,6 +3036,27 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "2026.12.16~2026.12.16 | 12월 2026.12.16~2026.12.16 2026 Waters Informatics Educational Seminar 워터스코리아"
+  },
+  {
+    "title": "12월 2026.12.16~2026.12.17 [비대면]ISO 13485:2016(MDQMS) 의료기기 품질경영시스템 인증심사원 자격과정 ICR 평생교육원",
+    "source_url": "https://www.bioin.or.kr/index.do",
+    "start": "2026-12-16",
+    "end": "2026-12-17",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026.12.16~2026.12.17 | 12월 2026.12.16~2026.12.17 [비대면]ISO 13485:2016(MDQMS) 의료기기 품질경영시스템 인증심사원 자격과정 ICR 평생교육원"
   },
   {
     "title": "2026 Waters Informatics Educational Seminar",
@@ -3535,6 +3619,27 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "21-22 December 2026 | 21st Pure & Applied Sciences International Conference, 21-22 December 2026, Bangkok Bangkok, Thailand online and in-person"
+  },
+  {
+    "title": "12월 2026.12.22~2026.12.22 2026 한국분자세포생물학회 식물분자생물학분과 미니심포지엄 한국분자·세포생물학회",
+    "source_url": "https://www.bioin.or.kr/index.do",
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026.12.22~2026.12.22 | 12월 2026.12.22~2026.12.22 2026 한국분자세포생물학회 식물분자생물학분과 미니심포지엄 한국분자·세포생물학회"
   },
   {
     "title": "12월 2026.12.22~2026.12.22 제4회 SNU Bio Symposium 행사 안내 서울대학교 자연과학대학 생명과학부 대학원 자치회",
@@ -8525,6 +8630,27 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "06-07 July 2027 | 6th Pure & Applied Sciences International Conference, 06-07 July 2027, Singapore Singapore, Singapore online and in-person"
+  },
+  {
+    "title": "International Conference on Science & Technology, 08-09 July 2027, Bangkok",
+    "source_url": "https://conferencealerts.com/topic-listing?topic=Architecture",
+    "start": "2027-07-08",
+    "end": "2027-07-09",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "08-09 July 2027 | 8th International Conference on Science & Technology, 08-09 July 2027, Bangkok Bangkok, Thailand online and in-person"
   },
   {
     "title": "PsyCon Bangkok–International Conference on Psychology & Psychiatry, 08-09 July 2027",
