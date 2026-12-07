@@ -5,6 +5,7 @@ from pypdf import PdfReader
 from collect import load,save,extract,merge,key,valid
 from deep44 import labelled
 from multi45 import cards
+from bk21_monitor import discover,source_list
 TERMS=r'전시|박람회|컨벤션|exhibition|expo|trade.fair|tutorial|교육|수강|강좌|특강|초청강연|기술교류|설명회|교육신청|training|course|lecture|conference|symposium|workshop|seminar|webinar|call.for.papers|deadline|submission|학회|학술|세미나|워크숍|연구회|초록|마감|講演|学会|研究会|会议|研讨|征稿|tagung|colloque|congreso'
 DATE=r'20\d{2}\s*[./년年-]\s*\d{1,2}\s*[./월月-]\s*\d{1,2}|(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\s+\d{1,2},?\s+20\d{2}|\d{1,2}\s+(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+20\d{2}'
 def candidates(text,url):
@@ -41,6 +42,12 @@ def run():
  import urllib.robotparser as rp
  old=load('events.json'); found=[]; logs=[]; review=[]; changes=load('changes.json'); sources=load('sources.json'); today=dt.date.today(); limit=today+dt.timedelta(days=1096)
  old=seed_events(old,load('official_seed.json'),today)
+ bk21=load('bk21_monitor.json')
+ sources=source_list(sources,bk21)
+ if os.getenv('DOMESTIC_ONLY')!='1':
+  bk_review,bk_logs=discover(bk21,today,fetch,lambda raw:BeautifulSoup(raw,'html.parser'))
+  review.extend(bk_review)
+  logs.extend(bk_logs)
  # rotate candidate sources weekly; priority sources daily
  for i,s in enumerate(sources):
   if os.getenv('DOMESTIC_ONLY')=='1' and not s.get('domestic'):continue
