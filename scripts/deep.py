@@ -2,10 +2,10 @@
 import os, re, datetime as dt, io, time, urllib.parse as u, urllib.request as req
 from bs4 import BeautifulSoup
 from pypdf import PdfReader
-from collect import load,save,extract,merge,key
+from collect import load,save,extract,merge,key,valid
 from deep44 import labelled
 from multi45 import cards
-TERMS=r'교육|수강|강좌|특강|초청강연|기술교류|설명회|교육신청|training|course|lecture|conference|symposium|workshop|seminar|webinar|call.for.papers|deadline|submission|학회|학술|세미나|워크숍|연구회|초록|마감|講演|学会|研究会|会议|研讨|征稿|tagung|colloque|congreso'
+TERMS=r'전시|박람회|컨벤션|exhibition|expo|trade.fair|tutorial|교육|수강|강좌|특강|초청강연|기술교류|설명회|교육신청|training|course|lecture|conference|symposium|workshop|seminar|webinar|call.for.papers|deadline|submission|학회|학술|세미나|워크숍|연구회|초록|마감|講演|学会|研究会|会议|研讨|征稿|tagung|colloque|congreso'
 DATE=r'20\d{2}\s*[./년年-]\s*\d{1,2}\s*[./월月-]\s*\d{1,2}|(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\s+\d{1,2},?\s+20\d{2}|\d{1,2}\s+(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+20\d{2}'
 def candidates(text,url):
  out=[]
@@ -16,9 +16,31 @@ def candidates(text,url):
 def fetch(url):
  with req.urlopen(req.Request(url,headers={'User-Agent':'ResearchPortal/4.1 public metadata crawler'}),timeout=12) as r:
   return r.read(8_000_001),r.headers.get('Content-Type',''),r.geturl()
+def event_kind(title, default):
+ for pattern, kind in (
+  (r'마감|deadline', '논문 마감' if re.search(r'논문|초록|paper|abstract',title,re.I) else '등록 마감'),
+  (r'교육|강좌|tutorial|training', '교육'),
+  (r'워크숍|워크샵|workshop', '워크숍'),
+  (r'세미나|seminar|webinar', '세미나'),
+  (r'전시|박람회|exhibition|expo', '전시'),
+  (r'학회|학술|conference|symposium', '학회'),
+ ):
+  if re.search(pattern,title,re.I):return kind
+ return default
+
+def seed_events(events, seed, today):
+ existing={key(e):e for e in events}
+ for raw in seed:
+  e=valid(raw)
+  old=existing.get(key(e))
+  if e['end']>=today.isoformat() and (old is None or old.get('origin','').startswith('labelled')):
+   existing[key(e)]=e
+ return list(existing.values())
+
 def run():
  import urllib.robotparser as rp
  old=load('events.json'); found=[]; logs=[]; review=[]; changes=load('changes.json'); sources=load('sources.json'); today=dt.date.today(); limit=today+dt.timedelta(days=1096)
+ old=seed_events(old,load('official_seed.json'),today)
  # rotate candidate sources weekly; priority sources daily
  for i,s in enumerate(sources):
   if os.getenv('DOMESTIC_ONLY')=='1' and not s.get('domestic'):continue
@@ -30,7 +52,7 @@ def run():
   except Exception as e:
    if getattr(e,'code',None)==404:robots.parse([])
    else:log['status']='robots unavailable';logs.append(log);continue
-  while queue and len(seen)<(24 if s.get("priority") else 12):
+  while queue and len(seen)<s.get("max_pages",24 if s.get("priority") else 12):
    url=queue.pop(0)
    if url in seen or not robots.can_fetch('ResearchPortal',url):continue
    seen.add(url)
@@ -46,6 +68,7 @@ def run():
       if u.urlsplit(href).netloc==u.urlsplit(root).netloc and u.urlsplit(href).scheme in ('http','https') and re.search(TERMS+r'|cfp|important.dates|events?|notice|board|공지|일정|행사|2027|2028|2029',a.get_text(' ',strip=True)+' '+href,re.I) and href not in seen and href not in queue:queue.append(href)
      queue.sort(key=lambda x: not bool(re.search(r'202[789]|cfp|deadline|important.date|schedule|calendar|일정|공지',x,re.I)))
      for e in extract(html,final,s['fields'],s['kind']):
+      if s.get('verified_source'): e['kind']=event_kind(e['title'],e['kind'])
       if s.get('aggregator'): e['origin']='labelled aggregator structured candidate — review source'
       if today.isoformat()<=e['end'] and e['start']<=limit.isoformat():found.append(e);log['count']+=1
     if 'pdf' not in typ and not raw.startswith(b'%PDF'):
@@ -53,7 +76,8 @@ def run():
      if heading:
       for e in cards(soup,final,s['fields'],s['kind'],today,limit)+labelled(text,heading.get_text(' ',strip=True),final,s['fields'],s['kind'],today,limit):
        review.append(dict(url=final,date_text=e['start'],evidence=e['title']+' | '+e['evidence'],status='labelled candidate',event=e))
-       found.append(e);log['count']+=1
+       if not s.get('verified_source'):found.append(e)
+       log['count']+=1
     review.extend(candidates(text,final));log['status']='fetched'
    except Exception as e:log['errors'].append(str(e)[:180])
    time.sleep(1)
@@ -65,7 +89,7 @@ def run():
  for e in found:
   p=prior.get(key(e))
   if p and any(p.get(k)!=e.get(k) for k in ('start','end','location')):changes.append(dict(title=e['title'],before=p,after=e,checked=today.isoformat()))
- save('events.json',merge(old,[e for e in found if key(e) not in prior or e['origin']=='structured feed']));save('logs.json',logs);save('changes.json',changes[-1000:]); previous=load('review.json');save('review.json',list({(x['url'],x['evidence']):x for x in previous+review}.values())[-5000:])
+ save('events.json',merge(old,[e for e in found if key(e) not in prior or e['origin']=='structured feed' and not prior[key(e)].get('origin','').startswith('official page checked')]));save('logs.json',logs);save('changes.json',changes[-1000:]); previous=load('review.json');save('review.json',list({(x['url'],x['evidence']):x for x in previous+review}.values())[-5000:])
 if __name__=='__main__':
  run()
  from recurring46 import run as recurring

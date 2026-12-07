@@ -56,7 +56,9 @@
     "kind": "학회",
     "status": "unverified",
     "priority": true,
-    "domestic": false
+    "domestic": false,
+    "verified_source": true,
+    "max_pages": 3
   },
   {
     "url": "https://semiconkorea.org/ko/about/overview",
@@ -114,7 +116,9 @@
     "kind": "전시회",
     "status": "unverified",
     "priority": true,
-    "domestic": false
+    "domestic": false,
+    "verified_source": true,
+    "max_pages": 3
   },
   {
     "url": "https://ald2027.avs.org/schedule/",
@@ -1768,5 +1772,345 @@
     "status": "official source target; automated extraction not verified",
     "priority": false,
     "domestic": true
+  },
+  {
+    "url": "https://dcckorea.or.kr/event/calendarList.do?menuKey=154",
+    "status": "official calendar monitoring",
+    "priority": false,
+    "fields": [
+      "과학기술 행사"
+    ],
+    "kind": "행사",
+    "domestic": true,
+    "verified_source": true,
+    "max_pages": 3
+  },
+  {
+    "url": "https://www.iscaconf.org/isca2027/",
+    "status": "official calendar monitoring",
+    "priority": false,
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "kind": "학회",
+    "domestic": false,
+    "verified_source": true,
+    "max_pages": 3
+  },
+  {
+    "url": "https://2027.aclweb.org/",
+    "status": "official calendar monitoring",
+    "priority": false,
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "kind": "학회",
+    "domestic": false,
+    "verified_source": true,
+    "max_pages": 3
+  },
+  {
+    "url": "https://exhibitors.ces.tech/8_0/floorplan/index.cfm?hallID=D&level=1&st=exhibitor",
+    "status": "official calendar monitoring",
+    "priority": false,
+    "fields": [
+      "과학기술 행사"
+    ],
+    "kind": "전시",
+    "domestic": false,
+    "verified_source": true,
+    "max_pages": 3
+  },
+  {
+    "url": "https://cvpr.thecvf.com/Conferences/2027/Dates",
+    "status": "official calendar monitoring",
+    "priority": false,
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "kind": "학회",
+    "domestic": false,
+    "verified_source": true,
+    "max_pages": 3
+  },
+  {
+    "url": "https://icml.cc/Conferences/2027/Dates",
+    "status": "official calendar monitoring",
+    "priority": false,
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "kind": "학회",
+    "domestic": false,
+    "verified_source": true,
+    "max_pages": 3
+  },
+  {
+    "url": "https://www.isscc.org/program-overview",
+    "status": "official calendar monitoring",
+    "priority": false,
+    "fields": [
+      "과학기술 행사",
+      "반도체 소자 및 공정"
+    ],
+    "kind": "교육",
+    "domestic": false,
+    "verified_source": true,
+    "max_pages": 3
+  },
+  {
+    "url": "https://www.semiconkorea.org/en/about/register",
+    "status": "official calendar monitoring",
+    "priority": false,
+    "fields": [
+      "과학기술 행사",
+      "반도체 소자 및 공정"
+    ],
+    "kind": "전시",
+    "domestic": true,
+    "verified_source": true,
+    "max_pages": 3
+  },
+  {
+    "url": "https://koreabuild.co.kr/eng-kintex/",
+    "status": "official calendar monitoring",
+    "priority": false,
+    "fields": [
+      "과학기술 행사"
+    ],
+    "kind": "전시",
+    "domestic": true,
+    "verified_source": true,
+    "max_pages": 3
+  },
+  {
+    "url": "https://www.droneshowkorea.com/",
+    "status": "official calendar monitoring",
+    "priority": false,
+    "fields": [
+      "과학기술 행사"
+    ],
+    "kind": "전시",
+    "domestic": true,
+    "verified_source": true,
+    "max_pages": 3
+  },
+  {
+    "url": "https://business.coex.co.kr/post-exhibitions/스마트공장·자동화산업전aw/",
+    "status": "official calendar monitoring",
+    "priority": false,
+    "fields": [
+      "과학기술 행사"
+    ],
+    "kind": "전시",
+    "domestic": true,
+    "verified_source": true,
+    "max_pages": 3
+  },
+  {
+    "url": "https://www.coex.co.kr/exhibitions/인터배터리-2027/",
+    "status": "official calendar monitoring",
+    "priority": false,
+    "fields": [
+      "과학기술 행사"
+    ],
+    "kind": "전시",
+    "domestic": true,
+    "verified_source": true,
+    "max_pages": 3
+  },
+  {
+    "url": "https://www.isfpga.org/",
+    "status": "official calendar monitoring",
+    "priority": false,
+    "fields": [
+      "과학기술 행사",
+      "반도체 소자 및 공정"
+    ],
+    "kind": "학회",
+    "domestic": false,
+    "verified_source": true,
+    "max_pages": 3
+  },
+  {
+    "url": "https://hpca-conf.org/2027/",
+    "status": "official calendar monitoring",
+    "priority": false,
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "kind": "학회",
+    "domestic": false,
+    "verified_source": true,
+    "max_pages": 3
+  },
+  {
+    "url": "https://www.date-conference.com/",
+    "status": "official calendar monitoring",
+    "priority": false,
+    "fields": [
+      "컴퓨터 사이언스",
+      "반도체 소자 및 공정"
+    ],
+    "kind": "학회",
+    "domestic": false,
+    "verified_source": true,
+    "max_pages": 3
+  },
+  {
+    "url": "https://www.asplos-conference.org/asplos2027/",
+    "status": "official calendar monitoring",
+    "priority": false,
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "kind": "학회",
+    "domestic": false,
+    "verified_source": true,
+    "max_pages": 3
+  },
+  {
+    "url": "https://sigchi.org/events/chi-2027/",
+    "status": "official calendar monitoring",
+    "priority": false,
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "kind": "학회",
+    "domestic": false,
+    "verified_source": true,
+    "max_pages": 3
+  },
+  {
+    "url": "https://www.comsoc.org/conferences-events/ieee-international-conference-computer-communications-2027",
+    "status": "official calendar monitoring",
+    "priority": false,
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "kind": "학회",
+    "domestic": false,
+    "verified_source": true,
+    "max_pages": 3
+  },
+  {
+    "url": "https://www.coex.co.kr/exhibitions/",
+    "status": "official calendar monitoring",
+    "priority": false,
+    "fields": [
+      "과학기술 행사"
+    ],
+    "kind": "전시",
+    "domestic": true,
+    "verified_source": true,
+    "max_pages": 3
+  },
+  {
+    "url": "https://www.kintex.com/",
+    "status": "official calendar monitoring",
+    "priority": false,
+    "fields": [
+      "과학기술 행사"
+    ],
+    "kind": "행사",
+    "domestic": true,
+    "verified_source": true,
+    "max_pages": 3
+  },
+  {
+    "url": "https://www.bexco.co.kr/",
+    "status": "official calendar monitoring",
+    "priority": false,
+    "fields": [
+      "과학기술 행사"
+    ],
+    "kind": "행사",
+    "domestic": true,
+    "verified_source": true,
+    "max_pages": 3
+  },
+  {
+    "url": "https://www.asplos-conference.org/asplos2027/workshops-and-tutorials/",
+    "status": "official calendar monitoring",
+    "priority": false,
+    "fields": [
+      "Computer Science"
+    ],
+    "kind": "워크숍",
+    "domestic": false,
+    "verified_source": true,
+    "max_pages": 3
+  },
+  {
+    "url": "https://sigchi.org/events/",
+    "status": "official calendar monitoring",
+    "priority": false,
+    "fields": [
+      "Computer Science"
+    ],
+    "kind": "학회",
+    "domestic": false,
+    "verified_source": true,
+    "max_pages": 3
+  },
+  {
+    "url": "https://aclweb.org/",
+    "status": "official calendar monitoring",
+    "priority": false,
+    "fields": [
+      "Computer Science"
+    ],
+    "kind": "학회",
+    "domestic": false,
+    "verified_source": true,
+    "max_pages": 3
+  },
+  {
+    "url": "https://cvpr.thecvf.com/",
+    "status": "official calendar monitoring",
+    "priority": false,
+    "fields": [
+      "Computer Science"
+    ],
+    "kind": "학회",
+    "domestic": false,
+    "verified_source": true,
+    "max_pages": 3
+  },
+  {
+    "url": "https://www.iscaconf.org/",
+    "status": "official calendar monitoring",
+    "priority": false,
+    "fields": [
+      "Computer Science"
+    ],
+    "kind": "학회",
+    "domestic": false,
+    "verified_source": true,
+    "max_pages": 3
+  },
+  {
+    "url": "https://icml.cc/",
+    "status": "official calendar monitoring",
+    "priority": false,
+    "fields": [
+      "Computer Science"
+    ],
+    "kind": "학회",
+    "domestic": false,
+    "verified_source": true,
+    "max_pages": 3
+  },
+  {
+    "url": "https://www.hpca-conf.org/",
+    "status": "official calendar monitoring",
+    "priority": false,
+    "fields": [
+      "Computer Science"
+    ],
+    "kind": "학회",
+    "domestic": false,
+    "verified_source": true,
+    "max_pages": 3
   }
 ]

@@ -1,0 +1,386 @@
+[
+  {
+    "title": "신임무 우주구조물 기획연구 최종발표회",
+    "start": "2026-12-09",
+    "end": "2026-12-09",
+    "kind": "행사",
+    "location": "DCC, 대전, 대한민국",
+    "source_url": "https://dcckorea.or.kr/event/calendarList.do?menuKey=154",
+    "fields": [
+      "과학기술 행사"
+    ],
+    "origin": "official page checked 2026-12-08"
+  },
+  {
+    "title": "2026년 연구책임자 및 국제공동연구자 대상 연구안보 교육",
+    "start": "2026-12-10",
+    "end": "2026-12-10",
+    "kind": "교육",
+    "location": "DCC, 대전, 대한민국",
+    "source_url": "https://dcckorea.or.kr/event/calendarList.do?menuKey=154",
+    "fields": [
+      "과학기술 행사"
+    ],
+    "origin": "official page checked 2026-12-08"
+  },
+  {
+    "title": "ISCA 2027 — Industry track paper submission (AoE)",
+    "start": "2026-12-13",
+    "end": "2026-12-13",
+    "kind": "논문 마감",
+    "location": "Atlanta, USA",
+    "source_url": "https://www.iscaconf.org/isca2027/",
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "bk21_code": "BKCSA034"
+  },
+  {
+    "title": "ACL 2027 — ARR submission",
+    "start": "2027-01-04",
+    "end": "2027-01-04",
+    "kind": "논문 마감",
+    "location": "Kyoto, Japan",
+    "source_url": "https://2027.aclweb.org/",
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "bk21_code": "BKCSA012"
+  },
+  {
+    "title": "CES 2027",
+    "start": "2027-01-06",
+    "end": "2027-01-09",
+    "kind": "전시",
+    "location": "Las Vegas Convention Center and other venues, USA",
+    "source_url": "https://exhibitors.ces.tech/8_0/floorplan/index.cfm?hallID=D&level=1&st=exhibitor",
+    "fields": [
+      "과학기술 행사"
+    ],
+    "origin": "official page checked 2026-12-08"
+  },
+  {
+    "title": "CVPR 2027 — Tutorial proposal deadline (07:59 UTC)",
+    "start": "2027-01-12",
+    "end": "2027-01-12",
+    "kind": "교육 제안 마감",
+    "location": "",
+    "source_url": "https://cvpr.thecvf.com/Conferences/2027/Dates",
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "bk21_code": "BKCSA014"
+  },
+  {
+    "title": "ICML 2027 — Abstract submission (AoE)",
+    "start": "2027-01-14",
+    "end": "2027-01-14",
+    "kind": "논문 마감",
+    "location": "",
+    "source_url": "https://icml.cc/Conferences/2027/Dates",
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "bk21_code": "BKCSA027"
+  },
+  {
+    "title": "ICML 2027 — Full paper submission (AoE)",
+    "start": "2027-01-22",
+    "end": "2027-01-22",
+    "kind": "논문 마감",
+    "location": "",
+    "source_url": "https://icml.cc/Conferences/2027/Dates",
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "bk21_code": "BKCSA027"
+  },
+  {
+    "title": "ISSCC 2027",
+    "start": "2027-02-14",
+    "end": "2027-02-18",
+    "kind": "학회",
+    "location": "San Francisco, USA",
+    "source_url": "https://www.isscc.org/",
+    "fields": [
+      "과학기술 행사",
+      "반도체 소자 및 공정"
+    ],
+    "origin": "official page checked 2026-12-08"
+  },
+  {
+    "title": "ISSCC 2027 — Tutorials and Advanced-Circuit-Design Forums",
+    "start": "2027-02-14",
+    "end": "2027-02-14",
+    "kind": "교육",
+    "location": "San Francisco, USA",
+    "source_url": "https://www.isscc.org/program-overview",
+    "fields": [
+      "과학기술 행사",
+      "반도체 소자 및 공정"
+    ],
+    "origin": "official page checked 2026-12-08"
+  },
+  {
+    "title": "SEMICON Korea 2027",
+    "start": "2027-02-17",
+    "end": "2027-02-19",
+    "kind": "전시",
+    "location": "COEX, 서울, 대한민국",
+    "source_url": "https://www.semiconkorea.org/en/about/register",
+    "fields": [
+      "과학기술 행사",
+      "반도체 소자 및 공정"
+    ],
+    "origin": "official page checked 2026-12-08"
+  },
+  {
+    "title": "KOREA BUILD WEEK 2027",
+    "start": "2027-02-17",
+    "end": "2027-02-20",
+    "kind": "전시",
+    "location": "KINTEX, 고양, 대한민국",
+    "source_url": "https://koreabuild.co.kr/eng-kintex/",
+    "fields": [
+      "과학기술 행사"
+    ],
+    "origin": "official page checked 2026-12-08"
+  },
+  {
+    "title": "DSK 2027 드론쇼코리아",
+    "start": "2027-02-24",
+    "end": "2027-02-26",
+    "kind": "전시",
+    "location": "BEXCO, 부산, 대한민국",
+    "source_url": "https://www.droneshowkorea.com/",
+    "fields": [
+      "과학기술 행사"
+    ],
+    "origin": "official page checked 2026-12-08"
+  },
+  {
+    "title": "스마트공장·자동화산업전 AW 2027",
+    "start": "2027-03-03",
+    "end": "2027-03-05",
+    "kind": "전시",
+    "location": "COEX, 서울, 대한민국",
+    "source_url": "https://business.coex.co.kr/post-exhibitions/스마트공장·자동화산업전aw/",
+    "fields": [
+      "과학기술 행사"
+    ],
+    "origin": "official page checked 2026-12-08"
+  },
+  {
+    "title": "인터배터리 2027",
+    "start": "2027-03-10",
+    "end": "2027-03-12",
+    "kind": "전시",
+    "location": "COEX, 서울, 대한민국",
+    "source_url": "https://www.coex.co.kr/exhibitions/인터배터리-2027/",
+    "fields": [
+      "과학기술 행사"
+    ],
+    "origin": "official page checked 2026-12-08"
+  },
+  {
+    "title": "ACM ISFPGA 2027",
+    "start": "2027-03-14",
+    "end": "2027-03-16",
+    "kind": "학회",
+    "location": "Berkeley, USA",
+    "source_url": "https://www.isfpga.org/",
+    "fields": [
+      "과학기술 행사",
+      "반도체 소자 및 공정"
+    ],
+    "origin": "official page checked 2026-12-08"
+  },
+  {
+    "title": "HPCA 2027",
+    "start": "2027-03-20",
+    "end": "2027-03-24",
+    "kind": "학회",
+    "location": "Salt Lake City, USA",
+    "source_url": "https://hpca-conf.org/2027/",
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "bk21_code": "BKCSA018"
+  },
+  {
+    "title": "DATE 2027",
+    "start": "2027-03-22",
+    "end": "2027-03-24",
+    "kind": "학회",
+    "location": "Dresden, Germany",
+    "source_url": "https://www.date-conference.com/",
+    "fields": [
+      "컴퓨터 사이언스",
+      "반도체 소자 및 공정"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "bk21_code": "BKCSA088"
+  },
+  {
+    "title": "ASPLOS 2027",
+    "start": "2027-04-11",
+    "end": "2027-04-15",
+    "kind": "학회",
+    "location": "Heraklion, Greece",
+    "source_url": "https://www.asplos-conference.org/asplos2027/",
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "bk21_code": "BKCSA013"
+  },
+  {
+    "title": "ACM CHI 2027",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "kind": "학회",
+    "location": "Pittsburgh, USA",
+    "source_url": "https://sigchi.org/events/chi-2027/",
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "bk21_code": "BKCSA003"
+  },
+  {
+    "title": "IEEE INFOCOM 2027",
+    "start": "2027-05-24",
+    "end": "2027-05-27",
+    "kind": "학회",
+    "location": "Honolulu, USA",
+    "source_url": "https://www.comsoc.org/conferences-events/ieee-international-conference-computer-communications-2027",
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "bk21_code": "BKCSA017"
+  },
+  {
+    "title": "ISCA 2027",
+    "start": "2027-06-05",
+    "end": "2027-06-09",
+    "kind": "학회",
+    "location": "Atlanta, USA",
+    "source_url": "https://www.iscaconf.org/isca2027/",
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "bk21_code": "BKCSA034"
+  },
+  {
+    "title": "SID Display Week 2027 — Technical Program",
+    "start": "2027-06-06",
+    "end": "2027-06-11",
+    "kind": "학회",
+    "location": "San Jose McEnery Convention Center, USA",
+    "source_url": "https://www.displayweek.org/exhibitors/ex-faq/",
+    "fields": [
+      "과학기술 행사",
+      "LCD / OLED / Display"
+    ],
+    "origin": "official page checked 2026-12-08"
+  },
+  {
+    "title": "SID Display Week 2027 — Exhibition",
+    "start": "2027-06-08",
+    "end": "2027-06-10",
+    "kind": "전시",
+    "location": "San Jose McEnery Convention Center, USA",
+    "source_url": "https://www.displayweek.org/exhibitors/ex-faq/",
+    "fields": [
+      "과학기술 행사",
+      "LCD / OLED / Display"
+    ],
+    "origin": "official page checked 2026-12-08"
+  },
+  {
+    "title": "CVPR 2027 — Workshops & Tutorials",
+    "start": "2027-06-20",
+    "end": "2027-06-21",
+    "kind": "교육",
+    "location": "",
+    "source_url": "https://cvpr.thecvf.com/Conferences/2027/Dates",
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "bk21_code": "BKCSA014"
+  },
+  {
+    "title": "CVPR 2027",
+    "start": "2027-06-22",
+    "end": "2027-06-24",
+    "kind": "학회",
+    "location": "",
+    "source_url": "https://cvpr.thecvf.com/Conferences/2027/Dates",
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "bk21_code": "BKCSA014"
+  },
+  {
+    "title": "ICML 2027 — Tutorials",
+    "start": "2027-08-01",
+    "end": "2027-08-01",
+    "kind": "교육",
+    "location": "",
+    "source_url": "https://icml.cc/Conferences/2027/Dates",
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "bk21_code": "BKCSA027"
+  },
+  {
+    "title": "ICML 2027",
+    "start": "2027-08-02",
+    "end": "2027-08-04",
+    "kind": "학회",
+    "location": "",
+    "source_url": "https://icml.cc/Conferences/2027/Dates",
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "bk21_code": "BKCSA027"
+  },
+  {
+    "title": "ICML 2027 — Workshops",
+    "start": "2027-08-05",
+    "end": "2027-08-06",
+    "kind": "워크숍",
+    "location": "",
+    "source_url": "https://icml.cc/Conferences/2027/Dates",
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "bk21_code": "BKCSA027"
+  },
+  {
+    "title": "ACL 2027",
+    "start": "2027-08-17",
+    "end": "2027-08-22",
+    "kind": "학회",
+    "location": "Kyoto, Japan",
+    "source_url": "https://2027.aclweb.org/",
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "bk21_code": "BKCSA012"
+  }
+]
