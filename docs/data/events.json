@@ -2070,6 +2070,45 @@
     "evidence": "2026-12-07 ~  12-07 | 11891 예정 [고용노동부]인사담당자 역량강화 실무교육 개최(12.7) Korn Ferry, 나킴컨설팅 2026-12-07 ~  12-07 비즈허브 서울센터 계단형강의장"
   },
   {
+    "title": "[한문교육연구소] 제6회 한연국내학술대회 개최",
+    "source_url": "https://dankook.ac.kr/home",
+    "start": "2026-12-07",
+    "end": "2026-12-07",
+    "location": "",
+    "kind": "세미나",
+    "fields": [
+      "반도체 소자 및 공정"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-07 | 2026-12-07 [한문교육연구소] 제6회 한연국내학술대회 개최"
+  },
+  {
+    "title": "교육 [제6회 양자정보과학 겨울학교] 수강생 모집 안내(~12/14) 2026-12-07 27",
+    "source_url": "https://qcenter.kr/community/notice",
+    "start": "2026-12-07",
+    "end": "2026-12-07",
+    "location": "",
+    "kind": "세미나",
+    "fields": [
+      "양자컴퓨팅 / Quantum Computing"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-07 | 교육 [제6회 양자정보과학 겨울학교] 수강생 모집 안내(~12/14) 2026-12-07 27"
+  },
+  {
+    "title": "교육 [제6회 양자정보과학 겨울학교] 수강생 모집 안내(~12/14) 2026-12-07 27",
+    "source_url": "https://www.qcenter.kr/community/notice",
+    "start": "2026-12-07",
+    "end": "2026-12-07",
+    "location": "",
+    "kind": "교육",
+    "fields": [
+      "양자컴퓨팅 / Quantum Computing"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-07 | 교육 [제6회 양자정보과학 겨울학교] 수강생 모집 안내(~12/14) 2026-12-07 27"
+  },
+  {
     "title": "12.08.(화) [한국정책지식센터]제1179회「정책&지식」포럼 개최 안내(12월 8일(화)) 서울대학교 행정대학원 한국정책지식센터는 오는 2026년 12월 8일(화), 제1179회「정책&지식」포럼을 개최합니다.",
     "source_url": "https://snu.ac.kr/snunow/events/today",
     "start": "2026-12-08",
@@ -2251,6 +2290,19 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "2026-12-08 | ⦁ [12.08] [AI Ready Lab] 실험 데이터 통합관리와 AI 기반 연구혁신 실무 활용 세미나 2026-12-08"
+  },
+  {
+    "title": "12.09.(수) 2026. 12. 9.(수) SNU AI.MED Talks 26 - 26th Seminar (Lunit, 유동근 이사) 2026 서울대학교 의료 인공지능 융합인재 양성 사업단 세미나 시리즈 ‘SNU AI.MED Talks 26’의 스물여섯번째 세미나에 여러분을 초대합니다.",
+    "source_url": "https://snu.ac.kr/snunow/events/today",
+    "start": "2026-12-09",
+    "end": "2026-12-09",
+    "location": "",
+    "kind": "세미나",
+    "fields": [
+      "반도체 소자 및 공정"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026. 12. 9 | 12.09.(수) 2026. 12. 9.(수) SNU AI.MED Talks 26 - 26th Seminar (Lunit, 유동근 이사) 2026 서울대학교 의료 인공지능 융합인재 양성 사업단 세미나 시리즈 ‘SNU AI.MED Talks 26’의 스물여섯번째 세미나에 여러분을 초대합니다."
   },
   {
     "title": "12월 2026.12.09~2026.12.09 2026 미래융합포럼 개최 안내 한국연구재단, 한국과학기술연구원, 한국생산기술연구원, ACER 미래융합협의회",
@@ -2601,6 +2653,18 @@
     "evidence": "2026-12-09 ~  12-09 | 11911 예정 부산대학교 공동실험실습관과 함께하는 Confocal & FLIM Imaging Workshop with Leica STELLARIS Leica Microsystems, 부산대학교 공동실험실습관 2026-12-09 ~  12-09 부산광역시 부산대학교 정보화교육관(314동) 101호 강의실"
   },
   {
+    "title": "신임무 우주구조물 기획연구 최종발표회",
+    "start": "2026-12-09",
+    "end": "2026-12-09",
+    "kind": "행사",
+    "location": "DCC, 대전, 대한민국",
+    "source_url": "https://dcckorea.or.kr/event/calendarList.do?menuKey=154",
+    "fields": [
+      "과학기술 행사"
+    ],
+    "origin": "official page checked 2026-12-08"
+  },
+  {
     "title": "제7회 나고야의정서 현안 대응 정책 세미나 개최",
     "source_url": "https://www.bioin.or.kr/EventEdc.do?bid=semina",
     "start": "2026-12-09",
@@ -2678,6 +2742,18 @@
     "origin": "manual import"
   },
   {
+    "title": "2026년 연구책임자 및 국제공동연구자 대상 연구안보 교육",
+    "start": "2026-12-10",
+    "end": "2026-12-10",
+    "kind": "교육",
+    "location": "DCC, 대전, 대한민국",
+    "source_url": "https://dcckorea.or.kr/event/calendarList.do?menuKey=154",
+    "fields": [
+      "과학기술 행사"
+    ],
+    "origin": "official page checked 2026-12-08"
+  },
+  {
     "title": "IDEC — 무선 통신 및 레이다 센싱용 RF 시스템 설계 — 교육 신청 마감",
     "start": "2026-12-10",
     "end": "2026-12-10",
@@ -2732,6 +2808,48 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "December 10, 2026 | December 10, 2026 International Conference on Computer Science and Mathematics (ICCSM) - New York, United States"
+  },
+  {
+    "title": "International Conference on Economics and Financial Engineering (ICEFE)",
+    "source_url": "https://conferenceindex.org/event/world-conference-on-cross-border-payments-and-liquidity-management-in-global-banks-wccplmgb-2027-january-bangkok-th",
+    "start": "2026-12-10",
+    "end": "2026-12-10",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "December 10, 2026 | December 10, 2026 International Conference on Economics and Financial Engineering (ICEFE) - London, United Kingdom"
+  },
+  {
+    "title": "International Conference on Economics, Management of Business, Innovation and Technology (ICEMBIT)",
+    "source_url": "https://conferenceindex.org/event/world-conference-on-cross-border-payments-and-liquidity-management-in-global-banks-wccplmgb-2027-january-bangkok-th",
+    "start": "2026-12-10",
+    "end": "2026-12-10",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "December 10, 2026 | December 10, 2026 International Conference on Economics, Management of Business, Innovation and Technology (ICEMBIT) - London, United Kingdom"
   },
   {
     "title": "International Conference on Educational and Developmental Psychology (ICEDP)",
@@ -2881,6 +2999,27 @@
     "evidence": "December 10, 2026 | December 10, 2026 International Conference on Signal Processing (ICSP) - New York, United States"
   },
   {
+    "title": "International Conference on Software Science and Engineering (ICSSE)",
+    "source_url": "https://conferenceindex.org/event/world-conference-on-luxury-branding-and-experiential-retail-strategies-wclbers-2027-january-new-york-us",
+    "start": "2026-12-10",
+    "end": "2026-12-10",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "December 10, 2026 | December 10, 2026 International Conference on Software Science and Engineering (ICSSE) - New York, United States"
+  },
+  {
     "title": "MediaTek Monthly Sales Disclosure — November 2026",
     "source_url": "https://calendar.vlsi.kr/en/events/mediatek-monthly-sales-2026-12-10/",
     "start": "2026-12-10",
@@ -2919,6 +3058,48 @@
       "Computer Science"
     ],
     "origin": "labelled aggregator structured candidate — review source"
+  },
+  {
+    "title": "12월 2026.12.11~2026.12.25 AI 활용 생물정보 워크숍 대한진단유전학회 교육센터",
+    "source_url": "https://www.bioin.or.kr/index.do",
+    "start": "2026-12-11",
+    "end": "2026-12-25",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026.12.11~2026.12.25 | 12월 2026.12.11~2026.12.25 AI 활용 생물정보 워크숍 대한진단유전학회 교육센터"
+  },
+  {
+    "title": "AI 활용 생물정보 워크숍",
+    "source_url": "https://www.bioin.or.kr/EventEdc.do?bid=semina",
+    "start": "2026-12-11",
+    "end": "2026-12-25",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-11 ~  12-25 | 11913 예정 AI 활용 생물정보 워크숍 대한진단유전학회 교육센터 2026-12-11 ~  12-25 2026-10-23 ~  12-18 온라인 개최"
   },
   {
     "title": "ASP-DAC 2027 — Early bird",
@@ -3007,6 +3188,19 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "2026.12.11 | [행사/세미나]\n\t\t\t\tIUC 10주년 기념 국제학술대회 (2026.12.11） 11.24"
+  },
+  {
+    "title": "ISCA 2027 — Industry track paper submission (AoE)",
+    "start": "2026-12-13",
+    "end": "2026-12-13",
+    "kind": "논문 마감",
+    "location": "Atlanta, USA",
+    "source_url": "https://www.iscaconf.org/isca2027/",
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "bk21_code": "BKCSA034"
   },
   {
     "title": "12월 2026.12.15~2026.12.15 디지털 의료제품 국내 제도와 미국 시장진출 방안 전문가 세미나 참석자 모집 공고 대구테크노파크",
@@ -3427,6 +3621,27 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "December 17, 2026 | December 17, 2026 International Conference on Economics and Business Management (ICEBM) - Cairo, Egypt"
+  },
+  {
+    "title": "International Conference on Economics, Business and Marketing Management (ICEBMM)",
+    "source_url": "https://conferenceindex.org/event/international-conference-on-business-administration-management-and-economics-icbame-2027-february-kuala-lumpur-my",
+    "start": "2026-12-17",
+    "end": "2026-12-17",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "December 17, 2026 | December 17, 2026 International Conference on Economics, Business and Marketing Management (ICEBMM) - Rome, Italy"
   },
   {
     "title": "International Conference on Electrical Power and Energy Systems (ICEPES)",
@@ -4076,6 +4291,27 @@
     "evidence": "December 30, 2026 | December 30, 2026 International Conference on Computational Intelligence and Software Engineering (ICCISE) - Dubai, United Arab Emirates"
   },
   {
+    "title": "International Conference on Economics and Financial Management (ICEFM)",
+    "source_url": "https://conferenceindex.org/event/world-conference-on-cross-border-payments-and-liquidity-management-in-global-banks-wccplmgb-2027-january-bangkok-th",
+    "start": "2026-12-30",
+    "end": "2026-12-30",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "December 30, 2026 | December 30, 2026 International Conference on Economics and Financial Management (ICEFM) - Dubai, United Arab Emirates"
+  },
+  {
     "title": "International Conference on Energy Systems Engineering and Technology (ICESET)",
     "source_url": "https://conferenceindex.org/event/international-conference-on-fluid-flow-and-thermal-science-2027-october-barcelona-es",
     "start": "2026-12-30",
@@ -4095,6 +4331,27 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "December 30, 2026 | December 30, 2026 International Conference on Energy Systems Engineering and Technology (ICESET) - Honolulu, United States"
+  },
+  {
+    "title": "International Conference on Financial and Actuarial Sciences (ICFAS)",
+    "source_url": "https://conferenceindex.org/event/world-conference-on-cross-border-payments-and-liquidity-management-in-global-banks-wccplmgb-2027-january-bangkok-th",
+    "start": "2026-12-30",
+    "end": "2026-12-30",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "December 30, 2026 | December 30, 2026 International Conference on Financial and Actuarial Sciences (ICFAS) - Dubai, United Arab Emirates"
   },
   {
     "title": "International Conference on Intelligent Systems (ICIS)",
@@ -4299,6 +4556,19 @@
     "evidence": "2027년 1월 1 | [글로벌교육센터][토익]2027년 1월 1:1 전화·화상 외국어 프로그램 모집 26-12-03"
   },
   {
+    "title": "ACL 2027 — ARR submission",
+    "start": "2027-01-04",
+    "end": "2027-01-04",
+    "kind": "논문 마감",
+    "location": "Kyoto, Japan",
+    "source_url": "https://2027.aclweb.org/",
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "bk21_code": "BKCSA012"
+  },
+  {
     "title": "IDEC — 제14기 시스템반도체설계실무인력양성",
     "start": "2027-01-04",
     "end": "2027-04-23",
@@ -4374,6 +4644,26 @@
     "origin": "structured feed"
   },
   {
+    "title": "World Conference on Cross-Border Payments and Liquidity Management in Global Banks",
+    "source_url": "https://conferenceindex.org/event/world-conference-on-cross-border-payments-and-liquidity-management-in-global-banks-wccplmgb-2027-january-bangkok-th",
+    "start": "2027-01-05",
+    "end": "2027-01-05",
+    "location": "Bangkok, Thailand, Bangkok, Thailand",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled aggregator structured candidate — review source"
+  },
+  {
     "title": "理研よこはまキャンパス 冬の見学会",
     "source_url": "https://www.riken.jp/pr/events/",
     "start": "2027-01-05",
@@ -4387,11 +4677,43 @@
     "evidence": "2027年1月5日 | 2027年1月5日 理研よこはまキャンパス 冬の見学会 中学生 高校生 神奈川県横浜市"
   },
   {
+    "title": "CES 2027",
+    "start": "2027-01-06",
+    "end": "2027-01-09",
+    "kind": "전시",
+    "location": "Las Vegas Convention Center and other venues, USA",
+    "source_url": "https://exhibitors.ces.tech/8_0/floorplan/index.cfm?hallID=D&level=1&st=exhibitor",
+    "fields": [
+      "과학기술 행사"
+    ],
+    "origin": "official page checked 2026-12-08"
+  },
+  {
     "title": "International Conference on Intelligent Robotics and Applications",
     "source_url": "https://conferenceindex.org/event/international-conference-on-intelligent-robotics-and-applications-icira-2027-january-singapore-sg",
     "start": "2027-01-07",
     "end": "2027-01-08",
     "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled aggregator structured candidate — review source"
+  },
+  {
+    "title": "World Conference on Luxury Branding and Experiential Retail Strategies",
+    "source_url": "https://conferenceindex.org/event/world-conference-on-luxury-branding-and-experiential-retail-strategies-wclbers-2027-january-new-york-us",
+    "start": "2027-01-07",
+    "end": "2027-01-07",
+    "location": "New York, United States, New York, United States",
     "kind": "학회",
     "fields": [
       "TFT / Oxide TFT",
@@ -4470,6 +4792,19 @@
     "evidence": "2027.01.12~2027.01.12 | 1월 2027.01.12~2027.01.12 제약·바이오 글로벌 GMP 품질경영 및 Validation 고도화 실무교육 개최(1/12) 한국제약기술교육원"
   },
   {
+    "title": "CVPR 2027 — Tutorial proposal deadline (07:59 UTC)",
+    "start": "2027-01-12",
+    "end": "2027-01-12",
+    "kind": "교육 제안 마감",
+    "location": "",
+    "source_url": "https://cvpr.thecvf.com/Conferences/2027/Dates",
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "bk21_code": "BKCSA014"
+  },
+  {
     "title": "Optica Online Industry Meeting on Co-Packaged &amp; Pluggable Optics",
     "source_url": "https://www.optica.org/events/webinar/2027/january/co-packaged_pluggable_optics/",
     "start": "2027-01-12",
@@ -4521,6 +4856,19 @@
       "AI 반도체"
     ],
     "origin": "structured feed"
+  },
+  {
+    "title": "ICML 2027 — Abstract submission (AoE)",
+    "start": "2027-01-14",
+    "end": "2027-01-14",
+    "kind": "논문 마감",
+    "location": "",
+    "source_url": "https://icml.cc/Conferences/2027/Dates",
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "bk21_code": "BKCSA027"
   },
   {
     "title": "International Conference on Anthropology of Religion (ICAR)",
@@ -4879,6 +5227,26 @@
     "evidence": "January 21, 2027 | January 21, 2027 International Conference on Business Administration, Management and Economics (ICBAME) - Mandalay, Myanmar"
   },
   {
+    "title": "International Conference on Business, Management, Economics and Finance",
+    "source_url": "https://conferenceindex.org/event/international-conference-on-business-management-economics-and-finance-icbmef-2027-january-mandalay-mm",
+    "start": "2027-01-21",
+    "end": "2027-01-22",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled aggregator structured candidate — review source"
+  },
+  {
     "title": "International Conference on Business, Management, Economics and Finance (ICBMEF)",
     "source_url": "https://conferenceindex.org/event/balkan-ecommerce-summit-2027-april-sofia-bg",
     "start": "2027-01-21",
@@ -5085,6 +5453,19 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "January 21, 2027 | January 21, 2027 International Conference on Science, Society and Culture (ICSSC) - Maldives, Maldives"
+  },
+  {
+    "title": "ICML 2027 — Full paper submission (AoE)",
+    "start": "2027-01-22",
+    "end": "2027-01-22",
+    "kind": "논문 마감",
+    "location": "",
+    "source_url": "https://icml.cc/Conferences/2027/Dates",
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "bk21_code": "BKCSA027"
   },
   {
     "title": "ICEIC 2027",
@@ -5802,6 +6183,26 @@
     "origin": "labelled aggregator structured candidate — review source"
   },
   {
+    "title": "International Conference on Business Administration, Management and Economics",
+    "source_url": "https://conferenceindex.org/event/international-conference-on-business-administration-management-and-economics-icbame-2027-february-kuala-lumpur-my",
+    "start": "2027-02-11",
+    "end": "2027-02-12",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled aggregator structured candidate — review source"
+  },
+  {
     "title": "IEEE ISSCC 2027",
     "source_url": "https://calendar.vlsi.kr/events/isscc-2027/",
     "start": "2027-02-14",
@@ -5834,6 +6235,19 @@
       "반도체 소자 및 공정"
     ],
     "origin": "legacy V3.1 import — review source"
+  },
+  {
+    "title": "ISSCC 2027 — Tutorials and Advanced-Circuit-Design Forums",
+    "start": "2027-02-14",
+    "end": "2027-02-14",
+    "kind": "교육",
+    "location": "San Francisco, USA",
+    "source_url": "https://www.isscc.org/program-overview",
+    "fields": [
+      "과학기술 행사",
+      "반도체 소자 및 공정"
+    ],
+    "origin": "official page checked 2026-12-08"
   },
   {
     "title": "Networking Bingo &#8211; SSCS Women in Circuits | ISSCC 2027",
@@ -5886,7 +6300,7 @@
   },
   {
     "title": "Committee Luncheon – SSCS Women in Circuits | ISSCC 2027",
-    "source_url": "https://sscs.ieee.org/event/committee-luncheon-sscs-women-in-circuits-isscc-2027/",
+    "source_url": "https://sscs.ieee.org/events/category/women-in-circuits/",
     "start": "2027-02-15",
     "end": "2027-02-15",
     "location": "San Francisco Marriott Marquis &#8211; Room: Pacific A/B, 780 Mission St, San Francisco, CA, United States",
@@ -5944,6 +6358,18 @@
     "evidence": "17-18 February 2027 | 17th Dubai International Conference on Research in Life-Science & Healthcare, 17-18 February 2027 Dubai, United Arab Emirates online and in-person"
   },
   {
+    "title": "KOREA BUILD WEEK 2027",
+    "start": "2027-02-17",
+    "end": "2027-02-20",
+    "kind": "전시",
+    "location": "KINTEX, 고양, 대한민국",
+    "source_url": "https://koreabuild.co.kr/eng-kintex/",
+    "fields": [
+      "과학기술 행사"
+    ],
+    "origin": "official page checked 2026-12-08"
+  },
+  {
     "title": "SEMICON Korea 2027",
     "source_url": "https://semiconkorea.org/ko/about/overview",
     "start": "2027-02-17",
@@ -5956,6 +6382,19 @@
       "소재 및 나노 기술"
     ],
     "origin": "legacy V3.1 import — review source"
+  },
+  {
+    "title": "SEMICON Korea 2027",
+    "start": "2027-02-17",
+    "end": "2027-02-19",
+    "kind": "전시",
+    "location": "COEX, 서울, 대한민국",
+    "source_url": "https://www.semiconkorea.org/en/about/register",
+    "fields": [
+      "과학기술 행사",
+      "반도체 소자 및 공정"
+    ],
+    "origin": "official page checked 2026-12-08"
   },
   {
     "title": "International Conference on Applied Aerodynamics and Aeromechanics (ICAAA)",
@@ -6159,6 +6598,27 @@
     "origin": "structured feed"
   },
   {
+    "title": "The Creativity Workshop Online",
+    "source_url": "https://conferenceindex.org/event/world-conference-on-luxury-branding-and-experiential-retail-strategies-wclbers-2027-january-new-york-us",
+    "start": "2027-02-20",
+    "end": "2027-02-20",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "February 20, 2027 | February 20, 2027 The Creativity Workshop Online - New York, United States"
+  },
+  {
     "title": "SPIE Advanced Lithography + Patterning 2027",
     "source_url": "https://calendar.vlsi.kr/events/spie-lithography-2027/",
     "start": "2027-02-21",
@@ -6232,11 +6692,43 @@
     "origin": "labelled aggregator structured candidate — review source"
   },
   {
+    "title": "DSK 2027 드론쇼코리아",
+    "start": "2027-02-24",
+    "end": "2027-02-26",
+    "kind": "전시",
+    "location": "BEXCO, 부산, 대한민국",
+    "source_url": "https://www.droneshowkorea.com/",
+    "fields": [
+      "과학기술 행사"
+    ],
+    "origin": "official page checked 2026-12-08"
+  },
+  {
     "title": "International Multidisciplinary Conference on Emerging Trends in Research and Innovations",
     "source_url": "https://conferenceindex.org/event/international-multidisciplinary-conference-on-emerging-trends-in-research-and-innovations-imcetri-2027-february-bengaluru-in",
     "start": "2027-02-24",
     "end": "2027-02-25",
     "location": "Bengaluru, India, Bengaluru, India",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled aggregator structured candidate — review source"
+  },
+  {
+    "title": "International Conference on Business, Economics, Finance and Management Sciences",
+    "source_url": "https://conferenceindex.org/event/international-conference-on-business-economics-finance-and-management-sciences-icbefms-2027-february-new-delhi-in",
+    "start": "2027-02-25",
+    "end": "2027-02-26",
+    "location": "",
     "kind": "학회",
     "fields": [
       "TFT / Oxide TFT",
@@ -6499,6 +6991,18 @@
     "origin": "labelled aggregator structured candidate — review source"
   },
   {
+    "title": "스마트공장·자동화산업전 AW 2027",
+    "start": "2027-03-03",
+    "end": "2027-03-05",
+    "kind": "전시",
+    "location": "COEX, 서울, 대한민국",
+    "source_url": "https://business.coex.co.kr/post-exhibitions/스마트공장·자동화산업전aw/",
+    "fields": [
+      "과학기술 행사"
+    ],
+    "origin": "official page checked 2026-12-08"
+  },
+  {
     "title": "International Conference on Communications, Networking and Mobile Computing (ICCNMC)",
     "source_url": "https://conferenceindex.org/event/international-conference-on-intelligent-signal-processing-and-communication-systems-icispcs-2027-february-paris-fr",
     "start": "2027-03-04",
@@ -6636,6 +7140,18 @@
     "evidence": "09-10 March 2027 | 9th Singapore International Conference on Research in Life-Science & Healthcare, 09-10 March 2027 Singapore, Singapore online and in-person"
   },
   {
+    "title": "인터배터리 2027",
+    "start": "2027-03-10",
+    "end": "2027-03-12",
+    "kind": "전시",
+    "location": "COEX, 서울, 대한민국",
+    "source_url": "https://www.coex.co.kr/exhibitions/인터배터리-2027/",
+    "fields": [
+      "과학기술 행사"
+    ],
+    "origin": "official page checked 2026-12-08"
+  },
+  {
     "title": "International Conference on Computer and Software Engineering (ICCSE)",
     "source_url": "https://conferenceindex.org/event/international-conference-on-human-computer-interaction-ichci-2027-january-bangkok-th",
     "start": "2027-03-11",
@@ -6738,6 +7254,19 @@
       "Computer Science"
     ],
     "origin": "labelled aggregator structured candidate — review source"
+  },
+  {
+    "title": "ACM ISFPGA 2027",
+    "start": "2027-03-14",
+    "end": "2027-03-16",
+    "kind": "학회",
+    "location": "Berkeley, USA",
+    "source_url": "https://www.isfpga.org/",
+    "fields": [
+      "과학기술 행사",
+      "반도체 소자 및 공정"
+    ],
+    "origin": "official page checked 2026-12-08"
   },
   {
     "title": "2027 RIKEN BDR-CuSTOM Joint Organoid Symposium",
@@ -6845,6 +7374,48 @@
     "evidence": "16 Mar 2027 |  Fri 15 Jan 2027 Author Notification Tue 16 Mar 2027 Workshop"
   },
   {
+    "title": "International Conference on Economics and Financial Engineering (ICEFE)",
+    "source_url": "https://conferenceindex.org/event/world-conference-on-cross-border-payments-and-liquidity-management-in-global-banks-wccplmgb-2027-january-bangkok-th",
+    "start": "2027-03-18",
+    "end": "2027-03-18",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "March 18, 2027 | March 18, 2027 International Conference on Economics and Financial Engineering (ICEFE) - Prague, Czechia"
+  },
+  {
+    "title": "International Conference on Financial and Actuarial Sciences (ICFAS)",
+    "source_url": "https://conferenceindex.org/event/world-conference-on-cross-border-payments-and-liquidity-management-in-global-banks-wccplmgb-2027-january-bangkok-th",
+    "start": "2027-03-18",
+    "end": "2027-03-18",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "March 18, 2027 | March 18, 2027 International Conference on Financial and Actuarial Sciences (ICFAS) - Istanbul, Turkey"
+  },
+  {
     "title": "International Conference on Gender, Sex and Healthcare (ICGSH)",
     "source_url": "https://conferenceindex.org/event/international-conference-on-anesthesiology-and-critical-care-medicine-icaccm-2027-april-london-gb",
     "start": "2027-03-18",
@@ -6948,6 +7519,19 @@
     "evidence": "March 18, 2027 | March 18, 2027 International Conference on Pharmacology and Pharmaceutical Medicine (ICPPM) - Istanbul, Turkey"
   },
   {
+    "title": "HPCA 2027",
+    "start": "2027-03-20",
+    "end": "2027-03-24",
+    "kind": "학회",
+    "location": "Salt Lake City, USA",
+    "source_url": "https://hpca-conf.org/2027/",
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "bk21_code": "BKCSA018"
+  },
+  {
     "title": "IEEE IRPS 2027",
     "source_url": "https://calendar.vlsi.kr/events/irps-2027/",
     "start": "2027-03-21",
@@ -7002,23 +7586,17 @@
   },
   {
     "title": "DATE 2027",
-    "source_url": "https://calendar.vlsi.kr/events/date-2027/",
     "start": "2027-03-22",
     "end": "2027-03-24",
-    "location": "Dresden, Dresden, DE",
     "kind": "학회",
+    "location": "Dresden, Germany",
+    "source_url": "https://www.date-conference.com/",
     "fields": [
-      "TFT / Oxide TFT",
-      "LCD / OLED / Display",
-      "반도체 소자 및 공정",
-      "TFT 집적회로",
-      "AI 반도체",
-      "Micro LED / AR / VR",
-      "소재 및 나노 기술",
-      "센서",
-      "Computer Science"
+      "컴퓨터 사이언스",
+      "반도체 소자 및 공정"
     ],
-    "origin": "labelled aggregator structured candidate — review source"
+    "origin": "official page checked 2026-12-08",
+    "bk21_code": "BKCSA088"
   },
   {
     "title": "Journal Club: Current Status of Atomic Layer Etching and its Adoption to Low-k Fine Patterning: An Industrial Perspective",
@@ -7449,6 +8027,19 @@
       "Computer Science"
     ],
     "origin": "labelled aggregator structured candidate — review source"
+  },
+  {
+    "title": "ASPLOS 2027",
+    "start": "2027-04-11",
+    "end": "2027-04-15",
+    "kind": "학회",
+    "location": "Heraklion, Greece",
+    "source_url": "https://www.asplos-conference.org/asplos2027/",
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "bk21_code": "BKCSA013"
   },
   {
     "title": "International Conference on Mathematics, Science and Technology Education on May 12-14, 2027 in Kryvyi Rih, Ukraine — Submission Deadline",
@@ -8085,6 +8676,27 @@
     "evidence": "April 29, 2027 | April 29, 2027 International Conference on Economics and Business Management (ICEBM) - Singapore, Singapore"
   },
   {
+    "title": "International Conference on Economics, Management of Business, Innovation and Technology (ICEMBIT)",
+    "source_url": "https://conferenceindex.org/event/world-conference-on-cross-border-payments-and-liquidity-management-in-global-banks-wccplmgb-2027-january-bangkok-th",
+    "start": "2027-04-29",
+    "end": "2027-04-29",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "April 29, 2027 | April 29, 2027 International Conference on Economics, Management of Business, Innovation and Technology (ICEMBIT) - Singapore, Singapore"
+  },
+  {
     "title": "International Conference on Mathematics, Science and Technology Education on May 12-14, 2027 in Kryvyi Rih, Ukraine — Registration Deadline",
     "source_url": "https://conferenceindex.org/event/international-conference-on-mathematics-science-and-technology-education-2027-may-kryvyi-rih-ua",
     "start": "2027-05-01",
@@ -8214,6 +8826,19 @@
       "소재 및 나노 기술"
     ],
     "origin": "legacy V3.1 import — review source"
+  },
+  {
+    "title": "ACM CHI 2027",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "kind": "학회",
+    "location": "Pittsburgh, USA",
+    "source_url": "https://sigchi.org/events/chi-2027/",
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "bk21_code": "BKCSA003"
   },
   {
     "title": "Beijing International Conference on Research in Life-Science & Healthcare, 11-12 May 2027",
@@ -8400,6 +9025,27 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "May 13, 2027 | May 13, 2027 International Conference on Data Analysis and Decision Making (ICDADM) - Amsterdam, Netherlands"
+  },
+  {
+    "title": "International Conference on Economics and Financial Management (ICEFM)",
+    "source_url": "https://conferenceindex.org/event/world-conference-on-cross-border-payments-and-liquidity-management-in-global-banks-wccplmgb-2027-january-bangkok-th",
+    "start": "2027-05-13",
+    "end": "2027-05-13",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "May 13, 2027 | May 13, 2027 International Conference on Economics and Financial Management (ICEFM) - Tallinn, Estonia"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -8611,6 +9257,19 @@
     "evidence": "May 20, 2027 | May 20, 2027 International Conference on Computer Science and Applied Mathematics (ICCSAM) - Belgrade, Serbia"
   },
   {
+    "title": "IEEE INFOCOM 2027",
+    "start": "2027-05-24",
+    "end": "2027-05-27",
+    "kind": "학회",
+    "location": "Honolulu, USA",
+    "source_url": "https://www.comsoc.org/conferences-events/ieee-international-conference-computer-communications-2027",
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "bk21_code": "BKCSA017"
+  },
+  {
     "title": "Annual International Conference on Social Science and Education, Spain, 31 May-1 June 2027",
     "source_url": "https://conferencealerts.com/topic-listing?topic=Arts",
     "start": "2027-06-01",
@@ -8715,6 +9374,19 @@
     "evidence": "June 03, 2027 | June 03, 2027 International Conference on Statistics, Econometrics and Mathematics (ICSEM) - Sofia, Bulgaria"
   },
   {
+    "title": "ISCA 2027",
+    "start": "2027-06-05",
+    "end": "2027-06-09",
+    "kind": "학회",
+    "location": "Atlanta, USA",
+    "source_url": "https://www.iscaconf.org/isca2027/",
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "bk21_code": "BKCSA034"
+  },
+  {
     "title": "UDDAC 2027: 37th ACM SIGDA / IEEE CEDA University Demonstration at DAC, The Chips to Systems Conference — Submission deadline",
     "source_url": "https://dac.com/2027/program/uddac-2027-37th-acm-sigda-ieee-ceda-university-demonstration-at-dac-the-chips-to-systems-conference",
     "start": "2027-06-05",
@@ -8745,6 +9417,19 @@
     "origin": "legacy V3.1 import — review source"
   },
   {
+    "title": "SID Display Week 2027 — Technical Program",
+    "start": "2027-06-06",
+    "end": "2027-06-11",
+    "kind": "학회",
+    "location": "San Jose McEnery Convention Center, USA",
+    "source_url": "https://www.displayweek.org/exhibitors/ex-faq/",
+    "fields": [
+      "과학기술 행사",
+      "LCD / OLED / Display"
+    ],
+    "origin": "official page checked 2026-12-08"
+  },
+  {
     "title": "SID Display Week 2027 Exhibition",
     "source_url": "https://www.displayweek.org/exhibitors/ex-faq/",
     "start": "2027-06-08",
@@ -8757,6 +9442,19 @@
       "Micro LED / AR / VR"
     ],
     "origin": "legacy V3.1 import — review source"
+  },
+  {
+    "title": "SID Display Week 2027 — Exhibition",
+    "start": "2027-06-08",
+    "end": "2027-06-10",
+    "kind": "전시",
+    "location": "San Jose McEnery Convention Center, USA",
+    "source_url": "https://www.displayweek.org/exhibitors/ex-faq/",
+    "fields": [
+      "과학기술 행사",
+      "LCD / OLED / Display"
+    ],
+    "origin": "official page checked 2026-12-08"
   },
   {
     "title": "Twenty-Second International Conference on the Arts in Society, University of Western Australia, Perth, Australia, 9-11 June 2027",
@@ -8808,6 +9506,19 @@
     "origin": "legacy V3.1 import — review source"
   },
   {
+    "title": "CVPR 2027 — Workshops & Tutorials",
+    "start": "2027-06-20",
+    "end": "2027-06-21",
+    "kind": "교육",
+    "location": "",
+    "source_url": "https://cvpr.thecvf.com/Conferences/2027/Dates",
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "bk21_code": "BKCSA014"
+  },
+  {
     "title": "VLSI Symposium 2027",
     "source_url": "https://www.vlsisymposium.org/",
     "start": "2027-06-20",
@@ -8820,6 +9531,19 @@
       "소재 및 나노 기술"
     ],
     "origin": "legacy V3.1 import — review source"
+  },
+  {
+    "title": "CVPR 2027",
+    "start": "2027-06-22",
+    "end": "2027-06-24",
+    "kind": "학회",
+    "location": "",
+    "source_url": "https://cvpr.thecvf.com/Conferences/2027/Dates",
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "bk21_code": "BKCSA014"
   },
   {
     "title": "Seventeenth International Conference on Religion & Spirituality in Society, University of Grenoble-Alpes, Grenoble, France (24–25 June 2027)",
@@ -8982,6 +9706,27 @@
     "evidence": "15-17 July 2027 | 15th Twentieth Global Studies Conference, Sorbonne Université, Paris, France, 15-17 July 2027 Paris, France online and in-person"
   },
   {
+    "title": "The Creativity Workshop in New York City — Professional Development in Creativity",
+    "source_url": "https://conferenceindex.org/event/world-conference-on-luxury-branding-and-experiential-retail-strategies-wclbers-2027-january-new-york-us",
+    "start": "2027-07-24",
+    "end": "2027-07-24",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "July 24, 2027 | July 24, 2027 The Creativity Workshop in New York City — Professional Development in Creativity - New York, United States"
+  },
+  {
     "title": "Latin American Workshop on (LAWOFS) & (ISOPS)",
     "source_url": "https://ieee-sensors.org/conferences/?_sft_category=conference-sensors-in-spotlight&_sfm_conferences_group_date=01042001+21042026",
     "start": "2027-07-26",
@@ -9001,6 +9746,58 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "26-28 July 2027 | 26-28 July 2027 Curitiba, Brazil Latin American Workshop on (LAWOFS) & (ISOPS) LATIN AMERICAN WORKSHOP ON OPTICAL FIBER SENSORS (LAWOFS) & INTERNATIONAL SYMPOSIUM ON OPTICAL AND PHOTONIC SENSORS (ISOPS) 2027 We are pleased to announce that the 4th edition of the Latin American Workshop on Optical Fiber Sensors (LAWOFS) will be held in 2027 in conju"
+  },
+  {
+    "title": "ICML 2027 — Tutorials",
+    "start": "2027-08-01",
+    "end": "2027-08-01",
+    "kind": "교육",
+    "location": "",
+    "source_url": "https://icml.cc/Conferences/2027/Dates",
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "bk21_code": "BKCSA027"
+  },
+  {
+    "title": "ICML 2027",
+    "start": "2027-08-02",
+    "end": "2027-08-04",
+    "kind": "학회",
+    "location": "",
+    "source_url": "https://icml.cc/Conferences/2027/Dates",
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "bk21_code": "BKCSA027"
+  },
+  {
+    "title": "ICML 2027 — Workshops",
+    "start": "2027-08-05",
+    "end": "2027-08-06",
+    "kind": "워크숍",
+    "location": "",
+    "source_url": "https://icml.cc/Conferences/2027/Dates",
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "bk21_code": "BKCSA027"
+  },
+  {
+    "title": "ACL 2027",
+    "start": "2027-08-17",
+    "end": "2027-08-22",
+    "kind": "학회",
+    "location": "Kyoto, Japan",
+    "source_url": "https://2027.aclweb.org/",
+    "fields": [
+      "컴퓨터 사이언스"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "bk21_code": "BKCSA012"
   },
   {
     "title": "PsyCon Rome - International Conference on Psychology and Psychiatry, 14-15 September 2027",
