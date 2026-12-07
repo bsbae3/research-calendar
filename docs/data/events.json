@@ -2007,6 +2007,78 @@
     "origin": "structured feed"
   },
   {
+    "title": "IDEC — High-Speed Serial Link and CDR Designs — 교육 신청 시작",
+    "start": "2026-12-07",
+    "end": "2026-12-07",
+    "location": "한양대, 대한민국",
+    "country": "대한민국",
+    "delivery": "온라인",
+    "kind": "교육 신청 시작",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-07",
+    "application_end": "2027-01-05"
+  },
+  {
+    "title": "IDEC — 반도체 테스트 기술 및 고속 신호 이슈 — 교육 신청 시작",
+    "start": "2026-12-07",
+    "end": "2026-12-07",
+    "location": "한양대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면\t\t\t\t\t\t & \t\t\t\t\t\t온라인",
+    "kind": "교육 신청 시작",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-07",
+    "application_end": "2026-12-31"
+  },
+  {
+    "title": "IDEC — 신호처리 디지털 회로설계 — 교육 신청 시작",
+    "start": "2026-12-07",
+    "end": "2026-12-07",
+    "location": "충북대, 대한민국",
+    "country": "대한민국",
+    "delivery": "온라인",
+    "kind": "교육 신청 시작",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-07",
+    "application_end": "2026-12-29"
+  },
+  {
+    "title": "IDEC — 차세대 무선통신 및 레이더를 위한 위상배열 시스템 및 RFIC의 이해 — 교육 신청 시작",
+    "start": "2026-12-07",
+    "end": "2026-12-07",
+    "location": "한양대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육 신청 시작",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-07",
+    "application_end": "2026-12-31"
+  },
+  {
     "title": "International Conference on Humanities, Education, Social Science and Teaching (AGRC-CHEST)",
     "source_url": "https://conferenceindex.org/event/international-conference-on-human-computer-interaction-ichci-2027-january-bangkok-th",
     "start": "2026-12-07",
@@ -2109,6 +2181,32 @@
     "evidence": "2026-12-07 | 교육 [제6회 양자정보과학 겨울학교] 수강생 모집 안내(~12/14) 2026-12-07 27"
   },
   {
+    "title": "교육 [제6회 양자정보과학 겨울학교] 수강생 모집 안내(~12/14) 2026-12-07 35",
+    "source_url": "https://qcenter.kr/community/notice",
+    "start": "2026-12-07",
+    "end": "2026-12-07",
+    "location": "",
+    "kind": "세미나",
+    "fields": [
+      "양자컴퓨팅 / Quantum Computing"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-07 | 교육 [제6회 양자정보과학 겨울학교] 수강생 모집 안내(~12/14) 2026-12-07 35"
+  },
+  {
+    "title": "교육 [제6회 양자정보과학 겨울학교] 수강생 모집 안내(~12/14) 2026-12-07 35",
+    "source_url": "https://www.qcenter.kr/community/notice",
+    "start": "2026-12-07",
+    "end": "2026-12-07",
+    "location": "",
+    "kind": "교육",
+    "fields": [
+      "양자컴퓨팅 / Quantum Computing"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-07 | 교육 [제6회 양자정보과학 겨울학교] 수강생 모집 안내(~12/14) 2026-12-07 35"
+  },
+  {
     "title": "12.08.(화) [한국정책지식센터]제1179회「정책&지식」포럼 개최 안내(12월 8일(화)) 서울대학교 행정대학원 한국정책지식센터는 오는 2026년 12월 8일(화), 제1179회「정책&지식」포럼을 개최합니다.",
     "source_url": "https://snu.ac.kr/snunow/events/today",
     "start": "2026-12-08",
@@ -2153,6 +2251,42 @@
       "반도체 소자 및 공정"
     ],
     "origin": "structured feed"
+  },
+  {
+    "title": "IDEC — Analog IC 양산 설계 실무: 불량방지/수율, 신뢰성, PT/FT 고려사항",
+    "start": "2026-12-08",
+    "end": "2026-12-10",
+    "location": "부산대-아카데미, 대한민국",
+    "country": "대한민국",
+    "delivery": "온라인",
+    "kind": "교육",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/lst2/?type=lst2",
+    "origin": "IDEC official application table",
+    "application_start": "2026-11-12",
+    "application_end": "2026-12-04"
+  },
+  {
+    "title": "IDEC — 기초반도체물리소재소자",
+    "start": "2026-12-08",
+    "end": "2026-12-09",
+    "location": "연세대-아카데미, 대한민국",
+    "country": "대한민국",
+    "delivery": "온라인",
+    "kind": "교육",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/lst2/?type=lst2",
+    "origin": "IDEC official application table",
+    "application_start": "2026-11-19",
+    "application_end": "2026-12-04"
   },
   {
     "title": "International Summit on Trade, Legislation, Cognitive Science and Literature (AGRC-ISTLCL)",
@@ -2465,6 +2599,24 @@
     "evidence": "December 09, 2026 | December 09, 2026 Great International AI Native Summit (GAINS) - Bengaluru, India"
   },
   {
+    "title": "IDEC — [세미나] R&D 및 기업경영의 효율성 극대화를 위한 특허 경영 실무 — 교육 신청 시작",
+    "start": "2026-12-09",
+    "end": "2026-12-09",
+    "location": "본센터, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육 신청 시작",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-09",
+    "application_end": "2026-12-23"
+  },
+  {
     "title": "International Conference on Genetics, Cellular and Molecular Biology",
     "source_url": "https://conferenceindex.org/event/international-conference-on-intelligent-information-and-engineering-systems-iciies-2027-january-london-gb",
     "start": "2026-12-09",
@@ -2754,18 +2906,40 @@
     "origin": "official page checked 2026-12-08"
   },
   {
-    "title": "IDEC — 무선 통신 및 레이다 센싱용 RF 시스템 설계 — 교육 신청 마감",
+    "title": "IDEC — High-Speed Interface: Clock Generation Basics",
     "start": "2026-12-10",
-    "end": "2026-12-10",
-    "source_url": "https://www.idec.or.kr/main/",
-    "kind": "교육 신청 마감",
-    "location": "대한민국",
+    "end": "2026-12-11",
+    "location": "성균관대-아카데미, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육",
     "fields": [
       "반도체 소자 및 공정",
       "TFT 집적회로"
     ],
-    "origin": "official page checked 2026-11-24",
-    "organizer": "IDEC"
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/lst2/?type=lst2",
+    "origin": "IDEC official application table",
+    "application_start": "2026-11-19",
+    "application_end": "2026-12-01"
+  },
+  {
+    "title": "IDEC — 무선 통신 및 레이다 센싱용 RF 시스템 설계 — 교육 신청 마감",
+    "start": "2026-12-10",
+    "end": "2026-12-10",
+    "location": "부산대-아카데미, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면\t\t\t\t\t\t & \t\t\t\t\t\t온라인",
+    "kind": "교육 신청 마감",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/lst2/?type=lst2",
+    "origin": "IDEC official application table",
+    "application_start": "2026-11-12",
+    "application_end": "2026-12-10"
   },
   {
     "title": "International Conference on Artificial Neural Networks Engineering (ICANNE)",
@@ -3115,6 +3289,42 @@
     "origin": "legacy V3.1 import — review source"
   },
   {
+    "title": "IDEC — ARM Cortex-M 프로세서 기반의 FreeRTOS 포팅 및 활용 — 교육 신청 시작",
+    "start": "2026-12-11",
+    "end": "2026-12-11",
+    "location": "전남대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면\t\t\t\t\t\t & \t\t\t\t\t\t온라인",
+    "kind": "교육 신청 시작",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-11",
+    "application_end": "2027-01-07"
+  },
+  {
+    "title": "IDEC — 다층신경망 기반 비선형전력증폭기 선형화 설계 및 실습 — 교육 신청 마감",
+    "start": "2026-12-11",
+    "end": "2026-12-11",
+    "location": "성균관대-아카데미, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육 신청 마감",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/lst2/?type=lst2",
+    "origin": "IDEC official application table",
+    "application_start": "2026-11-30",
+    "application_end": "2026-12-11"
+  },
+  {
     "title": "International Workshop on Augmented Reality in Education (AREDU)",
     "source_url": "https://conferenceindex.org/event/international-conference-on-mathematics-science-and-technology-education-2027-may-kryvyi-rih-ua",
     "start": "2026-12-11",
@@ -3190,6 +3400,42 @@
     "evidence": "2026.12.11 | [행사/세미나]\n\t\t\t\tIUC 10주년 기념 국제학술대회 (2026.12.11） 11.24"
   },
   {
+    "title": "IDEC — 고속 유선 인터페이스 회로 및 시스템 — 교육 신청 마감",
+    "start": "2026-12-12",
+    "end": "2026-12-12",
+    "location": "경북대, 대한민국",
+    "country": "대한민국",
+    "delivery": "온라인",
+    "kind": "교육 신청 마감",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-11-17",
+    "application_end": "2026-12-12"
+  },
+  {
+    "title": "IDEC — 우주 반도체 설계 및 영향 평가 — 교육 신청 마감",
+    "start": "2026-12-13",
+    "end": "2026-12-13",
+    "location": "한양대-아카데미, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육 신청 마감",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/lst2/?type=lst2",
+    "origin": "IDEC official application table",
+    "application_start": "2026-10-20",
+    "application_end": "2026-12-13"
+  },
+  {
     "title": "ISCA 2027 — Industry track paper submission (AoE)",
     "start": "2026-12-13",
     "end": "2026-12-13",
@@ -3201,6 +3447,60 @@
     ],
     "origin": "official page checked 2026-12-08",
     "bk21_code": "BKCSA034"
+  },
+  {
+    "title": "IDEC — RF 회로 설계 기초 — 교육 신청 마감",
+    "start": "2026-12-14",
+    "end": "2026-12-14",
+    "location": "한양대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육 신청 마감",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-11-06",
+    "application_end": "2026-12-14"
+  },
+  {
+    "title": "IDEC — 무선 통신 및 레이다 센싱용 RF 시스템 설계",
+    "start": "2026-12-14",
+    "end": "2026-12-17",
+    "location": "부산대-아카데미, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면\t\t\t\t\t\t & \t\t\t\t\t\t온라인",
+    "kind": "교육",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/lst2/?type=lst2",
+    "origin": "IDEC official application table",
+    "application_start": "2026-11-12",
+    "application_end": "2026-12-10"
+  },
+  {
+    "title": "IDEC — 정밀 아날로그 회로의 잡음 저감 기법 — 교육 신청 시작",
+    "start": "2026-12-14",
+    "end": "2026-12-14",
+    "location": "한양대, 대한민국",
+    "country": "대한민국",
+    "delivery": "온라인",
+    "kind": "교육 신청 시작",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-14",
+    "application_end": "2027-01-13"
   },
   {
     "title": "12월 2026.12.15~2026.12.15 디지털 의료제품 국내 제도와 미국 시장진출 방안 전문가 세미나 참석자 모집 공고 대구테크노파크",
@@ -3222,6 +3522,24 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "2026.12.15~2026.12.15 | 12월 2026.12.15~2026.12.15 디지털 의료제품 국내 제도와 미국 시장진출 방안 전문가 세미나 참석자 모집 공고 대구테크노파크"
+  },
+  {
+    "title": "IDEC — RTL-to-GDSII 실무를 위한 디지털 집적회로 이론 및 설계 — 교육 신청 마감",
+    "start": "2026-12-15",
+    "end": "2026-12-15",
+    "location": "경북대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육 신청 마감",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-11-23",
+    "application_end": "2026-12-15"
   },
   {
     "title": "12월 2026.12.16~2026.12.16 2026 Waters Informatics Educational Seminar 워터스코리아",
@@ -3308,6 +3626,42 @@
     "evidence": "16-17 December 2026 | 16th Bali – International Conference on Social Science & Humanities, 16-17 December 2026 Bali, Indonesia online and in-person"
   },
   {
+    "title": "IDEC — Digital LDO Regulator: Reactive to Predictive",
+    "start": "2026-12-16",
+    "end": "2026-12-17",
+    "location": "성균관대-아카데미, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/lst2/?type=lst2",
+    "origin": "IDEC official application table",
+    "application_start": "2026-11-11",
+    "application_end": "2026-11-30"
+  },
+  {
+    "title": "IDEC — 고속 메모리 인터페이스 회로 개론 — 교육 신청 마감",
+    "start": "2026-12-16",
+    "end": "2026-12-16",
+    "location": "한양대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면\t\t\t\t\t\t & \t\t\t\t\t\t온라인",
+    "kind": "교육 신청 마감",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-11-16",
+    "application_end": "2026-12-16"
+  },
+  {
     "title": "International Conference on Computer Science, Machine Learning and Artificial Intelligence (ICCSMLAI)",
     "source_url": "https://conferenceindex.org/event/international-multidisciplinary-conference-on-emerging-trends-in-research-and-innovations-imcetri-2027-february-bengaluru-in",
     "start": "2026-12-16",
@@ -3390,6 +3744,60 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "2026.12.17~2026.12.17 | 12월 2026.12.17~2026.12.17 2026 바이오헬스 미래인재 Awards · Forum 보건복지부, 한국보건산업진흥원, 한림의학원"
+  },
+  {
+    "title": "IDEC — RF 회로 설계 기초",
+    "start": "2026-12-17",
+    "end": "2026-12-17",
+    "location": "한양대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-11-06",
+    "application_end": "2026-12-14"
+  },
+  {
+    "title": "IDEC — 고속 유선 인터페이스 회로 및 시스템",
+    "start": "2026-12-17",
+    "end": "2026-12-18",
+    "location": "경북대, 대한민국",
+    "country": "대한민국",
+    "delivery": "온라인",
+    "kind": "교육",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-11-17",
+    "application_end": "2026-12-12"
+  },
+  {
+    "title": "IDEC — 우주 반도체 설계 및 영향 평가",
+    "start": "2026-12-17",
+    "end": "2026-12-18",
+    "location": "한양대-아카데미, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/lst2/?type=lst2",
+    "origin": "IDEC official application table",
+    "application_start": "2026-10-20",
+    "application_end": "2026-12-13"
   },
   {
     "title": "International Conference on Artificial Intelligence and Neural Networks (ICAINN)",
@@ -3686,6 +4094,27 @@
     "evidence": "December 17, 2026 | December 17, 2026 International Conference on Energy Systems (ICES) - Cairo, Egypt"
   },
   {
+    "title": "International Conference on Hematology, Immunology and Transfusion Medicine (ICHITM)",
+    "source_url": "https://conferenceindex.org/event/allergy-conference-air-freedom-2027-january-bali-id",
+    "start": "2026-12-17",
+    "end": "2026-12-17",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "December 17, 2026 | December 17, 2026 International Conference on Hematology, Immunology and Transfusion Medicine (ICHITM) - Vientiane, Laos"
+  },
+  {
     "title": "International Conference on Islam and Democracy (ICID)",
     "source_url": "https://conferenceindex.org/event/international-academic-course-in-quranic-studies-quranic-2027-january-goshen-ca",
     "start": "2026-12-17",
@@ -3791,6 +4220,24 @@
     "evidence": "2026-12-17 | ⦁ [12.17] 3차 BESS 중앙계약시장 제도 변화와 기업 대응전략 세미나 2026-12-17"
   },
   {
+    "title": "IDEC — 에너지 하베스팅용 저전력 아날로그 및 전력관리 집적회로 기술 — 교육 신청 마감",
+    "start": "2026-12-18",
+    "end": "2026-12-18",
+    "location": "성균관대-아카데미, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육 신청 마감",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/lst2/?type=lst2",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-01",
+    "application_end": "2026-12-18"
+  },
+  {
     "title": "QIP 2027 — Early bird registration",
     "start": "2026-12-20",
     "end": "2026-12-20",
@@ -3826,6 +4273,78 @@
       "AI 반도체"
     ],
     "origin": "legacy V3.1 import — review source"
+  },
+  {
+    "title": "IDEC — Noise 및 EMI/EMC를 고려한 회로 및 PCB 설계 기술 — 교육 신청 마감",
+    "start": "2026-12-21",
+    "end": "2026-12-21",
+    "location": "금오공대-아카데미, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육 신청 마감",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/lst2/?type=lst2",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-01",
+    "application_end": "2026-12-21"
+  },
+  {
+    "title": "IDEC — RTL-to-GDSII 실무를 위한 디지털 집적회로 이론 및 설계",
+    "start": "2026-12-21",
+    "end": "2026-12-23",
+    "location": "경북대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-11-23",
+    "application_end": "2026-12-15"
+  },
+  {
+    "title": "IDEC — 고속 메모리 인터페이스 회로 개론",
+    "start": "2026-12-21",
+    "end": "2026-12-22",
+    "location": "한양대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면\t\t\t\t\t\t & \t\t\t\t\t\t온라인",
+    "kind": "교육",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-11-16",
+    "application_end": "2026-12-16"
+  },
+  {
+    "title": "IDEC — 다층신경망 기반 비선형전력증폭기 선형화 설계 및 실습",
+    "start": "2026-12-21",
+    "end": "2026-12-23",
+    "location": "성균관대-아카데미, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/lst2/?type=lst2",
+    "origin": "IDEC official application table",
+    "application_start": "2026-11-30",
+    "application_end": "2026-12-11"
   },
   {
     "title": "Pure & Applied Sciences International Conference, 21-22 December 2026, Bangkok",
@@ -3918,6 +4437,42 @@
       "소재 및 나노 기술"
     ],
     "origin": "legacy V3.1 import — review source"
+  },
+  {
+    "title": "IDEC — [세미나] R&D 및 기업경영의 효율성 극대화를 위한 특허 경영 실무 — 교육 신청 마감",
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "location": "본센터, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육 신청 마감",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-09",
+    "application_end": "2026-12-23"
+  },
+  {
+    "title": "IDEC — 디스플레이 회로설계 기초 — 교육 신청 마감",
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "location": "한양대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육 신청 마감",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-11-06",
+    "application_end": "2026-12-23"
   },
   {
     "title": "International Conference on Applied Physics and Materials Science (ICAPMS)",
@@ -4067,6 +4622,96 @@
     "evidence": "December 24, 2026 | December 24, 2026 International Conference on Systems and Software Engineering (ICSSE) - Istanbul, Turkey"
   },
   {
+    "title": "IDEC — PLL 설계 — 교육 신청 마감",
+    "start": "2026-12-27",
+    "end": "2026-12-27",
+    "location": "경북대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육 신청 마감",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-03",
+    "application_end": "2026-12-27"
+  },
+  {
+    "title": "IDEC — Noise 및 EMI/EMC를 고려한 회로 및 PCB 설계 기술",
+    "start": "2026-12-28",
+    "end": "2026-12-30",
+    "location": "금오공대-아카데미, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/lst2/?type=lst2",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-01",
+    "application_end": "2026-12-21"
+  },
+  {
+    "title": "IDEC — [세미나] R&D 및 기업경영의 효율성 극대화를 위한 특허 경영 실무",
+    "start": "2026-12-28",
+    "end": "2026-12-28",
+    "location": "본센터, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "세미나",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-09",
+    "application_end": "2026-12-23"
+  },
+  {
+    "title": "IDEC — 디스플레이 회로설계 기초",
+    "start": "2026-12-28",
+    "end": "2026-12-30",
+    "location": "한양대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-11-06",
+    "application_end": "2026-12-23"
+  },
+  {
+    "title": "IDEC — 에너지 하베스팅용 저전력 아날로그 및 전력관리 집적회로 기술",
+    "start": "2026-12-28",
+    "end": "2026-12-30",
+    "location": "성균관대-아카데미, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/lst2/?type=lst2",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-01",
+    "application_end": "2026-12-18"
+  },
+  {
     "title": "ITC 2027 — Abstract submission",
     "source_url": "https://www.itc2027.org/",
     "start": "2026-12-28",
@@ -4079,6 +4724,63 @@
       "TFT 집적회로"
     ],
     "origin": "manual import"
+  },
+  {
+    "title": "IDEC — 신호처리 디지털 회로설계 — 교육 신청 마감",
+    "start": "2026-12-29",
+    "end": "2026-12-29",
+    "location": "충북대, 대한민국",
+    "country": "대한민국",
+    "delivery": "온라인",
+    "kind": "교육 신청 마감",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-07",
+    "application_end": "2026-12-29"
+  },
+  {
+    "title": "IDEC — 집적회로 기초 실무교육(full custom IC 설계_Layout) — 교육 신청 마감",
+    "start": "2026-12-30",
+    "end": "2026-12-30",
+    "location": "전남대-아카데미, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면\t\t\t\t\t\t & \t\t\t\t\t\t온라인",
+    "kind": "교육 신청 마감",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/lst2/?type=lst2",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-02",
+    "application_end": "2026-12-30"
+  },
+  {
+    "title": "International Conference on Antibiotics and Antibiotic Resistance (ICAAR)",
+    "source_url": "https://conferenceindex.org/event/allergy-conference-air-freedom-2027-january-bali-id",
+    "start": "2026-12-30",
+    "end": "2026-12-30",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "December 30, 2026 | December 30, 2026 International Conference on Antibiotics and Antibiotic Resistance (ICAAR) - Vienna, Austria"
   },
   {
     "title": "International Conference on Business Administration, Management and Economics (ICBAME)",
@@ -4163,6 +4865,27 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "December 30, 2026 | December 30, 2026 International Conference on Business, Management, Economics and Finance (ICBMEF) - Dubai, United Arab Emirates"
+  },
+  {
+    "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
+    "source_url": "https://conferenceindex.org/event/international-conference-on-cardiology-and-cardiac-surgery-icccs-2027-february-bangkok-th",
+    "start": "2026-12-30",
+    "end": "2026-12-30",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "December 30, 2026 | December 30, 2026 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Vienna, Austria"
   },
   {
     "title": "International Conference on Chemical, Biological and Environmental Engineering (ICCBEE)",
@@ -4291,6 +5014,27 @@
     "evidence": "December 30, 2026 | December 30, 2026 International Conference on Computational Intelligence and Software Engineering (ICCISE) - Dubai, United Arab Emirates"
   },
   {
+    "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
+    "source_url": "https://conferenceindex.org/event/plastic-reconstructive-and-aesthetic-surgery-conference-restore-art-2027-january-bali-id",
+    "start": "2026-12-30",
+    "end": "2026-12-30",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "December 30, 2026 | December 30, 2026 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Vienna, Austria"
+  },
+  {
     "title": "International Conference on Economics and Financial Management (ICEFM)",
     "source_url": "https://conferenceindex.org/event/world-conference-on-cross-border-payments-and-liquidity-management-in-global-banks-wccplmgb-2027-january-bangkok-th",
     "start": "2026-12-30",
@@ -4373,6 +5117,48 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "December 30, 2026 | December 30, 2026 International Conference on Intelligent Systems (ICIS) - Vienna, Austria"
+  },
+  {
+    "title": "International Conference on Medical and Health Sciences (ICMHS)",
+    "source_url": "https://conferenceindex.org/event/pathology-conference-lablink-2027-january-bali-id",
+    "start": "2026-12-30",
+    "end": "2026-12-30",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "December 30, 2026 | December 30, 2026 International Conference on Medical and Health Sciences (ICMHS) - Vienna, Austria"
+  },
+  {
+    "title": "International Conference on Medical, Biological and Pharmaceutical Sciences (ICMBPS)",
+    "source_url": "https://conferenceindex.org/event/allergy-conference-air-freedom-2027-january-bali-id",
+    "start": "2026-12-30",
+    "end": "2026-12-30",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "December 30, 2026 | December 30, 2026 International Conference on Medical, Biological and Pharmaceutical Sciences (ICMBPS) - Dubai, United Arab Emirates"
   },
   {
     "title": "International Conference on Medicine and Pharmacological Sciences (ICMPS)",
@@ -4543,6 +5329,42 @@
     "evidence": "December 30, 2026 | December 30, 2026 International Conference on Telecommunications and Data Communications (ICTDC) - Dubai, United Arab Emirates"
   },
   {
+    "title": "IDEC — 반도체 테스트 기술 및 고속 신호 이슈 — 교육 신청 마감",
+    "start": "2026-12-31",
+    "end": "2026-12-31",
+    "location": "한양대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면\t\t\t\t\t\t & \t\t\t\t\t\t온라인",
+    "kind": "교육 신청 마감",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-07",
+    "application_end": "2026-12-31"
+  },
+  {
+    "title": "IDEC — 차세대 무선통신 및 레이더를 위한 위상배열 시스템 및 RFIC의 이해 — 교육 신청 마감",
+    "start": "2026-12-31",
+    "end": "2026-12-31",
+    "location": "한양대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육 신청 마감",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-07",
+    "application_end": "2026-12-31"
+  },
+  {
     "title": "[글로벌교육센터][토익]2027년 1월 1:1 전화·화상 외국어 프로그램 모집",
     "source_url": "https://knu.ac.kr/wbbs/wbbs/main/main.action",
     "start": "2027-01-01",
@@ -4556,6 +5378,24 @@
     "evidence": "2027년 1월 1 | [글로벌교육센터][토익]2027년 1월 1:1 전화·화상 외국어 프로그램 모집 26-12-03"
   },
   {
+    "title": "IDEC — NAND Flash메모리 반도체 기초 — 교육 신청 마감",
+    "start": "2027-01-02",
+    "end": "2027-01-02",
+    "location": "경북대, 대한민국",
+    "country": "대한민국",
+    "delivery": "온라인",
+    "kind": "교육 신청 마감",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-03",
+    "application_end": "2027-01-02"
+  },
+  {
     "title": "ACL 2027 — ARR submission",
     "start": "2027-01-04",
     "end": "2027-01-04",
@@ -4567,6 +5407,60 @@
     ],
     "origin": "official page checked 2026-12-08",
     "bk21_code": "BKCSA012"
+  },
+  {
+    "title": "IDEC — PLL 설계",
+    "start": "2027-01-04",
+    "end": "2027-01-05",
+    "location": "경북대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-03",
+    "application_end": "2026-12-27"
+  },
+  {
+    "title": "IDEC — 반도체 테스트 기술 및 고속 신호 이슈",
+    "start": "2027-01-04",
+    "end": "2027-01-05",
+    "location": "한양대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면\t\t\t\t\t\t & \t\t\t\t\t\t온라인",
+    "kind": "교육",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-07",
+    "application_end": "2026-12-31"
+  },
+  {
+    "title": "IDEC — 신호처리 디지털 회로설계",
+    "start": "2027-01-04",
+    "end": "2027-01-06",
+    "location": "충북대, 대한민국",
+    "country": "대한민국",
+    "delivery": "온라인",
+    "kind": "교육",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-07",
+    "application_end": "2026-12-29"
   },
   {
     "title": "IDEC — 제14기 시스템반도체설계실무인력양성",
@@ -4584,6 +5478,24 @@
     "fee": "무료",
     "audience": "학부 졸업(예정)자",
     "delivery": "오프라인"
+  },
+  {
+    "title": "IDEC — 집적회로 기초 실무교육(full custom IC 설계_Layout)",
+    "start": "2027-01-04",
+    "end": "2027-01-06",
+    "location": "전남대-아카데미, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면\t\t\t\t\t\t & \t\t\t\t\t\t온라인",
+    "kind": "교육",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/lst2/?type=lst2",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-02",
+    "application_end": "2026-12-30"
   },
   {
     "title": "International Academic Course in Qur’anic Studies",
@@ -4644,6 +5556,36 @@
     "origin": "structured feed"
   },
   {
+    "title": "General-Purpose AI Agents for Analog and Mixed-Signal IC Design w/ Zhishuai Zhang | SSCS Webinars for Young Excellence",
+    "source_url": "https://sscs.ieee.org/events/category/young-professionals/",
+    "start": "2027-01-05",
+    "end": "2027-01-05",
+    "location": "Online",
+    "kind": "세미나",
+    "fields": [
+      "AI 반도체"
+    ],
+    "origin": "structured feed"
+  },
+  {
+    "title": "IDEC — High-Speed Serial Link and CDR Designs — 교육 신청 마감",
+    "start": "2027-01-05",
+    "end": "2027-01-05",
+    "location": "한양대, 대한민국",
+    "country": "대한민국",
+    "delivery": "온라인",
+    "kind": "교육 신청 마감",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-07",
+    "application_end": "2027-01-05"
+  },
+  {
     "title": "World Conference on Cross-Border Payments and Liquidity Management in Global Banks",
     "source_url": "https://conferenceindex.org/event/world-conference-on-cross-border-payments-and-liquidity-management-in-global-banks-wccplmgb-2027-january-bangkok-th",
     "start": "2027-01-05",
@@ -4689,10 +5631,264 @@
     "origin": "official page checked 2026-12-08"
   },
   {
+    "title": "IDEC — NAND Flash메모리 반도체 기초",
+    "start": "2027-01-06",
+    "end": "2027-01-08",
+    "location": "경북대, 대한민국",
+    "country": "대한민국",
+    "delivery": "온라인",
+    "kind": "교육",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-03",
+    "application_end": "2027-01-02"
+  },
+  {
+    "title": "IDEC — 차세대 무선통신 및 레이더를 위한 위상배열 시스템 및 RFIC의 이해",
+    "start": "2027-01-06",
+    "end": "2027-01-08",
+    "location": "한양대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-07",
+    "application_end": "2026-12-31"
+  },
+  {
+    "title": "Allergy Conference",
+    "source_url": "https://conferenceindex.org/event/allergy-conference-air-freedom-2027-january-bali-id",
+    "start": "2027-01-07",
+    "end": "2027-01-07",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled aggregator structured candidate — review source"
+  },
+  {
+    "title": "Allied Health Conference",
+    "source_url": "https://conferenceindex.org/event/allied-health-conference-allicare-2027-january-bali-id",
+    "start": "2027-01-07",
+    "end": "2027-01-07",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled aggregator structured candidate — review source"
+  },
+  {
+    "title": "Cataract Conference",
+    "source_url": "https://conferenceindex.org/event/cataract-conference-eye-summit-2027-january-bali-id",
+    "start": "2027-01-07",
+    "end": "2027-01-07",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled aggregator structured candidate — review source"
+  },
+  {
+    "title": "Clinical Sciences Exchange",
+    "source_url": "https://conferenceindex.org/event/clinical-sciences-exchange-clinscix-2027-january-bali-id",
+    "start": "2027-01-07",
+    "end": "2027-01-07",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled aggregator structured candidate — review source"
+  },
+  {
+    "title": "Critical Care Medicine Conference",
+    "source_url": "https://conferenceindex.org/event/critical-care-medicine-conference-life-support-2027-january-bali-id",
+    "start": "2027-01-07",
+    "end": "2027-01-07",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled aggregator structured candidate — review source"
+  },
+  {
+    "title": "Global Medical Intelligence Conference",
+    "source_url": "https://conferenceindex.org/event/global-medical-intelligence-conference-medintel-2027-january-bali-id",
+    "start": "2027-01-07",
+    "end": "2027-01-07",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled aggregator structured candidate — review source"
+  },
+  {
+    "title": "IDEC — ARM Cortex-M 프로세서 기반의 FreeRTOS 포팅 및 활용 — 교육 신청 마감",
+    "start": "2027-01-07",
+    "end": "2027-01-07",
+    "location": "전남대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면\t\t\t\t\t\t & \t\t\t\t\t\t온라인",
+    "kind": "교육 신청 마감",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-11",
+    "application_end": "2027-01-07"
+  },
+  {
     "title": "International Conference on Intelligent Robotics and Applications",
     "source_url": "https://conferenceindex.org/event/international-conference-on-intelligent-robotics-and-applications-icira-2027-january-singapore-sg",
     "start": "2027-01-07",
     "end": "2027-01-08",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled aggregator structured candidate — review source"
+  },
+  {
+    "title": "Pathology Conference",
+    "source_url": "https://conferenceindex.org/event/pathology-conference-lablink-2027-january-bali-id",
+    "start": "2027-01-07",
+    "end": "2027-01-07",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled aggregator structured candidate — review source"
+  },
+  {
+    "title": "Physical Therapy Conference",
+    "source_url": "https://conferenceindex.org/event/physical-therapy-conference-movewell-2027-january-bali-id",
+    "start": "2027-01-07",
+    "end": "2027-01-07",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled aggregator structured candidate — review source"
+  },
+  {
+    "title": "Pioneering Medical Futures Summit",
+    "source_url": "https://conferenceindex.org/event/pioneering-medical-futures-summit-innoheal-2027-january-bali-id",
+    "start": "2027-01-07",
+    "end": "2027-01-07",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled aggregator structured candidate — review source"
+  },
+  {
+    "title": "Plastic, Reconstructive and Aesthetic Surgery Conference",
+    "source_url": "https://conferenceindex.org/event/plastic-reconstructive-and-aesthetic-surgery-conference-restore-art-2027-january-bali-id",
+    "start": "2027-01-07",
+    "end": "2027-01-07",
     "location": "",
     "kind": "학회",
     "fields": [
@@ -4727,6 +5923,24 @@
       "Computer Science"
     ],
     "origin": "labelled aggregator structured candidate — review source"
+  },
+  {
+    "title": "IDEC — Full custom IC 설계 기초 — 교육 신청 마감",
+    "start": "2027-01-08",
+    "end": "2027-01-08",
+    "location": "충북대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육 신청 마감",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-04",
+    "application_end": "2027-01-08"
   },
   {
     "title": "International Conference on Education, Business and Social Science ICONFEBSS on January 30, 2027 in Melbourne, Australia — abstract submission deadline",
@@ -4771,6 +5985,24 @@
     "evidence": "2027.01.11~2027.01.13 | 1월 2027.01.11~2027.01.13 제14회 NAPA 국제학술대회 개최 NAPA"
   },
   {
+    "title": "IDEC — High-Speed Serial Link and CDR Designs",
+    "start": "2027-01-11",
+    "end": "2027-01-12",
+    "location": "한양대, 대한민국",
+    "country": "대한민국",
+    "delivery": "온라인",
+    "kind": "교육",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-07",
+    "application_end": "2027-01-05"
+  },
+  {
     "title": "1월 2027.01.12~2027.01.12 제약·바이오 글로벌 GMP 품질경영 및 Validation 고도화 실무교육 개최(1/12) 한국제약기술교육원",
     "source_url": "https://www.bioin.or.kr/index.do",
     "start": "2027-01-12",
@@ -4803,6 +6035,24 @@
     ],
     "origin": "official page checked 2026-12-08",
     "bk21_code": "BKCSA014"
+  },
+  {
+    "title": "IDEC — ARM Cortex-M 프로세서 기반의 FreeRTOS 포팅 및 활용",
+    "start": "2027-01-12",
+    "end": "2027-01-14",
+    "location": "전남대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면\t\t\t\t\t\t & \t\t\t\t\t\t온라인",
+    "kind": "교육",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-11",
+    "application_end": "2027-01-07"
   },
   {
     "title": "Optica Online Industry Meeting on Co-Packaged &amp; Pluggable Optics",
@@ -4846,12 +6096,60 @@
     "evidence": "2027.01.13~2027.01.15 | 1월 2027.01.13~2027.01.15 2027년 한국줄기세포학회 동계학술대회 한국줄기세포학회"
   },
   {
+    "title": "IDEC — Full custom IC 설계 기초",
+    "start": "2027-01-13",
+    "end": "2027-01-19",
+    "location": "충북대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-04",
+    "application_end": "2027-01-08"
+  },
+  {
+    "title": "IDEC — 정밀 아날로그 회로의 잡음 저감 기법 — 교육 신청 마감",
+    "start": "2027-01-13",
+    "end": "2027-01-13",
+    "location": "한양대, 대한민국",
+    "country": "대한민국",
+    "delivery": "온라인",
+    "kind": "교육 신청 마감",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-14",
+    "application_end": "2027-01-13"
+  },
+  {
     "title": "OJ-SSCS Webinar: The Interconnect Bottleneck: Chiplet, 3D-IC, and Photonic Paths to Next-Generation Compute | SSCS January Technical Webinar",
     "source_url": "https://sscs.ieee.org/events/category/upcoming-events/",
     "start": "2027-01-13",
     "end": "2027-01-13",
     "location": "Online",
     "kind": "학회",
+    "fields": [
+      "AI 반도체"
+    ],
+    "origin": "structured feed"
+  },
+  {
+    "title": "OJ-SSCS Webinar: The Interconnect Bottleneck: Chiplet, 3D-IC, and Photonic Paths to Next-Generation Compute | SSCS January Technical Webinar",
+    "source_url": "https://sscs.ieee.org/events/category/upcoming-events/",
+    "start": "2027-01-13",
+    "end": "2027-01-13",
+    "location": "Online",
+    "kind": "세미나",
     "fields": [
       "AI 반도체"
     ],
@@ -4890,6 +6188,27 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "January 14, 2027 | January 14, 2027 International Conference on Anthropology of Religion (ICAR) - Nicosia, Cyprus"
+  },
+  {
+    "title": "International Conference on Antibiotics and Antibiotic Resistance (ICAAR)",
+    "source_url": "https://conferenceindex.org/event/allergy-conference-air-freedom-2027-january-bali-id",
+    "start": "2027-01-14",
+    "end": "2027-01-14",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "January 14, 2027 | January 14, 2027 International Conference on Antibiotics and Antibiotic Resistance (ICAAR) - Rome, Italy"
   },
   {
     "title": "International Conference on Chemical, Biological and Environmental Engineering (ICCBEE)",
@@ -4952,6 +6271,48 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "January 14, 2027 | January 14, 2027 International Conference on Computer Science and Information Technology (ICCSIT) - Montevideo, Uruguay"
+  },
+  {
+    "title": "International Conference on Healthcare and Medical Sciences (ICHMS)",
+    "source_url": "https://conferenceindex.org/event/pathology-conference-lablink-2027-january-bali-id",
+    "start": "2027-01-14",
+    "end": "2027-01-14",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "January 14, 2027 | January 14, 2027 International Conference on Healthcare and Medical Sciences (ICHMS) - Nicosia, Cyprus"
+  },
+  {
+    "title": "International Conference on Medical and Health Sciences (ICMHS)",
+    "source_url": "https://conferenceindex.org/event/pathology-conference-lablink-2027-january-bali-id",
+    "start": "2027-01-14",
+    "end": "2027-01-14",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "January 14, 2027 | January 14, 2027 International Conference on Medical and Health Sciences (ICMHS) - Rome, Italy"
   },
   {
     "title": "International Conference on Neural Networks and Engineering Applications (ICNNEA)",
@@ -5118,6 +6479,24 @@
     "origin": "structured feed"
   },
   {
+    "title": "IDEC — 정밀 아날로그 회로의 잡음 저감 기법",
+    "start": "2027-01-19",
+    "end": "2027-01-19",
+    "location": "한양대, 대한민국",
+    "country": "대한민국",
+    "delivery": "온라인",
+    "kind": "교육",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-14",
+    "application_end": "2027-01-13"
+  },
+  {
     "title": "Integrate MRI Into Drug Development to Strengthen Decision-Making",
     "source_url": "https://conferenceindex.org/event/integrate-mri-into-drug-development-to-strengthen-decision-making-xtalks-2027-january-toronto-ca",
     "start": "2027-01-20",
@@ -5266,6 +6645,27 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "January 21, 2027 | January 21, 2027 International Conference on Business, Management, Economics and Finance (ICBMEF) - Mandalay, Myanmar"
+  },
+  {
+    "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
+    "source_url": "https://conferenceindex.org/event/plastic-reconstructive-and-aesthetic-surgery-conference-restore-art-2027-january-bali-id",
+    "start": "2027-01-21",
+    "end": "2027-01-21",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "January 21, 2027 | January 21, 2027 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Amsterdam, Netherlands"
   },
   {
     "title": "International Conference on Energy, Power and Electrical Engineering (ICEPEE)",
@@ -5975,6 +7375,26 @@
     "evidence": "February 04, 2027 | February 04, 2027 International Conference on Business, Economics, Finance, and Management (ICBEFM) - Melbourne, Australia"
   },
   {
+    "title": "International Conference on Cardiology and Cardiac Surgery",
+    "source_url": "https://conferenceindex.org/event/international-conference-on-cardiology-and-cardiac-surgery-icccs-2027-february-bangkok-th",
+    "start": "2027-02-04",
+    "end": "2027-02-05",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled aggregator structured candidate — review source"
+  },
+  {
     "title": "International Conference on Communication and Information Technology and Engineering (ICCITE)",
     "source_url": "https://conferenceindex.org/event/international-conference-on-intelligent-signal-processing-and-communication-systems-icispcs-2027-february-paris-fr",
     "start": "2027-02-04",
@@ -6586,6 +8006,27 @@
     "evidence": "February 18, 2027 | February 18, 2027 International Conference on Mechatronics, Manufacturing and Industrial Engineering (ICMIE) - Mumbai, India"
   },
   {
+    "title": "International Conference on Medical and Biosciences (ICMBS)",
+    "source_url": "https://conferenceindex.org/event/pathology-conference-lablink-2027-january-bali-id",
+    "start": "2027-02-18",
+    "end": "2027-02-18",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "February 18, 2027 | February 18, 2027 International Conference on Medical and Biosciences (ICMBS) - Jeddah, Saudi Arabia"
+  },
+  {
     "title": "QIP 2027",
     "source_url": "https://qipconference.org/2027/",
     "start": "2027-02-20",
@@ -6929,6 +8370,27 @@
     "origin": "labelled aggregator structured candidate — review source"
   },
   {
+    "title": "International Conference on Neuroscience, Brain Mapping and Therapeutics (ICNBMT)",
+    "source_url": "https://conferenceindex.org/event/allergy-conference-air-freedom-2027-january-bali-id",
+    "start": "2027-02-25",
+    "end": "2027-02-25",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "February 25, 2027 | February 25, 2027 International Conference on Neuroscience, Brain Mapping and Therapeutics (ICNBMT) - Sydney, Australia"
+  },
+  {
     "title": "International Conference on Pharmacy and Pharmacology (ICPP)",
     "source_url": "https://conferenceindex.org/event/international-conference-on-medicine-and-pharmacological-sciences-icmps-2027-march-istanbul-tr",
     "start": "2027-02-25",
@@ -7001,6 +8463,27 @@
       "과학기술 행사"
     ],
     "origin": "official page checked 2026-12-08"
+  },
+  {
+    "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
+    "source_url": "https://conferenceindex.org/event/international-conference-on-cardiology-and-cardiac-surgery-icccs-2027-february-bangkok-th",
+    "start": "2027-03-04",
+    "end": "2027-03-04",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "March 04, 2027 | March 04, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Rome, Italy"
   },
   {
     "title": "International Conference on Communications, Networking and Mobile Computing (ICCNMC)",
@@ -7150,6 +8633,27 @@
       "과학기술 행사"
     ],
     "origin": "official page checked 2026-12-08"
+  },
+  {
+    "title": "International Conference on Cervical Pathology and Colposcopy (ICCPC)",
+    "source_url": "https://conferenceindex.org/event/pathology-conference-lablink-2027-january-bali-id",
+    "start": "2027-03-11",
+    "end": "2027-03-11",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "March 11, 2027 | March 11, 2027 International Conference on Cervical Pathology and Colposcopy (ICCPC) - Hanoi, Vietnam"
   },
   {
     "title": "International Conference on Computer and Software Engineering (ICCSE)",
@@ -7458,6 +8962,27 @@
     "evidence": "March 18, 2027 | March 18, 2027 International Conference on Islam and Democracy (ICID) - Istanbul, Turkey"
   },
   {
+    "title": "International Conference on Medical, Biological and Pharmaceutical Sciences (ICMBPS)",
+    "source_url": "https://conferenceindex.org/event/allergy-conference-air-freedom-2027-january-bali-id",
+    "start": "2027-03-18",
+    "end": "2027-03-18",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "March 18, 2027 | March 18, 2027 International Conference on Medical, Biological and Pharmaceutical Sciences (ICMBPS) - Istanbul, Turkey"
+  },
+  {
     "title": "International Conference on Medicine and Pharmacological Sciences",
     "source_url": "https://conferenceindex.org/event/international-conference-on-medicine-and-pharmacological-sciences-icmps-2027-march-istanbul-tr",
     "start": "2027-03-18",
@@ -7630,6 +9155,90 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "2027.03.25~2027.03.27 | 3월 2027.03.25~2027.03.27 대한피부연구학회 2027년 34차 Annual Meeting 개최 안내 대한피부연구학회 (Korean Society for Investigative Dermatology, KSID)"
+  },
+  {
+    "title": "International Conference on Biological and Medical Sciences (ICBMS)",
+    "source_url": "https://conferenceindex.org/event/pathology-conference-lablink-2027-january-bali-id",
+    "start": "2027-03-25",
+    "end": "2027-03-25",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "March 25, 2027 | March 25, 2027 International Conference on Biological and Medical Sciences (ICBMS) - Madrid, Spain"
+  },
+  {
+    "title": "International Conference on Biomedical and Interdisciplinary Research (ICBIR)",
+    "source_url": "https://conferenceindex.org/event/allergy-conference-air-freedom-2027-january-bali-id",
+    "start": "2027-03-25",
+    "end": "2027-03-25",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "March 25, 2027 | March 25, 2027 International Conference on Biomedical and Interdisciplinary Research (ICBIR) - Singapore, Singapore"
+  },
+  {
+    "title": "International Conference on Hematology, Immunology and Transfusion Medicine (ICHITM)",
+    "source_url": "https://conferenceindex.org/event/allergy-conference-air-freedom-2027-january-bali-id",
+    "start": "2027-03-25",
+    "end": "2027-03-25",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "March 25, 2027 | March 25, 2027 International Conference on Hematology, Immunology and Transfusion Medicine (ICHITM) - Tokyo, Japan"
+  },
+  {
+    "title": "International Conference on Parasitology and Microbiology (ICPM)",
+    "source_url": "https://conferenceindex.org/event/allergy-conference-air-freedom-2027-january-bali-id",
+    "start": "2027-03-25",
+    "end": "2027-03-25",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "March 25, 2027 | March 25, 2027 International Conference on Parasitology and Microbiology (ICPM) - Paris, France"
   },
   {
     "title": "International Conference on Theology and Religious Studies (ICTRS)",
@@ -8467,6 +10076,27 @@
     "evidence": "April 22, 2027 | April 22, 2027 International Conference on Artificial Intelligence and Neural Networks (ICAINN) - New York, United States"
   },
   {
+    "title": "International Conference on Biology and Medical Sciences (ICBMS)",
+    "source_url": "https://conferenceindex.org/event/pathology-conference-lablink-2027-january-bali-id",
+    "start": "2027-04-22",
+    "end": "2027-04-22",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "April 22, 2027 | April 22, 2027 International Conference on Biology and Medical Sciences (ICBMS) - Tokyo, Japan"
+  },
+  {
     "title": "International Conference on Communications and Signal Processing (ICCSP)",
     "source_url": "https://conferenceindex.org/event/international-conference-on-intelligent-signal-and-image-processing-isip-2027-january-changchun-cn",
     "start": "2027-04-22",
@@ -9153,6 +10783,27 @@
     "evidence": "May 13, 2027 | May 13, 2027 International Conference on Internet Information Systems and Technologies (ICIIST) - Amsterdam, Netherlands"
   },
   {
+    "title": "International Conference on Laboratory Medicine and Clinical Research (ICLMCR)",
+    "source_url": "https://conferenceindex.org/event/pathology-conference-lablink-2027-january-bali-id",
+    "start": "2027-05-13",
+    "end": "2027-05-13",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "May 13, 2027 | May 13, 2027 International Conference on Laboratory Medicine and Clinical Research (ICLMCR) - Amsterdam, Netherlands"
+  },
+  {
     "title": "International Conference on Management, Economics, Finance and Business (ICMEFB)",
     "source_url": "https://conferenceindex.org/event/balkan-ecommerce-summit-2027-april-sofia-bg",
     "start": "2027-05-13",
@@ -9215,6 +10866,27 @@
     "evidence": "18-19 May 2027 | 18th International Conference on Science & Technology, 18-19 May 2027, Kuala Lumpur Kuala Lumpur, Malaysia online and in-person"
   },
   {
+    "title": "International Conference on Advances in Organic, Bioorganic and Medicinal Chemistry (ICAOBMC)",
+    "source_url": "https://conferenceindex.org/event/allergy-conference-air-freedom-2027-january-bali-id",
+    "start": "2027-05-20",
+    "end": "2027-05-20",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "May 20, 2027 | May 20, 2027 International Conference on Advances in Organic, Bioorganic and Medicinal Chemistry (ICAOBMC) - Vancouver, Canada"
+  },
+  {
     "title": "International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME)",
     "source_url": "https://conferenceindex.org/event/international-conference-on-intelligent-unmanned-systems-icius-2027-march-rome-it",
     "start": "2027-05-20",
@@ -9234,6 +10906,27 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "May 20, 2027 | May 20, 2027 International Conference on Aerospace, Mechanical, Automotive and Materials Engineering (ICAMAME) - Sydney, Australia"
+  },
+  {
+    "title": "International Conference on Autoimmune Disorders (ICAD)",
+    "source_url": "https://conferenceindex.org/event/allergy-conference-air-freedom-2027-january-bali-id",
+    "start": "2027-05-20",
+    "end": "2027-05-20",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "May 20, 2027 | May 20, 2027 International Conference on Autoimmune Disorders (ICAD) - Berlin, Germany"
   },
   {
     "title": "International Conference on Computer Science and Applied Mathematics (ICCSAM)",
