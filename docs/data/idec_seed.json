@@ -1,0 +1,515 @@
+[
+  {
+    "title": "IDEC — 정밀 아날로그 회로의 잡음 저감 기법",
+    "start": "2027-01-19",
+    "end": "2027-01-19",
+    "kind": "교육",
+    "location": "한양대, 대한민국",
+    "country": "대한민국",
+    "delivery": "온라인",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "organizer": "IDEC",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "application_start": "2026-12-14",
+    "application_end": "2027-01-13",
+    "application_status": "준비중"
+  },
+  {
+    "title": "IDEC — Full custom IC 설계 기초",
+    "start": "2027-01-13",
+    "end": "2027-01-19",
+    "kind": "교육",
+    "location": "충북대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "organizer": "IDEC",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "application_start": "2026-12-04",
+    "application_end": "2027-01-08",
+    "application_status": "신청중"
+  },
+  {
+    "title": "IDEC — ARM Cortex-M 프로세서 기반의 FreeRTOS 포팅 및 활용",
+    "start": "2027-01-12",
+    "end": "2027-01-14",
+    "kind": "교육",
+    "location": "전남대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면 & 온라인",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "organizer": "IDEC",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "application_start": "2026-12-11",
+    "application_end": "2027-01-07",
+    "application_status": "준비중"
+  },
+  {
+    "title": "IDEC — High-Speed Serial Link and CDR Designs",
+    "start": "2027-01-11",
+    "end": "2027-01-12",
+    "kind": "교육",
+    "location": "한양대, 대한민국",
+    "country": "대한민국",
+    "delivery": "온라인",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "organizer": "IDEC",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "application_start": "2026-12-07",
+    "application_end": "2027-01-05",
+    "application_status": "신청중"
+  },
+  {
+    "title": "IDEC — NAND Flash메모리 반도체 기초",
+    "start": "2027-01-06",
+    "end": "2027-01-08",
+    "kind": "교육",
+    "location": "경북대, 대한민국",
+    "country": "대한민국",
+    "delivery": "온라인",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "organizer": "IDEC",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "application_start": "2026-12-03",
+    "application_end": "2027-01-02",
+    "application_status": "신청중"
+  },
+  {
+    "title": "IDEC — 차세대 무선통신 및 레이더를 위한 위상배열 시스템 및 RFIC의 이해",
+    "start": "2027-01-06",
+    "end": "2027-01-08",
+    "kind": "교육",
+    "location": "한양대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "organizer": "IDEC",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "application_start": "2026-12-07",
+    "application_end": "2026-12-31",
+    "application_status": "신청중"
+  },
+  {
+    "title": "IDEC — 반도체 테스트 기술 및 고속 신호 이슈",
+    "start": "2027-01-04",
+    "end": "2027-01-05",
+    "kind": "교육",
+    "location": "한양대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면 & 온라인",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "organizer": "IDEC",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "application_start": "2026-12-07",
+    "application_end": "2026-12-31",
+    "application_status": "신청중"
+  },
+  {
+    "title": "IDEC — 신호처리 디지털 회로설계",
+    "start": "2027-01-04",
+    "end": "2027-01-06",
+    "kind": "교육",
+    "location": "충북대, 대한민국",
+    "country": "대한민국",
+    "delivery": "온라인",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "organizer": "IDEC",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "application_start": "2026-12-07",
+    "application_end": "2026-12-29",
+    "application_status": "신청중"
+  },
+  {
+    "title": "IDEC — PLL 설계",
+    "start": "2027-01-04",
+    "end": "2027-01-05",
+    "kind": "교육",
+    "location": "경북대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "organizer": "IDEC",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "application_start": "2026-12-03",
+    "application_end": "2026-12-27",
+    "application_status": "신청중"
+  },
+  {
+    "title": "IDEC — 디스플레이 회로설계 기초",
+    "start": "2026-12-28",
+    "end": "2026-12-30",
+    "kind": "교육",
+    "location": "한양대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "organizer": "IDEC",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "application_start": "2026-11-06",
+    "application_end": "2026-12-23",
+    "application_status": "신청중"
+  },
+  {
+    "title": "IDEC — [세미나] R&D 및 기업경영의 효율성 극대화를 위한 특허 경영 실무",
+    "start": "2026-12-28",
+    "end": "2026-12-28",
+    "kind": "세미나",
+    "location": "본센터, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "organizer": "IDEC",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "application_start": "2026-12-09",
+    "application_end": "2026-12-23",
+    "application_status": "준비중"
+  },
+  {
+    "title": "IDEC — 고속 메모리 인터페이스 회로 개론",
+    "start": "2026-12-21",
+    "end": "2026-12-22",
+    "kind": "교육",
+    "location": "한양대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면 & 온라인",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "organizer": "IDEC",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "application_start": "2026-11-16",
+    "application_end": "2026-12-16",
+    "application_status": "신청중"
+  },
+  {
+    "title": "IDEC — RTL-to-GDSII 실무를 위한 디지털 집적회로 이론 및 설계",
+    "start": "2026-12-21",
+    "end": "2026-12-23",
+    "kind": "교육",
+    "location": "경북대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "organizer": "IDEC",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "application_start": "2026-11-23",
+    "application_end": "2026-12-15",
+    "application_status": "정원초과"
+  },
+  {
+    "title": "IDEC — RF 회로 설계 기초",
+    "start": "2026-12-17",
+    "end": "2026-12-17",
+    "kind": "교육",
+    "location": "한양대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "organizer": "IDEC",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "application_start": "2026-11-06",
+    "application_end": "2026-12-14",
+    "application_status": "신청중"
+  },
+  {
+    "title": "IDEC — 고속 유선 인터페이스 회로 및 시스템",
+    "start": "2026-12-17",
+    "end": "2026-12-18",
+    "kind": "교육",
+    "location": "경북대, 대한민국",
+    "country": "대한민국",
+    "delivery": "온라인",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "organizer": "IDEC",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "application_start": "2026-11-17",
+    "application_end": "2026-12-12",
+    "application_status": "신청중"
+  },
+  {
+    "title": "IDEC — 집적회로 기초 실무교육(full custom IC 설계_Layout)",
+    "start": "2027-01-04",
+    "end": "2027-01-06",
+    "kind": "교육",
+    "location": "전남대-아카데미, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면 & 온라인",
+    "source_url": "https://www.idec.or.kr/edu/apply/lst2/?type=lst2",
+    "organizer": "IDEC",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "application_start": "2026-12-02",
+    "application_end": "2026-12-30",
+    "application_status": "신청중"
+  },
+  {
+    "title": "IDEC — Noise 및 EMI/EMC를 고려한 회로 및 PCB 설계 기술",
+    "start": "2026-12-28",
+    "end": "2026-12-30",
+    "kind": "교육",
+    "location": "금오공대-아카데미, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "source_url": "https://www.idec.or.kr/edu/apply/lst2/?type=lst2",
+    "organizer": "IDEC",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "application_start": "2026-12-01",
+    "application_end": "2026-12-21",
+    "application_status": "정원초과"
+  },
+  {
+    "title": "IDEC — 에너지 하베스팅용 저전력 아날로그 및 전력관리 집적회로 기술",
+    "start": "2026-12-28",
+    "end": "2026-12-30",
+    "kind": "교육",
+    "location": "성균관대-아카데미, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "source_url": "https://www.idec.or.kr/edu/apply/lst2/?type=lst2",
+    "organizer": "IDEC",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "application_start": "2026-12-01",
+    "application_end": "2026-12-18",
+    "application_status": "신청중"
+  },
+  {
+    "title": "IDEC — 우주 반도체 설계 및 영향 평가",
+    "start": "2026-12-17",
+    "end": "2026-12-18",
+    "kind": "교육",
+    "location": "한양대-아카데미, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "source_url": "https://www.idec.or.kr/edu/apply/lst2/?type=lst2",
+    "organizer": "IDEC",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "application_start": "2026-10-20",
+    "application_end": "2026-12-13",
+    "application_status": "정원초과"
+  },
+  {
+    "title": "IDEC — 다층신경망 기반 비선형전력증폭기 선형화 설계 및 실습",
+    "start": "2026-12-21",
+    "end": "2026-12-23",
+    "kind": "교육",
+    "location": "성균관대-아카데미, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "source_url": "https://www.idec.or.kr/edu/apply/lst2/?type=lst2",
+    "organizer": "IDEC",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "application_start": "2026-11-30",
+    "application_end": "2026-12-11",
+    "application_status": "신청중"
+  },
+  {
+    "title": "IDEC — 무선 통신 및 레이다 센싱용 RF 시스템 설계",
+    "start": "2026-12-14",
+    "end": "2026-12-17",
+    "kind": "교육",
+    "location": "부산대-아카데미, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면 & 온라인",
+    "source_url": "https://www.idec.or.kr/edu/apply/lst2/?type=lst2",
+    "organizer": "IDEC",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "application_start": "2026-11-12",
+    "application_end": "2026-12-10",
+    "application_status": "신청중"
+  },
+  {
+    "title": "IDEC — Analog IC 양산 설계 실무: 불량방지/수율, 신뢰성, PT/FT 고려사항",
+    "start": "2026-12-08",
+    "end": "2026-12-10",
+    "kind": "교육",
+    "location": "부산대-아카데미, 대한민국",
+    "country": "대한민국",
+    "delivery": "온라인",
+    "source_url": "https://www.idec.or.kr/edu/apply/lst2/?type=lst2",
+    "organizer": "IDEC",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "application_start": "2026-11-12",
+    "application_end": "2026-12-04",
+    "application_status": "마감"
+  },
+  {
+    "title": "IDEC — 기초반도체물리소재소자",
+    "start": "2026-12-08",
+    "end": "2026-12-09",
+    "kind": "교육",
+    "location": "연세대-아카데미, 대한민국",
+    "country": "대한민국",
+    "delivery": "온라인",
+    "source_url": "https://www.idec.or.kr/edu/apply/lst2/?type=lst2",
+    "organizer": "IDEC",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "application_start": "2026-11-19",
+    "application_end": "2026-12-04",
+    "application_status": "마감"
+  },
+  {
+    "title": "IDEC — High-Speed Interface: Clock Generation Basics",
+    "start": "2026-12-10",
+    "end": "2026-12-11",
+    "kind": "교육",
+    "location": "성균관대-아카데미, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "source_url": "https://www.idec.or.kr/edu/apply/lst2/?type=lst2",
+    "organizer": "IDEC",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "application_start": "2026-11-19",
+    "application_end": "2026-12-01",
+    "application_status": "마감"
+  },
+  {
+    "title": "IDEC — Digital LDO Regulator: Reactive to Predictive",
+    "start": "2026-12-16",
+    "end": "2026-12-17",
+    "kind": "교육",
+    "location": "성균관대-아카데미, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "source_url": "https://www.idec.or.kr/edu/apply/lst2/?type=lst2",
+    "organizer": "IDEC",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "application_start": "2026-11-11",
+    "application_end": "2026-11-30",
+    "application_status": "마감"
+  },
+  {
+    "title": "IDEC — 전력반도체 측정 및 실패모드 분석을 위한 이론 및 실무 노하우",
+    "start": "2026-12-02",
+    "end": "2026-12-03",
+    "kind": "교육",
+    "location": "부산대-아카데미, 대한민국",
+    "country": "대한민국",
+    "delivery": "온라인",
+    "source_url": "https://www.idec.or.kr/edu/apply/lst2/?type=lst2",
+    "organizer": "IDEC",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "application_start": "2026-11-09",
+    "application_end": "2026-11-30",
+    "application_status": "마감"
+  },
+  {
+    "title": "IDEC — 전력반도체 공정이론",
+    "start": "2026-11-24",
+    "end": "2026-12-01",
+    "kind": "교육",
+    "location": "부산대-아카데미, 대한민국",
+    "country": "대한민국",
+    "delivery": "온라인",
+    "source_url": "https://www.idec.or.kr/edu/apply/lst2/?type=lst2",
+    "organizer": "IDEC",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "origin": "official page checked 2026-12-08",
+    "application_start": "2026-11-02",
+    "application_end": "2026-11-22",
+    "application_status": "마감"
+  }
+]
