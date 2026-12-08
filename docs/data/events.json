@@ -2604,6 +2604,19 @@
     "evidence": "2026-12-09 ~  12-09 | 11905 예정 2026 미래융합포럼 개최 안내 한국연구재단, 한국과학기술연구원, 한국생산기술연구원, ACER 미래융합협의회 2026-12-09 ~  12-09 jw 메리어트 동대문 스퀘어 서울"
   },
   {
+    "title": "Event 2026년 제3차 PILP 교육 \"AI가 일을 하는 나만의 에이전트 시스템 만들기(실습)\" 2026-12-09 13:30 마감",
+    "source_url": "https://postech.ac.kr/kor/index.do",
+    "start": "2026-12-09",
+    "end": "2026-12-09",
+    "location": "",
+    "kind": "세미나",
+    "fields": [
+      "반도체 소자 및 공정"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-09 | Event 2026년 제3차 PILP 교육 \"AI가 일을 하는 나만의 에이전트 시스템 만들기(실습)\" 2026-12-09 13:30 마감"
+  },
+  {
     "title": "Event 2026년 제3차 PILP 교육 \"AI가 일을 하는 나만의 에이전트 시스템 만들기(실습)\" 2026-12-09 13:30 안내",
     "source_url": "https://postech.ac.kr/kor/index.do",
     "start": "2026-12-09",
@@ -3478,6 +3491,27 @@
     "application_end": "2026-12-12"
   },
   {
+    "title": "IEEE IEDM 2026",
+    "source_url": "https://calendar.vlsi.kr/en/events/iedm-2026/",
+    "start": "2026-12-12",
+    "end": "2026-12-16",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-12 – 2026-12-16 |  2026-12-12 – 2026-12-16"
+  },
+  {
     "title": "IDEC — 우주 반도체 설계 및 영향 평가 — 교육 신청 마감",
     "start": "2026-12-13",
     "end": "2026-12-13",
@@ -3561,6 +3595,26 @@
     "origin": "IDEC official application table",
     "application_start": "2026-12-14",
     "application_end": "2027-01-13"
+  },
+  {
+    "title": "IEEE EDAPS 2026",
+    "source_url": "https://calendar.vlsi.kr/en/events/edaps-2026/",
+    "start": "2026-12-14",
+    "end": "2026-12-16",
+    "location": "Hyatt Centric, Chandigarh, Chandigarh, IN",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled aggregator structured candidate — review source"
   },
   {
     "title": "12월 2026.12.15~2026.12.15 디지털 의료제품 국내 제도와 미국 시장진출 방안 전문가 세미나 참석자 모집 공고 대구테크노파크",

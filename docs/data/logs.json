@@ -57,10 +57,7 @@
     "url": "https://dblp.org/db/conf/esorics/index.html",
     "checked": "2026-12-08",
     "count": 0,
-    "status": "BK21 DBLP lookup failed",
-    "errors": [
-      "HTTP Error 500: Internal Server Error"
-    ]
+    "status": "BK21 official link not found"
   },
   {
     "url": "https://dblp.org/db/conf/fc/index.html",
@@ -166,7 +163,7 @@
   },
   {
     "url": "https://www.mrs.org/meetings-events/annual-meetings/",
-    "checked": "2026-12-08T08:00:01.711358+00:00",
+    "checked": "2026-12-08T20:58:17.615740+00:00",
     "count": 0,
     "status": "no dates",
     "errors": [
@@ -176,7 +173,7 @@
   },
   {
     "url": "https://www.idw.or.jp/",
-    "checked": "2026-12-08T08:00:02.957681+00:00",
+    "checked": "2026-12-08T20:58:18.715131+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -184,7 +181,7 @@
   },
   {
     "url": "https://www.aspdac.com/aspdac2027/index.html",
-    "checked": "2026-12-08T08:00:13.140198+00:00",
+    "checked": "2026-12-08T20:58:27.018273+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -192,7 +189,7 @@
   },
   {
     "url": "https://www.kcsconference.org/2027/venue.html",
-    "checked": "2026-12-08T08:00:17.647279+00:00",
+    "checked": "2026-12-08T20:58:30.652962+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -200,7 +197,7 @@
   },
   {
     "url": "https://www.isscc.org/",
-    "checked": "2026-12-08T08:00:21.107078+00:00",
+    "checked": "2026-12-08T20:58:33.306794+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -208,14 +205,14 @@
   },
   {
     "url": "https://semiconkorea.org/ko/about/overview",
-    "checked": "2026-12-08T08:00:24.942084+00:00",
+    "checked": "2026-12-08T20:58:38.492057+00:00",
     "count": 0,
     "status": "robots unavailable",
     "errors": []
   },
   {
     "url": "https://www.irps.org/future-conferences",
-    "checked": "2026-12-08T08:00:25.165559+00:00",
+    "checked": "2026-12-08T20:58:38.704831+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [
@@ -227,7 +224,7 @@
   },
   {
     "url": "https://psstprconference.com/",
-    "checked": "2026-12-08T08:00:43.590897+00:00",
+    "checked": "2026-12-08T20:59:04.611016+00:00",
     "count": 1,
     "status": "fetched",
     "errors": [],
@@ -235,7 +232,7 @@
   },
   {
     "url": "https://www.touchtaiwan.com/en/",
-    "checked": "2026-12-08T08:00:58.148107+00:00",
+    "checked": "2026-12-08T20:59:21.291711+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -243,7 +240,7 @@
   },
   {
     "url": "https://www.displayweek.org/exhibitors/ex-faq/",
-    "checked": "2026-12-08T08:01:38.845120+00:00",
+    "checked": "2026-12-08T20:59:58.330924+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -251,7 +248,7 @@
   },
   {
     "url": "https://ald2027.avs.org/schedule/",
-    "checked": "2026-12-08T08:01:44.436756+00:00",
+    "checked": "2026-12-08T21:00:05.196841+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -259,7 +256,7 @@
   },
   {
     "url": "https://www.vlsisymposium.org/",
-    "checked": "2026-12-08T08:01:59.326411+00:00",
+    "checked": "2026-12-08T21:00:24.491899+00:00",
     "count": 13,
     "status": "fetched",
     "errors": [
@@ -272,7 +269,7 @@
   },
   {
     "url": "https://dac.com/2027/",
-    "checked": "2026-12-08T08:02:25.096957+00:00",
+    "checked": "2026-12-08T21:00:56.965287+00:00",
     "count": 1,
     "status": "fetched",
     "errors": [],
@@ -280,7 +277,7 @@
   },
   {
     "url": "https://ieee-iedm.org/about/future-conferences/",
-    "checked": "2026-12-08T08:02:53.594147+00:00",
+    "checked": "2026-12-08T21:01:36.031344+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [
@@ -290,7 +287,7 @@
   },
   {
     "url": "https://www.sid.org/",
-    "checked": "2026-12-08T08:03:20.485100+00:00",
+    "checked": "2026-12-08T21:02:03.369669+00:00",
     "count": 0,
     "status": "no dates",
     "errors": [
@@ -300,7 +297,7 @@
   },
   {
     "url": "https://eds.ieee.org/",
-    "checked": "2026-12-08T08:03:22.755050+00:00",
+    "checked": "2026-12-08T21:02:07.285642+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -308,7 +305,7 @@
   },
   {
     "url": "https://spie.org/",
-    "checked": "2026-12-08T08:04:14.655609+00:00",
+    "checked": "2026-12-08T21:03:09.434839+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -316,7 +313,7 @@
   },
   {
     "url": "https://www.mrs.org/",
-    "checked": "2026-12-08T08:04:16.162902+00:00",
+    "checked": "2026-12-08T21:03:10.934331+00:00",
     "count": 0,
     "status": "no dates",
     "errors": [
@@ -326,7 +323,7 @@
   },
   {
     "url": "https://sscs.ieee.org/",
-    "checked": "2026-12-08T08:04:17.242323+00:00",
+    "checked": "2026-12-08T21:03:12.038825+00:00",
     "count": 19,
     "status": "fetched",
     "errors": [],
@@ -334,7 +331,7 @@
   },
   {
     "url": "https://ieee-cas.org/",
-    "checked": "2026-12-08T08:05:04.303765+00:00",
+    "checked": "2026-12-08T21:04:07.357875+00:00",
     "count": 0,
     "status": "no dates",
     "errors": [
@@ -344,14 +341,14 @@
   },
   {
     "url": "https://www.kids.or.kr/",
-    "checked": "2026-12-08T08:05:05.387173+00:00",
+    "checked": "2026-12-08T21:04:08.465454+00:00",
     "count": 0,
     "status": "robots unavailable",
     "errors": []
   },
   {
     "url": "https://www.itc2027.org/",
-    "checked": "2026-12-08T08:05:06.364069+00:00",
+    "checked": "2026-12-08T21:04:09.510005+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -359,7 +356,7 @@
   },
   {
     "url": "https://www.displayweek.org/program/authors-presenters/",
-    "checked": "2026-12-08T08:05:53.607223+00:00",
+    "checked": "2026-12-08T21:05:06.284920+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -367,7 +364,7 @@
   },
   {
     "url": "https://k-ids.or.kr/Conference/Conferencelist_new.asp?AC=0&B_CATE=",
-    "checked": "2026-12-08T08:06:02.492285+00:00",
+    "checked": "2026-12-08T21:05:15.672157+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -375,7 +372,7 @@
   },
   {
     "url": "https://k-ids.or.kr/Conference/ConferenceView.asp?AC=0&B_CATE=bbc1&CODE=CC20261102",
-    "checked": "2026-12-08T08:07:44.329969+00:00",
+    "checked": "2026-12-08T21:06:58.203359+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -383,27 +380,23 @@
   },
   {
     "url": "https://kps.or.kr/",
-    "checked": "2026-12-08T08:10:21.687207+00:00",
+    "checked": "2026-12-08T21:08:54.106451+00:00",
     "count": 0,
-    "status": "no dates",
-    "errors": [
-      "size or external redirect"
-    ],
+    "status": "fetched; no extracted events",
+    "errors": [],
     "pages": 1
   },
   {
     "url": "https://kvs.or.kr/",
-    "checked": "2026-12-08T08:10:27.664089+00:00",
+    "checked": "2026-12-08T21:08:56.744099+00:00",
     "count": 0,
-    "status": "no dates",
-    "errors": [
-      "size or external redirect"
-    ],
+    "status": "fetched; no extracted events",
+    "errors": [],
     "pages": 1
   },
   {
     "url": "https://mrs-k.or.kr/",
-    "checked": "2026-12-08T08:10:34.061773+00:00",
+    "checked": "2026-12-08T21:08:59.704699+00:00",
     "count": 0,
     "status": "no dates",
     "errors": [
@@ -413,7 +406,7 @@
   },
   {
     "url": "https://kieeme.or.kr/",
-    "checked": "2026-12-08T08:10:40.703713+00:00",
+    "checked": "2026-12-08T21:09:08.450944+00:00",
     "count": 0,
     "status": "no dates",
     "errors": [
@@ -423,24 +416,22 @@
   },
   {
     "url": "https://osk.or.kr/",
-    "checked": "2026-12-08T08:10:47.168098+00:00",
+    "checked": "2026-12-08T21:09:14.752290+00:00",
     "count": 0,
-    "status": "no dates",
-    "errors": [
-      "size or external redirect"
-    ],
+    "status": "fetched; no extracted events",
+    "errors": [],
     "pages": 1
   },
   {
     "url": "https://ksia.or.kr/",
-    "checked": "2026-12-08T08:10:53.051273+00:00",
+    "checked": "2026-12-08T21:09:17.410097+00:00",
     "count": 0,
     "status": "robots unavailable",
     "errors": []
   },
   {
     "url": "https://nnfc.re.kr/",
-    "checked": "2026-12-08T08:10:54.027789+00:00",
+    "checked": "2026-12-08T21:09:18.326714+00:00",
     "count": 0,
     "status": "no dates",
     "errors": [],
@@ -448,7 +439,7 @@
   },
   {
     "url": "https://etri.re.kr/",
-    "checked": "2026-12-08T08:10:57.170118+00:00",
+    "checked": "2026-12-08T21:09:20.450556+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -456,7 +447,7 @@
   },
   {
     "url": "https://keti.re.kr/",
-    "checked": "2026-12-08T08:11:01.294348+00:00",
+    "checked": "2026-12-08T21:09:24.931653+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -464,7 +455,7 @@
   },
   {
     "url": "https://keit.re.kr/",
-    "checked": "2026-12-08T08:11:04.797186+00:00",
+    "checked": "2026-12-08T21:09:27.685930+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -472,7 +463,7 @@
   },
   {
     "url": "https://kaist.ac.kr/",
-    "checked": "2026-12-08T08:11:42.663446+00:00",
+    "checked": "2026-12-08T21:09:58.038272+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -480,7 +471,7 @@
   },
   {
     "url": "https://postech.ac.kr/",
-    "checked": "2026-12-08T08:11:46.697620+00:00",
+    "checked": "2026-12-08T21:10:00.839938+00:00",
     "count": 2,
     "status": "fetched",
     "errors": [],
@@ -488,15 +479,15 @@
   },
   {
     "url": "https://snu.ac.kr/",
-    "checked": "2026-12-08T08:12:22.827440+00:00",
-    "count": 2,
+    "checked": "2026-12-08T21:10:30.359839+00:00",
+    "count": 1,
     "status": "fetched",
     "errors": [],
     "pages": 12
   },
   {
     "url": "https://yonsei.ac.kr/",
-    "checked": "2026-12-08T08:13:00.540892+00:00",
+    "checked": "2026-12-08T21:11:02.052817+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -504,7 +495,7 @@
   },
   {
     "url": "https://korea.ac.kr/",
-    "checked": "2026-12-08T08:13:04.635869+00:00",
+    "checked": "2026-12-08T21:11:05.467436+00:00",
     "count": 0,
     "status": "no dates",
     "errors": [
@@ -514,7 +505,7 @@
   },
   {
     "url": "https://www.skku.edu/",
-    "checked": "2026-12-08T08:13:10.928760+00:00",
+    "checked": "2026-12-08T21:11:10.268535+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -522,14 +513,14 @@
   },
   {
     "url": "https://hanyang.ac.kr/",
-    "checked": "2026-12-08T08:13:44.095382+00:00",
+    "checked": "2026-12-08T21:11:37.172632+00:00",
     "count": 0,
     "status": "robots unavailable",
     "errors": []
   },
   {
     "url": "https://unist.ac.kr/",
-    "checked": "2026-12-08T08:13:44.701739+00:00",
+    "checked": "2026-12-08T21:11:37.720593+00:00",
     "count": 0,
     "status": "no dates",
     "errors": [
@@ -539,7 +530,7 @@
   },
   {
     "url": "https://gist.ac.kr/",
-    "checked": "2026-12-08T08:13:59.551950+00:00",
+    "checked": "2026-12-08T21:11:46.591072+00:00",
     "count": 0,
     "status": "no dates",
     "errors": [],
@@ -547,14 +538,14 @@
   },
   {
     "url": "https://dgist.ac.kr/",
-    "checked": "2026-12-08T08:14:02.101561+00:00",
+    "checked": "2026-12-08T21:11:48.480057+00:00",
     "count": 0,
     "status": "robots unavailable",
     "errors": []
   },
   {
     "url": "https://cnu.ac.kr/",
-    "checked": "2026-12-08T08:14:03.145434+00:00",
+    "checked": "2026-12-08T21:11:50.068212+00:00",
     "count": 0,
     "status": "no dates",
     "errors": [],
@@ -562,7 +553,7 @@
   },
   {
     "url": "https://cbnu.ac.kr/",
-    "checked": "2026-12-08T08:14:03.947575+00:00",
+    "checked": "2026-12-08T21:11:50.613759+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -570,14 +561,14 @@
   },
   {
     "url": "https://hoseo.ac.kr/",
-    "checked": "2026-12-08T08:14:07.813752+00:00",
+    "checked": "2026-12-08T21:11:53.882353+00:00",
     "count": 0,
     "status": "robots unavailable",
     "errors": []
   },
   {
     "url": "https://sunmoon.ac.kr/",
-    "checked": "2026-12-08T08:14:09.235383+00:00",
+    "checked": "2026-12-08T21:11:55.006758+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -585,7 +576,7 @@
   },
   {
     "url": "https://kongju.ac.kr/",
-    "checked": "2026-12-08T08:14:12.500825+00:00",
+    "checked": "2026-12-08T21:11:58.155072+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -593,14 +584,14 @@
   },
   {
     "url": "https://ktech.ac.kr/",
-    "checked": "2026-12-08T08:14:15.146361+00:00",
+    "checked": "2026-12-08T21:11:59.928054+00:00",
     "count": 0,
     "status": "robots unavailable",
     "errors": []
   },
   {
     "url": "https://ctp.or.kr/",
-    "checked": "2026-12-08T08:14:15.446588+00:00",
+    "checked": "2026-12-08T21:12:00.191111+00:00",
     "count": 0,
     "status": "no dates",
     "errors": [],
@@ -608,7 +599,7 @@
   },
   {
     "url": "https://cbtp.or.kr/",
-    "checked": "2026-12-08T08:14:17.002072+00:00",
+    "checked": "2026-12-08T21:12:01.470548+00:00",
     "count": 0,
     "status": "no dates",
     "errors": [
@@ -618,28 +609,28 @@
   },
   {
     "url": "https://kist.re.kr/",
-    "checked": "2026-12-08T08:14:22.355279+00:00",
+    "checked": "2026-12-08T21:12:05.437007+00:00",
     "count": 0,
     "status": "robots unavailable",
     "errors": []
   },
   {
     "url": "https://kriss.re.kr/",
-    "checked": "2026-12-08T08:14:23.588263+00:00",
+    "checked": "2026-12-08T21:12:06.396120+00:00",
     "count": 0,
     "status": "robots unavailable",
     "errors": []
   },
   {
     "url": "https://kimm.re.kr/",
-    "checked": "2026-12-08T08:14:25.226545+00:00",
+    "checked": "2026-12-08T21:12:07.505436+00:00",
     "count": 0,
     "status": "robots unavailable",
     "errors": []
   },
   {
     "url": "https://kicet.re.kr/",
-    "checked": "2026-12-08T08:14:37.653621+00:00",
+    "checked": "2026-12-08T21:12:19.957728+00:00",
     "count": 0,
     "status": "no dates",
     "errors": [
@@ -649,7 +640,7 @@
   },
   {
     "url": "https://kims.re.kr/",
-    "checked": "2026-12-08T08:14:43.348647+00:00",
+    "checked": "2026-12-08T21:12:24.490239+00:00",
     "count": 0,
     "status": "no dates",
     "errors": [
@@ -659,21 +650,21 @@
   },
   {
     "url": "https://kist.ac.kr/",
-    "checked": "2026-12-08T08:14:50.199116+00:00",
+    "checked": "2026-12-08T21:12:30.357061+00:00",
     "count": 0,
     "status": "robots unavailable",
     "errors": []
   },
   {
     "url": "https://ajou.ac.kr/",
-    "checked": "2026-12-08T08:14:50.435071+00:00",
+    "checked": "2026-12-08T21:12:30.676016+00:00",
     "count": 0,
     "status": "robots unavailable",
     "errors": []
   },
   {
     "url": "https://inha.ac.kr/",
-    "checked": "2026-12-08T08:15:03.035907+00:00",
+    "checked": "2026-12-08T21:12:44.326472+00:00",
     "count": 0,
     "status": "no dates",
     "errors": [
@@ -683,7 +674,7 @@
   },
   {
     "url": "https://pusan.ac.kr/",
-    "checked": "2026-12-08T08:15:09.072864+00:00",
+    "checked": "2026-12-08T21:12:48.615547+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -691,21 +682,22 @@
   },
   {
     "url": "https://knu.ac.kr/",
-    "checked": "2026-12-08T08:15:16.871135+00:00",
+    "checked": "2026-12-08T21:12:53.090953+00:00",
     "count": 0,
-    "status": "robots unavailable",
-    "errors": []
+    "status": "fetched; no extracted events",
+    "errors": [],
+    "pages": 12
   },
   {
     "url": "https://jnu.ac.kr/",
-    "checked": "2026-12-08T08:15:30.138417+00:00",
+    "checked": "2026-12-08T21:13:40.372813+00:00",
     "count": 0,
     "status": "robots unavailable",
     "errors": []
   },
   {
     "url": "https://jbnu.ac.kr/",
-    "checked": "2026-12-08T08:15:43.347314+00:00",
+    "checked": "2026-12-08T21:13:53.309409+00:00",
     "count": 0,
     "status": "no dates",
     "errors": [
@@ -715,7 +707,7 @@
   },
   {
     "url": "https://seoultech.ac.kr/",
-    "checked": "2026-12-08T08:15:48.134652+00:00",
+    "checked": "2026-12-08T21:13:56.455927+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -723,14 +715,14 @@
   },
   {
     "url": "https://uos.ac.kr/",
-    "checked": "2026-12-08T08:16:22.054859+00:00",
+    "checked": "2026-12-08T21:14:22.810922+00:00",
     "count": 0,
     "status": "robots unavailable",
     "errors": []
   },
   {
     "url": "https://cau.ac.kr/",
-    "checked": "2026-12-08T08:16:24.139137+00:00",
+    "checked": "2026-12-08T21:14:24.326077+00:00",
     "count": 0,
     "status": "no dates",
     "errors": [
@@ -740,7 +732,7 @@
   },
   {
     "url": "https://ssu.ac.kr/",
-    "checked": "2026-12-08T08:16:37.169217+00:00",
+    "checked": "2026-12-08T21:14:34.897294+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -748,14 +740,14 @@
   },
   {
     "url": "https://sogang.ac.kr/",
-    "checked": "2026-12-08T08:17:25.866975+00:00",
+    "checked": "2026-12-08T21:15:19.128254+00:00",
     "count": 0,
     "status": "robots unavailable",
     "errors": []
   },
   {
     "url": "https://kookmin.ac.kr/",
-    "checked": "2026-12-08T08:17:27.461763+00:00",
+    "checked": "2026-12-08T21:15:20.146675+00:00",
     "count": 0,
     "status": "no dates",
     "errors": [
@@ -765,10 +757,11 @@
   },
   {
     "url": "https://dankook.ac.kr/",
-    "checked": "2026-12-08T08:17:35.799670+00:00",
+    "checked": "2026-12-08T21:15:26.279699+00:00",
     "count": 1,
     "status": "fetched",
     "errors": [
+      "<urlopen error timed out>",
       "<urlopen error timed out>",
       "<urlopen error timed out>",
       "<urlopen error timed out>"
@@ -777,14 +770,14 @@
   },
   {
     "url": "https://www.appliedmaterials.com/",
-    "checked": "2026-12-08T08:18:49.038135+00:00",
+    "checked": "2026-12-08T21:16:42.983151+00:00",
     "count": 0,
     "status": "robots unavailable",
     "errors": []
   },
   {
     "url": "https://www.fraunhofer.de/",
-    "checked": "2026-12-08T08:18:49.079059+00:00",
+    "checked": "2026-12-08T21:16:43.200546+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -792,7 +785,7 @@
   },
   {
     "url": "https://www.ieee.org/",
-    "checked": "2026-12-08T08:18:52.068394+00:00",
+    "checked": "2026-12-08T21:16:47.668979+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -800,7 +793,7 @@
   },
   {
     "url": "https://www.european-mrs.com/",
-    "checked": "2026-12-08T08:18:53.258801+00:00",
+    "checked": "2026-12-08T21:16:48.936141+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -808,7 +801,7 @@
   },
   {
     "url": "https://www.idec.or.kr/main/",
-    "checked": "2026-12-08T08:19:20.705213+00:00",
+    "checked": "2026-12-08T21:17:22.747167+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -816,7 +809,7 @@
   },
   {
     "url": "https://www.idec.or.kr/edu/schedule/academy/",
-    "checked": "2026-12-08T08:20:13.781988+00:00",
+    "checked": "2026-12-08T21:18:05.887682+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -824,7 +817,7 @@
   },
   {
     "url": "https://academy.idec.or.kr/",
-    "checked": "2026-12-08T08:21:01.895914+00:00",
+    "checked": "2026-12-08T21:18:44.911084+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -832,7 +825,7 @@
   },
   {
     "url": "https://www.idec.or.kr/boards/notice/list/",
-    "checked": "2026-12-08T08:21:53.992884+00:00",
+    "checked": "2026-12-08T21:19:29.644208+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -840,7 +833,7 @@
   },
   {
     "url": "https://www.idec.or.kr/edu/info/",
-    "checked": "2026-12-08T08:22:44.557631+00:00",
+    "checked": "2026-12-08T21:20:12.705340+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -848,7 +841,7 @@
   },
   {
     "url": "https://calendar.vlsi.kr/",
-    "checked": "2026-12-08T08:23:34.504993+00:00",
+    "checked": "2026-12-08T21:20:51.947609+00:00",
     "count": 13,
     "status": "fetched",
     "errors": [],
@@ -856,7 +849,7 @@
   },
   {
     "url": "https://calendar.vlsi.kr/deadlines/cfp",
-    "checked": "2026-12-08T08:24:03.869532+00:00",
+    "checked": "2026-12-08T21:21:24.269937+00:00",
     "count": 26,
     "status": "fetched",
     "errors": [],
@@ -864,14 +857,14 @@
   },
   {
     "url": "https://www.wikicfp.com/cfp/",
-    "checked": "2026-12-08T08:24:32.479952+00:00",
+    "checked": "2026-12-08T21:21:56.547369+00:00",
     "count": 0,
     "status": "robots unavailable",
     "errors": []
   },
   {
     "url": "https://conferences.ieee.org/conferences_events/conferences/search",
-    "checked": "2026-12-08T08:24:44.565511+00:00",
+    "checked": "2026-12-08T21:22:08.757141+00:00",
     "count": 0,
     "status": "no dates",
     "errors": [
@@ -881,7 +874,7 @@
   },
   {
     "url": "https://www.acm.org/conferences",
-    "checked": "2026-12-08T08:24:46.481639+00:00",
+    "checked": "2026-12-08T21:22:10.709730+00:00",
     "count": 0,
     "status": "no dates",
     "errors": [
@@ -891,7 +884,7 @@
   },
   {
     "url": "https://conferencealerts.com/",
-    "checked": "2026-12-08T08:24:47.751600+00:00",
+    "checked": "2026-12-08T21:22:11.802439+00:00",
     "count": 26,
     "status": "fetched",
     "errors": [
@@ -907,7 +900,7 @@
   },
   {
     "url": "https://www.allconferencealert.com/",
-    "checked": "2026-12-08T08:25:23.026658+00:00",
+    "checked": "2026-12-08T21:22:42.243463+00:00",
     "count": 0,
     "status": "no dates",
     "errors": [
@@ -917,7 +910,7 @@
   },
   {
     "url": "https://conferenceindex.org/",
-    "checked": "2026-12-08T08:25:24.172751+00:00",
+    "checked": "2026-12-08T21:22:43.410938+00:00",
     "count": 641,
     "status": "fetched",
     "errors": [],
@@ -925,7 +918,7 @@
   },
   {
     "url": "https://10times.com/",
-    "checked": "2026-12-08T08:25:55.584372+00:00",
+    "checked": "2026-12-08T21:23:16.217150+00:00",
     "count": 0,
     "status": "no dates",
     "errors": [
@@ -935,7 +928,7 @@
   },
   {
     "url": "https://aideadlin.es/",
-    "checked": "2026-12-08T08:25:56.842464+00:00",
+    "checked": "2026-12-08T21:23:17.532387+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -943,7 +936,7 @@
   },
   {
     "url": "https://csconferences.org/",
-    "checked": "2026-12-08T08:26:24.783150+00:00",
+    "checked": "2026-12-08T21:23:44.892579+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -951,26 +944,22 @@
   },
   {
     "url": "https://www.semi.org/en/events",
-    "checked": "2026-12-08T08:26:27.114225+00:00",
+    "checked": "2026-12-08T21:23:47.498859+00:00",
     "count": 0,
     "status": "robots unavailable",
     "errors": []
   },
   {
     "url": "https://ieee-sensors.org/",
-    "checked": "2026-12-08T08:26:27.179190+00:00",
-    "count": 11,
+    "checked": "2026-12-08T21:23:47.568905+00:00",
+    "count": 13,
     "status": "fetched",
-    "errors": [
-      "The read operation timed out",
-      "The read operation timed out",
-      "The read operation timed out"
-    ],
+    "errors": [],
     "pages": 24
   },
   {
     "url": "https://spie.org/conferences-and-exhibitions",
-    "checked": "2026-12-08T08:28:28.622578+00:00",
+    "checked": "2026-12-08T21:24:46.353407+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -978,7 +967,7 @@
   },
   {
     "url": "https://www.optica.org/events/",
-    "checked": "2026-12-08T08:28:30.050090+00:00",
+    "checked": "2026-12-08T21:24:47.758115+00:00",
     "count": 12,
     "status": "fetched",
     "errors": [],
@@ -986,7 +975,7 @@
   },
   {
     "url": "https://avs.org/",
-    "checked": "2026-12-08T08:29:01.512055+00:00",
+    "checked": "2026-12-08T21:25:31.067583+00:00",
     "count": 0,
     "status": "no dates",
     "errors": [
@@ -996,14 +985,14 @@
   },
   {
     "url": "https://www.hibrain.net/",
-    "checked": "2026-12-08T08:29:05.355350+00:00",
+    "checked": "2026-12-08T21:25:33.051552+00:00",
     "count": 0,
     "status": "robots unavailable",
     "errors": []
   },
   {
     "url": "https://www.onoffmix.com/",
-    "checked": "2026-12-08T08:29:05.494132+00:00",
+    "checked": "2026-12-08T21:25:33.227009+00:00",
     "count": 0,
     "status": "no dates",
     "errors": [],
@@ -1011,7 +1000,7 @@
   },
   {
     "url": "https://event-us.kr/",
-    "checked": "2026-12-08T08:29:06.157063+00:00",
+    "checked": "2026-12-08T21:25:33.735144+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [
@@ -1025,10 +1014,16 @@
   },
   {
     "url": "https://kosen.kr/",
-    "checked": "2026-12-08T08:30:23.247233+00:00",
-    "count": 4,
+    "checked": "2026-12-08T21:26:29.070269+00:00",
+    "count": 3,
     "status": "fetched",
     "errors": [
+      "<urlopen error timed out>",
+      "<urlopen error timed out>",
+      "<urlopen error timed out>",
+      "<urlopen error timed out>",
+      "<urlopen error timed out>",
+      "<urlopen error timed out>",
       "<urlopen error timed out>",
       "<urlopen error timed out>",
       "<urlopen error timed out>",
@@ -1046,17 +1041,15 @@
   },
   {
     "url": "https://www.ibric.org/",
-    "checked": "2026-12-08T08:33:44.918828+00:00",
+    "checked": "2026-12-08T21:30:44.060251+00:00",
     "count": 0,
-    "status": "no dates",
-    "errors": [
-      "<urlopen error timed out>"
-    ],
-    "pages": 1
+    "status": "fetched; no extracted events",
+    "errors": [],
+    "pages": 24
   },
   {
     "url": "https://www.bioin.or.kr/",
-    "checked": "2026-12-08T08:34:05.343784+00:00",
+    "checked": "2026-12-08T21:31:45.132392+00:00",
     "count": 8,
     "status": "fetched",
     "errors": [],
@@ -1064,7 +1057,7 @@
   },
   {
     "url": "https://www.ntis.go.kr/",
-    "checked": "2026-12-08T08:35:43.223632+00:00",
+    "checked": "2026-12-08T21:32:56.349574+00:00",
     "count": 0,
     "status": "no dates",
     "errors": [],
@@ -1072,7 +1065,7 @@
   },
   {
     "url": "https://www.bizinfo.go.kr/",
-    "checked": "2026-12-08T08:35:44.672934+00:00",
+    "checked": "2026-12-08T21:32:57.525759+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -1080,7 +1073,7 @@
   },
   {
     "url": "https://www.idec.or.kr/",
-    "checked": "2026-12-08T08:37:18.893668+00:00",
+    "checked": "2026-12-08T21:34:12.463201+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -1088,14 +1081,14 @@
   },
   {
     "url": "https://www.ksia.or.kr/",
-    "checked": "2026-12-08T08:37:22.733443+00:00",
+    "checked": "2026-12-08T21:34:15.047014+00:00",
     "count": 0,
     "status": "robots unavailable",
     "errors": []
   },
   {
     "url": "https://www.nnfc.re.kr/",
-    "checked": "2026-12-08T08:37:23.919653+00:00",
+    "checked": "2026-12-08T21:34:15.812680+00:00",
     "count": 0,
     "status": "no dates",
     "errors": [],
@@ -1103,7 +1096,7 @@
   },
   {
     "url": "https://www.ctp.or.kr/",
-    "checked": "2026-12-08T08:37:25.206925+00:00",
+    "checked": "2026-12-08T21:34:16.691639+00:00",
     "count": 0,
     "status": "no dates",
     "errors": [],
@@ -1111,7 +1104,7 @@
   },
   {
     "url": "https://www.djtp.or.kr/",
-    "checked": "2026-12-08T08:37:26.750214+00:00",
+    "checked": "2026-12-08T21:34:17.680878+00:00",
     "count": 0,
     "status": "no dates",
     "errors": [],
@@ -1119,7 +1112,7 @@
   },
   {
     "url": "https://www.cbtp.or.kr/",
-    "checked": "2026-12-08T08:37:28.210971+00:00",
+    "checked": "2026-12-08T21:34:18.730983+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -1127,7 +1120,7 @@
   },
   {
     "url": "https://www.imid.or.kr/",
-    "checked": "2026-12-08T08:37:31.228614+00:00",
+    "checked": "2026-12-08T21:34:21.126916+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -1135,7 +1128,7 @@
   },
   {
     "url": "https://qcenter.kr/community/events",
-    "checked": "2026-12-08T08:37:34.856374+00:00",
+    "checked": "2026-12-08T21:34:24.526877+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -1143,7 +1136,7 @@
   },
   {
     "url": "https://www.qcenter.kr/community/notice",
-    "checked": "2026-12-08T08:38:05.168711+00:00",
+    "checked": "2026-12-08T21:34:49.381830+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -1151,7 +1144,7 @@
   },
   {
     "url": "https://www.quantum-korea.kr/",
-    "checked": "2026-12-08T08:38:37.081407+00:00",
+    "checked": "2026-12-08T21:35:11.711690+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -1159,14 +1152,14 @@
   },
   {
     "url": "https://dcckorea.or.kr/event/calendarList.do?menuKey=154",
-    "checked": "2026-12-08T08:38:40.628562+00:00",
+    "checked": "2026-12-08T21:35:14.343314+00:00",
     "count": 0,
     "status": "robots unavailable",
     "errors": []
   },
   {
     "url": "https://2027.aclweb.org/",
-    "checked": "2026-12-08T08:38:42.006972+00:00",
+    "checked": "2026-12-08T21:35:15.238266+00:00",
     "count": 3,
     "status": "fetched",
     "errors": [],
@@ -1174,14 +1167,14 @@
   },
   {
     "url": "https://www.semiconkorea.org/en/about/register",
-    "checked": "2026-12-08T08:38:45.256947+00:00",
+    "checked": "2026-12-08T21:35:18.995705+00:00",
     "count": 0,
     "status": "robots unavailable",
     "errors": []
   },
   {
     "url": "https://koreabuild.co.kr/eng-kintex/",
-    "checked": "2026-12-08T08:38:45.302322+00:00",
+    "checked": "2026-12-08T21:35:19.070991+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -1189,7 +1182,7 @@
   },
   {
     "url": "https://www.droneshowkorea.com/",
-    "checked": "2026-12-08T08:38:54.021060+00:00",
+    "checked": "2026-12-08T21:35:25.468474+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -1197,7 +1190,7 @@
   },
   {
     "url": "https://business.coex.co.kr/post-exhibitions/스마트공장·자동화산업전aw/",
-    "checked": "2026-12-08T08:39:05.872895+00:00",
+    "checked": "2026-12-08T21:35:34.012054+00:00",
     "count": 0,
     "status": "no dates",
     "errors": [
@@ -1207,7 +1200,7 @@
   },
   {
     "url": "https://www.coex.co.kr/exhibitions/인터배터리-2027/",
-    "checked": "2026-12-08T08:39:07.994199+00:00",
+    "checked": "2026-12-08T21:35:35.915965+00:00",
     "count": 0,
     "status": "no dates",
     "errors": [
@@ -1217,7 +1210,7 @@
   },
   {
     "url": "https://sigchi.org/events/chi-2027/",
-    "checked": "2026-12-08T08:39:09.947757+00:00",
+    "checked": "2026-12-08T21:35:37.709541+00:00",
     "count": 0,
     "status": "fetched; no extracted events",
     "errors": [],
@@ -1225,7 +1218,7 @@
   },
   {
     "url": "https://www.coex.co.kr/exhibitions/",
-    "checked": "2026-12-08T08:39:13.733938+00:00",
+    "checked": "2026-12-08T21:35:42.118582+00:00",
     "count": 0,
     "status": "no dates",
     "errors": [
@@ -1235,14 +1228,15 @@
   },
   {
     "url": "https://www.kintex.com/",
-    "checked": "2026-12-08T08:39:16.665459+00:00",
+    "checked": "2026-12-08T21:35:44.505208+00:00",
     "count": 0,
-    "status": "robots unavailable",
-    "errors": []
+    "status": "fetched; no extracted events",
+    "errors": [],
+    "pages": 3
   },
   {
     "url": "https://www.bexco.co.kr/",
-    "checked": "2026-12-08T08:39:29.112063+00:00",
+    "checked": "2026-12-08T21:35:54.900076+00:00",
     "count": 0,
     "status": "no dates",
     "errors": [],
@@ -1250,7 +1244,7 @@
   },
   {
     "url": "https://aclweb.org/",
-    "checked": "2026-12-08T08:39:31.568233+00:00",
+    "checked": "2026-12-08T21:35:56.699962+00:00",
     "count": 0,
     "status": "no dates",
     "errors": [
@@ -1260,7 +1254,7 @@
   },
   {
     "url": "https://acm-stoc.org/stoc2027/",
-    "checked": "2026-12-08T08:39:34.747677+00:00",
+    "checked": "2026-12-08T21:35:58.765079+00:00",
     "count": 1,
     "status": "fetched",
     "errors": [],
