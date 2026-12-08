@@ -2267,6 +2267,19 @@
     "evidence": "2026.12.08~2026.12.08 | 12월 2026.12.08~2026.12.08 [무료] 전북 바이오 얼라이언스 해양바이오 기술세미나 (12/8) 전북테크노파크"
   },
   {
+    "title": "2027 도쿄과학대학 국제 학술교류 프로그램 운영 용역",
+    "source_url": "https://dankook.ac.kr/home",
+    "start": "2026-12-08",
+    "end": "2026-12-08",
+    "location": "",
+    "kind": "세미나",
+    "fields": [
+      "반도체 소자 및 공정"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-08 | 2026-12-08 2027 도쿄과학대학 국제 학술교류 프로그램 운영 용역"
+  },
+  {
     "title": "AVS e-Talk: Molybdenum for Next-Generation Thin Film Deposition: Material Properties, Process Considerations, and Delivery Challenges",
     "source_url": "https://www.avs.org/events-calendar/2026/december/avs-e-talk-molybdenum-for-next-generation-thin-film-deposition-material-properties-process-considerations-and-delivery-challenges/",
     "start": "2026-12-08",
@@ -2450,6 +2463,27 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "2026-12-08 | ⦁ [12.08] [AI Ready Lab] 실험 데이터 통합관리와 AI 기반 연구혁신 실무 활용 세미나 2026-12-08"
+  },
+  {
+    "title": "식약처, ‘NEXT-G, 의약품 심사의 미래를 설계하다’ 주제로 워크숍 개최 식품의약품안전처 2026-12-08",
+    "source_url": "https://www.bioin.or.kr/index.do",
+    "start": "2026-12-08",
+    "end": "2026-12-08",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-08 | 식약처, ‘NEXT-G, 의약품 심사의 미래를 설계하다’ 주제로 워크숍 개최 식품의약품안전처 2026-12-08"
   },
   {
     "title": "12.09.(수) 2026. 12. 9.(수) SNU AI.MED Talks 26 - 26th Seminar (Lunit, 유동근 이사) 2026 서울대학교 의료 인공지능 융합인재 양성 사업단 세미나 시리즈 ‘SNU AI.MED Talks 26’의 스물여섯번째 세미나에 여러분을 초대합니다.",
@@ -2947,7 +2981,7 @@
     "source_url": "https://www.idec.or.kr/edu/apply/lst2/?type=lst2",
     "origin": "IDEC official application table",
     "application_start": "2026-11-19",
-    "application_end": "2026-12-01"
+    "application_end": "2026-12-07"
   },
   {
     "title": "IDEC — 무선 통신 및 레이다 센싱용 RF 시스템 설계 — 교육 신청 마감",
@@ -2955,7 +2989,7 @@
     "end": "2026-12-10",
     "location": "부산대-아카데미, 대한민국",
     "country": "대한민국",
-    "delivery": "대면\t\t\t\t\t\t & \t\t\t\t\t\t온라인",
+    "delivery": "온라인",
     "kind": "교육 신청 마감",
     "fields": [
       "반도체 소자 및 공정",
@@ -3498,7 +3532,7 @@
     "end": "2026-12-17",
     "location": "부산대-아카데미, 대한민국",
     "country": "대한민국",
-    "delivery": "대면\t\t\t\t\t\t & \t\t\t\t\t\t온라인",
+    "delivery": "온라인",
     "kind": "교육",
     "fields": [
       "반도체 소자 및 공정",
