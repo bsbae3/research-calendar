@@ -426,6 +426,27 @@
     "evidence": "November 26, 2026 | November 26, 2026 World Dental Conference (WDC) - Bangkok, Thailand"
   },
   {
+    "title": "김해시 제42회 국제의료기기ㆍ병원설비 전시회(KIMES 2027) 참가 기업 모집 공고 새글",
+    "source_url": "https://www.bioin.or.kr/board.do?bid=notice&cmd=list&cPage=1&cate1=all&cate2=all2&s_str=&sdate=2026/01/01&edate=2027/12/31&listCnt=15",
+    "start": "2026-11-26",
+    "end": "2026-12-15",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-11-26 ~ 2026-12-15 | 697 진행 김해시 제42회 국제의료기기ㆍ병원설비 전시회(KIMES 2027) 참가 기업 모집 공고 새글 김해의생명산업진흥원 2026-11-26 ~ 2026-12-15 39"
+  },
+  {
     "title": "제도 제43차 바이오안전성·바이오산업 포럼세미나 유전자가위 산물의 안전관리와 상업화 한국바이오안전성정보센터 2026-11-26",
     "source_url": "https://www.bioin.or.kr/index.do",
     "start": "2026-11-26",
@@ -3057,6 +3078,24 @@
     "application_end": "2026-12-10"
   },
   {
+    "title": "IDEC — 최신 NPU 구조 설계 및 기술 동향 — 교육 신청 시작",
+    "start": "2026-12-10",
+    "end": "2026-12-10",
+    "location": "경북대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육 신청 시작",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-10",
+    "application_end": "2027-01-05"
+  },
+  {
     "title": "International Conference on Artificial Neural Networks Engineering (ICANNE)",
     "source_url": "https://conferenceindex.org/event/international-conference-on-intelligent-information-and-engineering-systems-iciies-2027-january-london-gb",
     "start": "2026-12-10",
@@ -3349,6 +3388,27 @@
     "origin": "labelled aggregator structured candidate — review source"
   },
   {
+    "title": "‘육종인력이 종자산업의 미래’ 국제종자생명교육센터 현장 맞춤형 육종인재 양성에 나서 농림축산식품부 2026-12-10",
+    "source_url": "https://www.bioin.or.kr/index.do",
+    "start": "2026-12-10",
+    "end": "2026-12-10",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-10 | ‘육종인력이 종자산업의 미래’ 국제종자생명교육센터 현장 맞춤형 육종인재 양성에 나서 농림축산식품부 2026-12-10"
+  },
+  {
     "title": "12월 2026.12.11~2026.12.25 AI 활용 생물정보 워크숍 대한진단유전학회 교육센터",
     "source_url": "https://www.bioin.or.kr/index.do",
     "start": "2026-12-11",
@@ -3585,6 +3645,24 @@
     "bk21_code": "BKCSA034"
   },
   {
+    "title": "IDEC — GPU 구조의 이해 및 시뮬레이터 기반 설계 기초 — 교육 신청 시작",
+    "start": "2026-12-14",
+    "end": "2026-12-14",
+    "location": "광운대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육 신청 시작",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-14",
+    "application_end": "2027-01-08"
+  },
+  {
     "title": "IDEC — RF 회로 설계 기초 — 교육 신청 마감",
     "start": "2026-12-14",
     "end": "2026-12-14",
@@ -3619,6 +3697,24 @@
     "origin": "IDEC official application table",
     "application_start": "2026-11-12",
     "application_end": "2026-12-10"
+  },
+  {
+    "title": "IDEC — 인공지능 하드웨어 연구를 위한 딥러닝 기초 및 경량화 기술 — 교육 신청 시작",
+    "start": "2026-12-14",
+    "end": "2026-12-14",
+    "location": "광운대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육 신청 시작",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-14",
+    "application_end": "2027-01-12"
   },
   {
     "title": "IDEC — 정밀 아날로그 회로의 잡음 저감 기법 — 교육 신청 시작",
@@ -3900,6 +3996,27 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "2026.12.17~2026.12.17 | 12월 2026.12.17~2026.12.17 2026 바이오헬스 미래인재 Awards · Forum 보건복지부, 한국보건산업진흥원, 한림의학원"
+  },
+  {
+    "title": "12월 2026.12.17~2026.12.17 [다이나믹바이오] 2026년도 하반기 워크숍 개최 안내 한국바이오의약품협회",
+    "source_url": "https://www.bioin.or.kr/index.do",
+    "start": "2026-12-17",
+    "end": "2026-12-17",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026.12.17~2026.12.17 | 12월 2026.12.17~2026.12.17 [다이나믹바이오] 2026년도 하반기 워크숍 개최 안내 한국바이오의약품협회"
   },
   {
     "title": "12월 2026.12.17~2026.12.17 「의료기기 인허가·품질관리 및 기술사업화 실무 세미나」 개최 연세대학교미래의료산학협력단",
@@ -4418,6 +4535,27 @@
     "evidence": "2026-12-17 ~  12-17 | 11922 예정 「의료기기 인허가·품질관리 및 기술사업화 실무 세미나」 개최 연세대학교미래의료산학협력단 2026-12-17 ~  12-17 호텔인터불고 원주 1F 루비홀"
   },
   {
+    "title": "12월 2026.12.18~2026.12.18 한국유전학회 2026년 제4차 미니심포지엄 개최 한국유전학회",
+    "source_url": "https://www.bioin.or.kr/index.do",
+    "start": "2026-12-18",
+    "end": "2026-12-18",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026.12.18~2026.12.18 | 12월 2026.12.18~2026.12.18 한국유전학회 2026년 제4차 미니심포지엄 개최 한국유전학회"
+  },
+  {
     "title": "IDEC — 에너지 하베스팅용 저전력 아날로그 및 전력관리 집적회로 기술 — 교육 신청 마감",
     "start": "2026-12-18",
     "end": "2026-12-18",
@@ -4434,6 +4572,27 @@
     "origin": "IDEC official application table",
     "application_start": "2026-12-01",
     "application_end": "2026-12-18"
+  },
+  {
+    "title": "한국유전학회 2026년 제4차 미니심포지엄 개최",
+    "source_url": "https://www.bioin.or.kr/EventEdc.do?bid=semina",
+    "start": "2026-12-18",
+    "end": "2026-12-18",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-18 ~  12-18 | 11925 예정 한국유전학회 2026년 제4차 미니심포지엄 개최 한국유전학회 2026-12-18 ~  12-18 온라인 개최"
   },
   {
     "title": "QIP 2027 — Early bird registration",
@@ -4509,6 +4668,24 @@
     "application_end": "2026-12-15"
   },
   {
+    "title": "IDEC — SystemVerilog를 이용한 검증 방법론 — 교육 신청 시작",
+    "start": "2026-12-21",
+    "end": "2026-12-21",
+    "location": "광운대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육 신청 시작",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-21",
+    "application_end": "2027-01-22"
+  },
+  {
     "title": "IDEC — 고속 메모리 인터페이스 회로 개론",
     "start": "2026-12-21",
     "end": "2026-12-22",
@@ -4527,6 +4704,24 @@
     "application_end": "2026-12-16"
   },
   {
+    "title": "IDEC — 근사컴퓨팅과 low-bit 소수점을 이용한 저전력 인공지능 모델 추론 및 학습 구현 — 교육 신청 시작",
+    "start": "2026-12-21",
+    "end": "2026-12-21",
+    "location": "광운대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육 신청 시작",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-21",
+    "application_end": "2027-01-15"
+  },
+  {
     "title": "IDEC — 다층신경망 기반 비선형전력증폭기 선형화 설계 및 실습",
     "start": "2026-12-21",
     "end": "2026-12-23",
@@ -4543,6 +4738,24 @@
     "origin": "IDEC official application table",
     "application_start": "2026-11-30",
     "application_end": "2026-12-11"
+  },
+  {
+    "title": "IDEC — 저전력 집적회로 설계 기초 및 Hspice 활용 — 교육 신청 시작",
+    "start": "2026-12-21",
+    "end": "2026-12-21",
+    "location": "광운대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육 신청 시작",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-21",
+    "application_end": "2027-01-18"
   },
   {
     "title": "Pure & Applied Sciences International Conference, 21-22 December 2026, Bangkok",
@@ -4656,6 +4869,27 @@
       "소재 및 나노 기술"
     ],
     "origin": "legacy V3.1 import — review source"
+  },
+  {
+    "title": "12월 2026.12.23~2026.12.23 제82회 인코세미나 Online - 코딩 없이 FASTQ부터 보고서까지: QIAGEN CLC Genomics Workbench v27을 활용하는 NGS 분석·보고 자동화 (주)인실리코젠",
+    "source_url": "https://www.bioin.or.kr/index.do",
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026.12.23~2026.12.23 | 12월 2026.12.23~2026.12.23 제82회 인코세미나 Online - 코딩 없이 FASTQ부터 보고서까지: QIAGEN CLC Genomics Workbench v27을 활용하는 NGS 분석·보고 자동화 (주)인실리코젠"
   },
   {
     "title": "IDEC — [세미나] R&D 및 기업경영의 효율성 극대화를 위한 특허 경영 실무 — 교육 신청 마감",
@@ -5805,6 +6039,24 @@
     "application_end": "2027-01-05"
   },
   {
+    "title": "IDEC — 최신 NPU 구조 설계 및 기술 동향 — 교육 신청 마감",
+    "start": "2027-01-05",
+    "end": "2027-01-05",
+    "location": "경북대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육 신청 마감",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-10",
+    "application_end": "2027-01-05"
+  },
+  {
     "title": "World Conference on Cross-Border Payments and Liquidity Management in Global Banks",
     "source_url": "https://conferenceindex.org/event/world-conference-on-cross-border-payments-and-liquidity-management-in-global-banks-wccplmgb-2027-january-bangkok-th",
     "start": "2027-01-05",
@@ -6162,6 +6414,24 @@
     "application_end": "2027-01-08"
   },
   {
+    "title": "IDEC — GPU 구조의 이해 및 시뮬레이터 기반 설계 기초 — 교육 신청 마감",
+    "start": "2027-01-08",
+    "end": "2027-01-08",
+    "location": "광운대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육 신청 마감",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-14",
+    "application_end": "2027-01-08"
+  },
+  {
     "title": "International Conference on Education, Business and Social Science ICONFEBSS on January 30, 2027 in Melbourne, Australia — abstract submission deadline",
     "source_url": "https://conferenceindex.org/event/international-conference-on-education-business-and-social-science-iconfebss-2027-january-melbourne-au",
     "start": "2027-01-08",
@@ -6274,6 +6544,42 @@
     "application_end": "2027-01-07"
   },
   {
+    "title": "IDEC — GPU 구조의 이해 및 시뮬레이터 기반 설계 기초",
+    "start": "2027-01-12",
+    "end": "2027-01-13",
+    "location": "광운대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-14",
+    "application_end": "2027-01-08"
+  },
+  {
+    "title": "IDEC — 인공지능 하드웨어 연구를 위한 딥러닝 기초 및 경량화 기술 — 교육 신청 마감",
+    "start": "2027-01-12",
+    "end": "2027-01-12",
+    "location": "광운대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육 신청 마감",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-14",
+    "application_end": "2027-01-12"
+  },
+  {
     "title": "Optica Online Industry Meeting on Co-Packaged &amp; Pluggable Optics",
     "source_url": "https://www.optica.org/events/webinar/2027/january/co-packaged_pluggable_optics/",
     "start": "2027-01-12",
@@ -6351,6 +6657,24 @@
     "application_end": "2027-01-13"
   },
   {
+    "title": "IDEC — 최신 NPU 구조 설계 및 기술 동향",
+    "start": "2027-01-13",
+    "end": "2027-01-14",
+    "location": "경북대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-10",
+    "application_end": "2027-01-05"
+  },
+  {
     "title": "OJ-SSCS Webinar: The Interconnect Bottleneck: Chiplet, 3D-IC, and Photonic Paths to Next-Generation Compute | SSCS January Technical Webinar",
     "source_url": "https://sscs.ieee.org/events/category/upcoming-events/",
     "start": "2027-01-13",
@@ -6386,6 +6710,24 @@
     ],
     "origin": "official page checked 2026-12-08",
     "bk21_code": "BKCSA027"
+  },
+  {
+    "title": "IDEC — 인공지능 하드웨어 연구를 위한 딥러닝 기초 및 경량화 기술",
+    "start": "2027-01-14",
+    "end": "2027-01-15",
+    "location": "광운대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-14",
+    "application_end": "2027-01-12"
   },
   {
     "title": "International Conference on Anthropology of Religion (ICAR)",
@@ -6610,6 +6952,24 @@
     "evidence": "15 Jan 2027 |  Fri 15 Jan 2027 Author Notification"
   },
   {
+    "title": "IDEC — 근사컴퓨팅과 low-bit 소수점을 이용한 저전력 인공지능 모델 추론 및 학습 구현 — 교육 신청 마감",
+    "start": "2027-01-15",
+    "end": "2027-01-15",
+    "location": "광운대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육 신청 마감",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-21",
+    "application_end": "2027-01-15"
+  },
+  {
     "title": "International Conference on Intelligent Signal and Image Processing",
     "source_url": "https://conferenceindex.org/event/international-conference-on-intelligent-signal-and-image-processing-isip-2027-january-changchun-cn",
     "start": "2027-01-15",
@@ -6698,6 +7058,42 @@
     "origin": "structured feed"
   },
   {
+    "title": "IDEC — 근사컴퓨팅과 low-bit 소수점을 이용한 저전력 인공지능 모델 추론 및 학습 구현",
+    "start": "2027-01-18",
+    "end": "2027-01-19",
+    "location": "광운대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-21",
+    "application_end": "2027-01-15"
+  },
+  {
+    "title": "IDEC — 저전력 집적회로 설계 기초 및 Hspice 활용 — 교육 신청 마감",
+    "start": "2027-01-18",
+    "end": "2027-01-18",
+    "location": "광운대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육 신청 마감",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-21",
+    "application_end": "2027-01-18"
+  },
+  {
     "title": "IDEC — 정밀 아날로그 회로의 잡음 저감 기법",
     "start": "2027-01-19",
     "end": "2027-01-19",
@@ -6714,6 +7110,24 @@
     "origin": "IDEC official application table",
     "application_start": "2026-12-14",
     "application_end": "2027-01-13"
+  },
+  {
+    "title": "IDEC — 저전력 집적회로 설계 기초 및 Hspice 활용",
+    "start": "2027-01-20",
+    "end": "2027-01-22",
+    "location": "광운대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-21",
+    "application_end": "2027-01-18"
   },
   {
     "title": "Integrate MRI Into Drug Development to Strengthen Decision-Making",
@@ -7087,6 +7501,24 @@
     "bk21_code": "BKCSA027"
   },
   {
+    "title": "IDEC — SystemVerilog를 이용한 검증 방법론 — 교육 신청 마감",
+    "start": "2027-01-22",
+    "end": "2027-01-22",
+    "location": "광운대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육 신청 마감",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-21",
+    "application_end": "2027-01-22"
+  },
+  {
     "title": "ICEIC 2027",
     "source_url": "https://www.iceic.org/2027/download/ICEIC_2027_CFP_20261029.pdf",
     "start": "2027-01-24",
@@ -7111,6 +7543,24 @@
       "반도체 소자 및 공정"
     ],
     "origin": "legacy V3.1 import — review source"
+  },
+  {
+    "title": "IDEC — SystemVerilog를 이용한 검증 방법론",
+    "start": "2027-01-25",
+    "end": "2027-01-27",
+    "location": "광운대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-21",
+    "application_end": "2027-01-22"
   },
   {
     "title": "VLSI Symposium 2027 — Paper submission",
