@@ -426,6 +426,27 @@
     "evidence": "November 26, 2026 | November 26, 2026 World Dental Conference (WDC) - Bangkok, Thailand"
   },
   {
+    "title": "김해시 제42회 국제의료기기ㆍ병원설비 전시회(KIMES 2027) 참가 기업 모집 공고",
+    "source_url": "https://www.bioin.or.kr/board.do?bid=notice&cmd=list&cPage=1&cate1=all&cate2=all2&s_str=&sdate=2026/01/01&edate=2027/12/31&listCnt=15",
+    "start": "2026-11-26",
+    "end": "2026-12-15",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-11-26 ~ 2026-12-15 | 697 진행 김해시 제42회 국제의료기기ㆍ병원설비 전시회(KIMES 2027) 참가 기업 모집 공고 김해의생명산업진흥원 2026-11-26 ~ 2026-12-15 113"
+  },
+  {
     "title": "김해시 제42회 국제의료기기ㆍ병원설비 전시회(KIMES 2027) 참가 기업 모집 공고 새글",
     "source_url": "https://www.bioin.or.kr/board.do?bid=notice&cmd=list&cPage=1&cate1=all&cate2=all2&s_str=&sdate=2026/01/01&edate=2027/12/31&listCnt=15",
     "start": "2026-11-26",
@@ -3575,6 +3596,19 @@
     "evidence": "2026.12.11 | [행사/세미나]\n\t\t\t\tIUC 10주년 기념 국제학술대회 (2026.12.11） 11.24"
   },
   {
+    "title": "포토뉴스 10일 한국로봇산업진흥원과 업무협약… 미래 로봇 인재 양성·산업 육성 협력 교육·연구 협력과 유망 기술 사업화로 지속 가능한 지역 로봇 산업기반 구축 추진 2026-12-11",
+    "source_url": "https://knu.ac.kr/wbbs/wbbs/main/main.action",
+    "start": "2026-12-11",
+    "end": "2026-12-11",
+    "location": "",
+    "kind": "세미나",
+    "fields": [
+      "반도체 소자 및 공정"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-11 | 포토뉴스 10일 한국로봇산업진흥원과 업무협약… 미래 로봇 인재 양성·산업 육성 협력 교육·연구 협력과 유망 기술 사업화로 지속 가능한 지역 로봇 산업기반 구축 추진 2026-12-11"
+  },
+  {
     "title": "IDEC — 고속 유선 인터페이스 회로 및 시스템 — 교육 신청 마감",
     "start": "2026-12-12",
     "end": "2026-12-12",
@@ -4572,6 +4606,26 @@
     "origin": "IDEC official application table",
     "application_start": "2026-12-01",
     "application_end": "2026-12-18"
+  },
+  {
+    "title": "IEEE ISED 2026",
+    "source_url": "https://calendar.vlsi.kr/en/events/ised-2026/",
+    "start": "2026-12-18",
+    "end": "2026-12-20",
+    "location": "Warangal, Warangal, IN",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled aggregator structured candidate — review source"
   },
   {
     "title": "한국유전학회 2026년 제4차 미니심포지엄 개최",
@@ -6102,6 +6156,26 @@
     "origin": "official page checked 2026-12-08"
   },
   {
+    "title": "CES 2027",
+    "source_url": "https://calendar.vlsi.kr/en/events/ces-2027/",
+    "start": "2027-01-06",
+    "end": "2027-01-09",
+    "location": "Las Vegas, NV, Las Vegas, NV, NV, US",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled aggregator structured candidate — review source"
+  },
+  {
     "title": "IDEC — NAND Flash메모리 반도체 기초",
     "start": "2027-01-06",
     "end": "2027-01-08",
@@ -6358,6 +6432,26 @@
   {
     "title": "Plastic, Reconstructive and Aesthetic Surgery Conference",
     "source_url": "https://conferenceindex.org/event/plastic-reconstructive-and-aesthetic-surgery-conference-restore-art-2027-january-bali-id",
+    "start": "2027-01-07",
+    "end": "2027-01-07",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled aggregator structured candidate — review source"
+  },
+  {
+    "title": "UMC Monthly Sales Disclosure — December 2026",
+    "source_url": "https://calendar.vlsi.kr/en/events/umc-monthly-sales-2027-01-07/",
     "start": "2027-01-07",
     "end": "2027-01-07",
     "location": "",
@@ -12002,6 +12096,48 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "24–25 June 2027 | 24th Seventeenth International Conference on Religion and Spirituality in Society, University of Grenoble-Alpes, Grenoble, France (24–25 June 2027) Grenoble, France online and in-person"
+  },
+  {
+    "title": "International Conference of Recent Trends in Environmental Science and Engineering",
+    "source_url": "https://conferenceindex.org/event/international-conference-of-theoretical-and-applied-nanoscience-and-nanotechnology-2027-june-cartagena-co-1",
+    "start": "2027-06-28",
+    "end": "2027-06-28",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "June 28, 2027 | June 28, 2027 International Conference of Recent Trends in Environmental Science and Engineering - Cartagena, Colombia"
+  },
+  {
+    "title": "International Conference of Theoretical and Applied Nanoscience and Nanotechnology",
+    "source_url": "https://conferenceindex.org/event/international-conference-of-theoretical-and-applied-nanoscience-and-nanotechnology-2027-june-cartagena-co-1",
+    "start": "2027-06-30",
+    "end": "2027-06-30",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "June 30, 2027 | June 30, 2027 International Conference of Theoretical and Applied Nanoscience and Nanotechnology - Cartagena, Colombia"
   },
   {
     "title": "Pure & Applied Sciences International Conference, 06-07 July 2027, Singapore",
