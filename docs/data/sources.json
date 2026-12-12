@@ -114,11 +114,12 @@
       "Micro LED / AR / VR"
     ],
     "kind": "전시회",
-    "status": "unverified",
+    "status": "major society official source; see collection logs",
     "priority": true,
     "domestic": false,
     "verified_source": true,
-    "max_pages": 3
+    "max_pages": 3,
+    "society": "SID Display Week"
   },
   {
     "url": "https://ald2027.avs.org/schedule/",
@@ -174,9 +175,12 @@
       "LCD / OLED / Display"
     ],
     "kind": "학회",
-    "status": "unverified",
+    "status": "major society official source; see collection logs",
     "priority": true,
-    "domestic": false
+    "domestic": false,
+    "society": "SID",
+    "verified_source": true,
+    "max_pages": 5
   },
   {
     "url": "https://eds.ieee.org/",
@@ -259,8 +263,11 @@
     ],
     "kind": "학회",
     "priority": true,
-    "status": "previously cited; recheck",
-    "domestic": false
+    "status": "major society official source; see collection logs",
+    "domestic": false,
+    "society": "SID Display Week",
+    "verified_source": true,
+    "max_pages": 5
   },
   {
     "url": "https://k-ids.or.kr/Conference/Conferencelist_new.asp?AC=0&B_CATE=",
@@ -271,8 +278,11 @@
     ],
     "kind": "학회",
     "priority": true,
-    "status": "previously cited; recheck",
-    "domestic": true
+    "status": "major society official source; see collection logs",
+    "domestic": true,
+    "society": "한국정보디스플레이학회",
+    "verified_source": true,
+    "max_pages": 5
   },
   {
     "url": "https://k-ids.or.kr/Conference/ConferenceView.asp?AC=0&B_CATE=bbc1&CODE=CC20261102",
@@ -292,9 +302,12 @@
       "반도체 소자 및 공정"
     ],
     "kind": "세미나",
-    "status": "unverified",
-    "priority": false,
-    "domestic": false
+    "status": "major society official source; see collection logs",
+    "priority": true,
+    "domestic": false,
+    "society": "대한전자공학회",
+    "verified_source": true,
+    "max_pages": 5
   },
   {
     "url": "https://kps.or.kr/",
@@ -302,9 +315,12 @@
       "반도체 소자 및 공정"
     ],
     "kind": "세미나",
-    "status": "unverified",
-    "priority": false,
-    "domestic": true
+    "status": "major society official source; see collection logs",
+    "priority": true,
+    "domestic": true,
+    "society": "한국물리학회",
+    "verified_source": true,
+    "max_pages": 5
   },
   {
     "url": "https://kvs.or.kr/",
@@ -1219,10 +1235,14 @@
       "Computer Science"
     ],
     "kind": "학회",
-    "status": "discovery candidate — access not verified",
-    "priority": true,
+    "status": "discovery source — review only",
+    "priority": false,
     "domestic": false,
-    "aggregator": true
+    "aggregator": true,
+    "name": "All Conference Alert",
+    "review_only": true,
+    "verified_source": false,
+    "max_pages": 3
   },
   {
     "url": "https://conferenceindex.org/",
@@ -1669,9 +1689,12 @@
       "Micro LED / AR / VR"
     ],
     "kind": "학회",
-    "status": "unverified",
+    "status": "major society official source; see collection logs",
     "priority": true,
-    "domestic": true
+    "domestic": true,
+    "society": "한국정보디스플레이학회",
+    "verified_source": true,
+    "max_pages": 5
   },
   {
     "url": "https://qipconference.org/",
@@ -2112,5 +2135,327 @@
     "domestic": false,
     "verified_source": true,
     "max_pages": 3
+  },
+  {
+    "url": "https://indico.kps.or.kr/",
+    "fields": [
+      "소재 및 나노 기술"
+    ],
+    "kind": "학회",
+    "domestic": true,
+    "society": "한국물리학회",
+    "priority": true,
+    "verified_source": true,
+    "status": "major society official source; see collection logs",
+    "max_pages": 5
+  },
+  {
+    "url": "https://ap.kps.or.kr/01web01.php",
+    "fields": [
+      "소재 및 나노 기술"
+    ],
+    "kind": "학회",
+    "domestic": true,
+    "society": "한국물리학회",
+    "priority": true,
+    "verified_source": true,
+    "status": "major society official source; see collection logs",
+    "max_pages": 5
+  },
+  {
+    "url": "https://k-ids.or.kr/Conference/ConferenceView.asp?AC=3&B_CATE=BBC1&CODE=CD20260401",
+    "fields": [
+      "LCD / OLED / Display"
+    ],
+    "kind": "학회",
+    "domestic": true,
+    "society": "한국정보디스플레이학회",
+    "priority": true,
+    "verified_source": true,
+    "status": "major society official source; see collection logs",
+    "max_pages": 5
+  },
+  {
+    "url": "https://k-ids.or.kr/Conference/ConferenceView.asp?AC=0&B_CATE=bbc1&CODE=CC20261104",
+    "fields": [
+      "LCD / OLED / Display"
+    ],
+    "kind": "학회",
+    "domestic": true,
+    "society": "한국정보디스플레이학회",
+    "priority": true,
+    "verified_source": true,
+    "status": "major society official source; see collection logs",
+    "max_pages": 5
+  },
+  {
+    "url": "https://www.theieie.org/pages_conference/all.vm?part=all&sector=ALL&year=2027",
+    "fields": [
+      "반도체 소자 및 공정"
+    ],
+    "kind": "학회",
+    "domestic": true,
+    "society": "대한전자공학회",
+    "priority": true,
+    "verified_source": true,
+    "status": "major society official source; see collection logs",
+    "max_pages": 5
+  },
+  {
+    "url": "https://kips.or.kr/",
+    "fields": [
+      "Computer Science"
+    ],
+    "kind": "학회",
+    "domestic": true,
+    "society": "한국정보처리학회",
+    "priority": true,
+    "verified_source": true,
+    "status": "major society official source; see collection logs",
+    "max_pages": 5
+  },
+  {
+    "url": "https://kips.or.kr/bbs/sn",
+    "fields": [
+      "Computer Science"
+    ],
+    "kind": "학회",
+    "domestic": true,
+    "society": "한국정보처리학회",
+    "priority": true,
+    "verified_source": true,
+    "status": "major society official source; see collection logs",
+    "max_pages": 5
+  },
+  {
+    "url": "https://www.kim.or.kr/pages_events/annual_conference.vm",
+    "fields": [
+      "소재 및 나노 기술"
+    ],
+    "kind": "학회",
+    "domestic": true,
+    "society": "대한금속·재료학회",
+    "priority": true,
+    "verified_source": true,
+    "status": "major society official source; see collection logs",
+    "max_pages": 5
+  },
+  {
+    "url": "https://www.kim.or.kr/pages_events/upcoming_conference.vm",
+    "fields": [
+      "소재 및 나노 기술"
+    ],
+    "kind": "학회",
+    "domestic": true,
+    "society": "대한금속·재료학회",
+    "priority": true,
+    "verified_source": true,
+    "status": "major society official source; see collection logs",
+    "max_pages": 5
+  },
+  {
+    "url": "https://www.kieeme.or.kr/html/",
+    "fields": [
+      "소재 및 나노 기술"
+    ],
+    "kind": "학회",
+    "domestic": true,
+    "society": "한국전기전자재료학회",
+    "priority": true,
+    "verified_source": true,
+    "status": "major society official source; see collection logs",
+    "max_pages": 5
+  },
+  {
+    "url": "https://www.kofst.or.kr/portal/bbs/B0000041/list.do?menuSn=58&pageIndex=1",
+    "fields": [
+      "소재 및 나노 기술"
+    ],
+    "kind": "학회",
+    "domestic": true,
+    "society": "한국과총 학회소식",
+    "priority": true,
+    "verified_source": true,
+    "status": "major society official source; see collection logs",
+    "max_pages": 5
+  },
+  {
+    "url": "https://www.sid.org/Sponsored-Conferences",
+    "fields": [
+      "LCD / OLED / Display"
+    ],
+    "kind": "학회",
+    "domestic": false,
+    "society": "SID",
+    "priority": true,
+    "verified_source": true,
+    "status": "major society official source; see collection logs",
+    "max_pages": 5
+  },
+  {
+    "url": "https://k-ids.or.kr/Conference/ConferenceList_new.asp?AC=0",
+    "fields": [
+      "LCD / OLED / Display"
+    ],
+    "kind": "학회",
+    "name": "한국정보디스플레이학회 학술행사",
+    "domestic": true,
+    "priority": true,
+    "aggregator": false,
+    "review_only": false,
+    "verified_source": true,
+    "max_pages": 5,
+    "status": "official schedule source — check collection logs"
+  },
+  {
+    "url": "https://www.kofst.or.kr/portal/bbs/B0000042/list.do?menuSn=59",
+    "fields": [
+      "과학기술 행사"
+    ],
+    "kind": "행사",
+    "name": "한국과총 학회행사",
+    "domestic": true,
+    "priority": true,
+    "aggregator": false,
+    "review_only": false,
+    "verified_source": true,
+    "max_pages": 5,
+    "status": "official schedule source — check collection logs"
+  },
+  {
+    "url": "https://internationalconferencealerts.com/",
+    "fields": [
+      "과학기술 행사"
+    ],
+    "kind": "학회",
+    "name": "International Conference Alerts",
+    "domestic": false,
+    "priority": false,
+    "aggregator": true,
+    "review_only": true,
+    "verified_source": false,
+    "max_pages": 3,
+    "status": "discovery source — review only"
+  },
+  {
+    "url": "https://www.acm.org/conferences/conference-events",
+    "fields": [
+      "Computer Science"
+    ],
+    "kind": "학회",
+    "name": "ACM Conference Events",
+    "domestic": false,
+    "priority": true,
+    "aggregator": false,
+    "review_only": false,
+    "verified_source": true,
+    "max_pages": 5,
+    "status": "official schedule source — check collection logs"
+  },
+  {
+    "url": "https://conferences.nature.com/",
+    "fields": [
+      "과학기술 행사"
+    ],
+    "kind": "학회",
+    "name": "Nature Conferences",
+    "domestic": false,
+    "priority": true,
+    "aggregator": false,
+    "review_only": false,
+    "verified_source": true,
+    "max_pages": 5,
+    "status": "official schedule source — check collection logs",
+    "display_url": "https://conferences.nature.com/#section-Flagship-Conferences-xick0pzV0p"
+  },
+  {
+    "url": "https://www.bexco.co.kr/eng/Main.do",
+    "fields": [
+      "과학기술 행사"
+    ],
+    "kind": "행사",
+    "name": "BEXCO",
+    "domestic": true,
+    "priority": true,
+    "aggregator": false,
+    "review_only": false,
+    "verified_source": true,
+    "max_pages": 5,
+    "status": "official schedule source — check collection logs"
+  },
+  {
+    "url": "https://www.coex.co.kr/event/full-schedules/",
+    "fields": [
+      "과학기술 행사"
+    ],
+    "kind": "행사",
+    "name": "COEX 전체 일정",
+    "domestic": true,
+    "priority": true,
+    "aggregator": false,
+    "review_only": false,
+    "verified_source": true,
+    "max_pages": 5,
+    "status": "official schedule source — check collection logs"
+  },
+  {
+    "url": "https://yeosuexpoconvention.kr/yeosu/EventSchedule",
+    "fields": [
+      "과학기술 행사"
+    ],
+    "kind": "행사",
+    "name": "여수엑스포컨벤션센터",
+    "domestic": true,
+    "priority": true,
+    "aggregator": false,
+    "review_only": false,
+    "verified_source": true,
+    "max_pages": 5,
+    "status": "official schedule source — check collection logs"
+  },
+  {
+    "url": "https://eventinside.co.kr/venues/26",
+    "fields": [
+      "과학기술 행사"
+    ],
+    "kind": "행사",
+    "name": "Event Inside 행사장",
+    "domestic": true,
+    "priority": false,
+    "aggregator": true,
+    "review_only": true,
+    "verified_source": false,
+    "max_pages": 3,
+    "status": "discovery source — review only"
+  },
+  {
+    "url": "https://www.songdoconvensia.com/page/schedule.do",
+    "fields": [
+      "과학기술 행사"
+    ],
+    "kind": "행사",
+    "name": "송도컨벤시아",
+    "domestic": true,
+    "priority": true,
+    "aggregator": false,
+    "review_only": false,
+    "verified_source": true,
+    "max_pages": 5,
+    "status": "official schedule source — check collection logs"
+  },
+  {
+    "url": "https://www.kintex.com/web/ko/event/clist.do",
+    "fields": [
+      "과학기술 행사"
+    ],
+    "kind": "행사",
+    "name": "KINTEX 행사 일정",
+    "domestic": true,
+    "priority": true,
+    "aggregator": false,
+    "review_only": false,
+    "verified_source": true,
+    "max_pages": 5,
+    "status": "official schedule source — check collection logs"
   }
 ]

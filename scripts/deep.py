@@ -84,13 +84,18 @@ def run():
      for e in extract(html,final,s['fields'],s['kind']):
       e['kind']=event_kind(e['title'],e['kind'])
       if s.get('aggregator'): e['origin']='labelled aggregator structured candidate — review source'
-      if today.isoformat()<=e['end'] and e['start']<=limit.isoformat():found.append(e);log['count']+=1
+      if today.isoformat()<=e['end'] and e['start']<=limit.isoformat():
+       if s.get('review_only'):
+        review.append(dict(url=final,date_text=e['start'],evidence=e['title']+' | '+e['start'],status='source verification required',event=e))
+       else:
+        found.append(e)
+       log['count']+=1
     if 'pdf' not in typ and not raw.startswith(b'%PDF'):
      heading=soup.find('h1') or soup.title
      if heading:
       for e in cards(soup,final,s['fields'],s['kind'],today,limit)+labelled(text,heading.get_text(' ',strip=True),final,s['fields'],s['kind'],today,limit):
        review.append(dict(url=final,date_text=e['start'],evidence=e['title']+' | '+e['evidence'],status='labelled candidate',event=e))
-       if not s.get('verified_source'):found.append(e)
+       if not s.get('verified_source') and not s.get('review_only'):found.append(e)
        log['count']+=1
     review.extend(candidates(text,final));log['status']='fetched'
    except Exception as e:log['errors'].append(str(e)[:180])

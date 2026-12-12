@@ -382,5 +382,135 @@
     ],
     "origin": "official page checked 2026-12-08",
     "bk21_code": "BKCSA012"
+  },
+  {
+    "title": "제3회 한국정보디스플레이 학술대회 (KMiD 2027)",
+    "start": "2027-01-18",
+    "end": "2027-01-20",
+    "kind": "학회",
+    "location": "여수엑스포컨벤션센터, 대한민국",
+    "source_url": "https://k-ids.or.kr/Conference/ConferenceView.asp?AC=3&B_CATE=BBC1&CODE=CD20260401",
+    "fields": [
+      "LCD / OLED / Display"
+    ],
+    "organizer": "한국정보디스플레이학회",
+    "origin": "official page checked 2026-12-13"
+  },
+  {
+    "title": "2026 충청&영남지부 합동 하반기 워크숍 — 사전등록 마감",
+    "start": "2026-12-16",
+    "end": "2026-12-16",
+    "kind": "등록 마감",
+    "location": "충남대학교, 대전, 대한민국",
+    "source_url": "https://k-ids.or.kr/Conference/ConferenceView.asp?AC=0&B_CATE=bbc1&CODE=CC20261104",
+    "fields": [
+      "LCD / OLED / Display"
+    ],
+    "organizer": "한국정보디스플레이학회",
+    "origin": "official page checked 2026-12-13"
+  },
+  {
+    "title": "2026 차세대 AI·반도체·ICT 학술대회",
+    "start": "2026-12-21",
+    "end": "2026-12-21",
+    "kind": "학회",
+    "location": "경북대학교 글로벌플라자, 대구, 대한민국",
+    "source_url": "https://www.theieie.org/",
+    "fields": [
+      "반도체 소자 및 공정"
+    ],
+    "organizer": "대한전자공학회",
+    "origin": "official page checked 2026-12-13"
+  },
+  {
+    "title": "2026년도 대한전자공학회 학술심포지움",
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "kind": "학회",
+    "location": "국립한밭대학교, 대전, 대한민국",
+    "source_url": "https://www.theieie.org/",
+    "fields": [
+      "반도체 소자 및 공정"
+    ],
+    "organizer": "대한전자공학회",
+    "origin": "official page checked 2026-12-13"
+  },
+  {
+    "title": "2027년 영상이해·영상처리 연구회 합동 겨울학교",
+    "start": "2027-01-19",
+    "end": "2027-01-21",
+    "kind": "교육",
+    "location": "소노캄 비발디, 대한민국",
+    "source_url": "https://www.theieie.org/pages_conference/all.vm?part=all&sector=ALL&year=2027",
+    "fields": [
+      "반도체 소자 및 공정"
+    ],
+    "organizer": "대한전자공학회",
+    "origin": "official page checked 2026-12-13"
+  },
+  {
+    "title": "ICGHIT 2027",
+    "start": "2027-01-20",
+    "end": "2027-01-23",
+    "kind": "학회",
+    "location": "Jakarta, Indonesia",
+    "source_url": "https://www.theieie.org/pages_conference/all.vm?part=all&sector=ALL&year=2027",
+    "fields": [
+      "반도체 소자 및 공정"
+    ],
+    "organizer": "대한전자공학회",
+    "origin": "official page checked 2026-12-13"
+  },
+  {
+    "title": "AWAD 2027",
+    "start": "2027-07-05",
+    "end": "2027-07-06",
+    "kind": "학회",
+    "location": "",
+    "source_url": "https://www.theieie.org/pages_conference/all.vm?part=all&sector=ALL&year=2027",
+    "fields": [
+      "반도체 소자 및 공정"
+    ],
+    "organizer": "대한전자공학회",
+    "origin": "official page checked 2026-12-13"
+  },
+  {
+    "title": "ITC-CSCC 2027",
+    "start": "2027-07-06",
+    "end": "2027-07-09",
+    "kind": "학회",
+    "location": "파라다이스호텔 부산, 대한민국",
+    "source_url": "https://www.theieie.org/pages_conference/all.vm?part=all&sector=ALL&year=2027",
+    "fields": [
+      "반도체 소자 및 공정"
+    ],
+    "organizer": "대한전자공학회",
+    "origin": "official page checked 2026-12-13"
+  },
+  {
+    "title": "2027 대한금속·재료학회 춘계학술대회",
+    "start": "2027-04-28",
+    "end": "2027-04-30",
+    "kind": "학회",
+    "location": "제주 ICC, 대한민국",
+    "source_url": "https://www.kim.or.kr/pages_events/annual_conference.vm",
+    "fields": [
+      "소재 및 나노 기술"
+    ],
+    "organizer": "대한금속·재료학회",
+    "origin": "official page checked 2026-12-13"
+  },
+  {
+    "title": "2027 대한금속·재료학회 추계학술대회",
+    "start": "2027-10-27",
+    "end": "2027-10-29",
+    "kind": "학회",
+    "location": "대구 EXCO, 대한민국",
+    "source_url": "https://www.kim.or.kr/pages_events/upcoming_conference.vm",
+    "fields": [
+      "소재 및 나노 기술"
+    ],
+    "organizer": "대한금속·재료학회",
+    "origin": "official page checked 2026-12-13"
   }
 ]
