@@ -5359,6 +5359,32 @@
     "evidence": "December 24, 2026 | December 24, 2026 International Conference on Systems and Software Engineering (ICSSE) - Istanbul, Turkey"
   },
   {
+    "title": "2026年12月25日 理化学研究所高校生見学会",
+    "source_url": "https://www.riken.jp/",
+    "start": "2026-12-25",
+    "end": "2026-12-25",
+    "location": "",
+    "kind": "세미나",
+    "fields": [
+      "반도체 소자 및 공정"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026年12月25日 | 2026年12月25日 理化学研究所高校生見学会"
+  },
+  {
+    "title": "理化学研究所高校生見学会",
+    "source_url": "https://www.riken.jp/pr/events/",
+    "start": "2026-12-25",
+    "end": "2026-12-25",
+    "location": "",
+    "kind": "세미나",
+    "fields": [
+      "반도체 소자 및 공정"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026年12月25日 | 2026年12月25日 理化学研究所高校生見学会 NEW 高校生 その他 兵庫県神戸市"
+  },
+  {
     "title": "IDEC — PLL 설계 — 교육 신청 마감",
     "start": "2026-12-27",
     "end": "2026-12-27",
@@ -6678,6 +6704,26 @@
     "origin": "labelled aggregator structured candidate — review source"
   },
   {
+    "title": "DISCO Preliminary Sales & Shipment Disclosure — FY2026 Q3",
+    "source_url": "https://calendar.vlsi.kr/en/events/disco-preliminary-sales-2027-01-07/",
+    "start": "2027-01-07",
+    "end": "2027-01-07",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled aggregator structured candidate — review source"
+  },
+  {
     "title": "Global Medical Intelligence Conference",
     "source_url": "https://conferenceindex.org/event/global-medical-intelligence-conference-medintel-2027-january-bali-id",
     "start": "2027-01-07",
@@ -6932,6 +6978,26 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "January 08, 2027 | January 08, 2027 International Conference on Embedded Systems, Mobile Communication and Computing (EMC²) - Shenzhen, China"
+  },
+  {
+    "title": "TSMC Monthly Sales Disclosure — December 2026",
+    "source_url": "https://calendar.vlsi.kr/en/events/tsmc-monthly-sales-2027-01-08/",
+    "start": "2027-01-08",
+    "end": "2027-01-08",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled aggregator structured candidate — review source"
   },
   {
     "title": "IDEC — RISC 프로세서 구조 및 설계 실습 — 교육 신청 마감",
@@ -11559,6 +11625,27 @@
     "evidence": "April 15, 2027 | April 15, 2027 International Conference on Social Science and Humanity (ICSSH) - Seville, Spain"
   },
   {
+    "title": "IEEE International Conference on Power and Integrated Energy Systems (ICPIES)",
+    "source_url": "https://conferenceindex.org/event/international-conference-on-electrical-engineering-control-and-robotics-eecr-2027-april-shenzhen-cn-1",
+    "start": "2027-04-16",
+    "end": "2027-04-16",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "April 16, 2027 | April 16, 2027 IEEE International Conference on Power and Integrated Energy Systems (ICPIES) - Shenzhen, China"
+  },
+  {
     "title": "International Conference on Computer and Communication Systems (ICCCS)",
     "source_url": "https://conferenceindex.org/event/international-conference-on-electrical-engineering-control-and-robotics-eecr-2027-april-shenzhen-cn-1",
     "start": "2027-04-16",
@@ -12648,6 +12735,27 @@
     "evidence": "May 20, 2027 | May 20, 2027 International Conference on Photochemistry (ICP) - Belgrade, Serbia"
   },
   {
+    "title": "International Conference on Optical Wireless Communications (ICOWC)",
+    "source_url": "https://conferenceindex.org/event/international-conference-on-electrical-engineering-control-and-robotics-eecr-2027-april-shenzhen-cn-1",
+    "start": "2027-05-21",
+    "end": "2027-05-21",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "May 21, 2027 | May 21, 2027 International Conference on Optical Wireless Communications (ICOWC) - Shenzhen, China"
+  },
+  {
     "title": "IEEE INFOCOM 2027",
     "start": "2027-05-24",
     "end": "2027-05-27",
@@ -13476,6 +13584,27 @@
       "양자컴퓨팅 / Quantum Computing"
     ],
     "origin": "official page checked 2026-11-26"
+  },
+  {
+    "title": "IEEE International Conference on Signal Processing Systems (ICSPS)",
+    "source_url": "https://conferenceindex.org/event/international-conference-on-electrical-engineering-control-and-robotics-eecr-2027-april-shenzhen-cn-1",
+    "start": "2027-10-22",
+    "end": "2027-10-22",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "October 22, 2027 | October 22, 2027 IEEE International Conference on Signal Processing Systems (ICSPS) - Shenzhen, China"
   },
   {
     "title": "International Conference on Environmental Science and Applications",
