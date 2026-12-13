@@ -7890,6 +7890,18 @@
     "origin": "structured feed"
   },
   {
+    "title": "52nd International Conference on the Physics and Chemistry of Surfaces and Interfaces (PCSI-52 2027)",
+    "source_url": "https://www.avs.org/events-calendar/2027/january/52nd-international-conference-on-the-physics-and-chemistry-of-surfaces-and-interfaces-pcsi-52-2027/",
+    "start": "2027-01-17",
+    "end": "2027-01-21",
+    "location": "Salt Lake City, Utah",
+    "kind": "학회",
+    "fields": [
+      "반도체 소자 및 공정"
+    ],
+    "origin": "structured feed"
+  },
+  {
     "title": "IDEC — 근사컴퓨팅과 low-bit 소수점을 이용한 저전력 인공지능 모델 추론 및 학습 구현",
     "start": "2027-01-18",
     "end": "2027-01-19",
@@ -11414,6 +11426,18 @@
     "origin": "structured feed"
   },
   {
+    "title": "Area Selective Deposition Workshop (ASD 2027)",
+    "source_url": "https://www.avs.org/events-calendar/2027/april/area-selective-deposition-workshop-asd-2027/",
+    "start": "2027-04-04",
+    "end": "2027-04-07",
+    "location": "Sentinel Hotel Portland, Oregon",
+    "kind": "워크숍",
+    "fields": [
+      "반도체 소자 및 공정"
+    ],
+    "origin": "structured feed"
+  },
+  {
     "title": "IEEE ICMTS 2027",
     "source_url": "https://calendar.vlsi.kr/events/icmts-2027/",
     "start": "2027-04-05",
@@ -11705,6 +11729,18 @@
       "Computer Science"
     ],
     "origin": "labelled aggregator structured candidate — review source"
+  },
+  {
+    "title": "Journal Club: Mechanism of Silicon Fin Bending During Air Exposure After Dry Etching",
+    "source_url": "https://www.avs.org/events-calendar/2027/april/journal-club-mechanism-of-silicon-fin-bending-during-air-exposure-after-dry-etching/",
+    "start": "2027-04-13",
+    "end": "2027-04-13",
+    "location": "Platform: Zoom",
+    "kind": "전시",
+    "fields": [
+      "반도체 소자 및 공정"
+    ],
+    "origin": "structured feed"
   },
   {
     "title": "Optica Online Industry Meeting on Free Space Optics",
