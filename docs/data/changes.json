@@ -1,5 +1,95 @@
 [
   {
+    "title": "Global Medical Intelligence Conference",
+    "before": {
+      "title": "Global Medical Intelligence Conference",
+      "source_url": "https://conferenceindex.org/event/global-medical-intelligence-conference-medintel-2027-january-bali-id",
+      "start": "2027-01-07",
+      "end": "2027-01-07",
+      "location": "",
+      "kind": "학회",
+      "fields": [
+        "TFT / Oxide TFT",
+        "LCD / OLED / Display",
+        "반도체 소자 및 공정",
+        "TFT 집적회로",
+        "AI 반도체",
+        "Micro LED / AR / VR",
+        "소재 및 나노 기술",
+        "센서",
+        "Computer Science"
+      ],
+      "origin": "labelled aggregator structured candidate — review source"
+    },
+    "after": {
+      "title": "Global Medical Intelligence Conference",
+      "source_url": "https://conferenceindex.org/event/global-medical-intelligence-conference-medintel-2027-february-new-york-us",
+      "start": "2027-02-18",
+      "end": "2027-02-18",
+      "location": "",
+      "kind": "학회",
+      "fields": [
+        "TFT / Oxide TFT",
+        "LCD / OLED / Display",
+        "반도체 소자 및 공정",
+        "TFT 집적회로",
+        "AI 반도체",
+        "Micro LED / AR / VR",
+        "소재 및 나노 기술",
+        "센서",
+        "Computer Science"
+      ],
+      "origin": "labelled aggregator structured candidate — review source"
+    },
+    "checked": "2026-12-14"
+  },
+  {
+    "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
+    "before": {
+      "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
+      "source_url": "https://conferenceindex.org/event/international-conference-on-cardiology-and-cardiac-surgery-icccs-2027-february-bangkok-th",
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "location": "",
+      "kind": "학회",
+      "fields": [
+        "TFT / Oxide TFT",
+        "LCD / OLED / Display",
+        "반도체 소자 및 공정",
+        "TFT 집적회로",
+        "AI 반도체",
+        "Micro LED / AR / VR",
+        "소재 및 나노 기술",
+        "센서",
+        "Computer Science"
+      ],
+      "origin": "labelled multi-source candidate — review source",
+      "evidence": "December 30, 2026 | December 30, 2026 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Vienna, Austria"
+    },
+    "after": {
+      "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
+      "source_url": "https://conferenceindex.org/event/global-medical-intelligence-conference-medintel-2027-february-new-york-us",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "location": "",
+      "kind": "학회",
+      "fields": [
+        "TFT / Oxide TFT",
+        "LCD / OLED / Display",
+        "반도체 소자 및 공정",
+        "TFT 집적회로",
+        "AI 반도체",
+        "Micro LED / AR / VR",
+        "소재 및 나노 기술",
+        "센서",
+        "Computer Science"
+      ],
+      "origin": "labelled multi-source candidate — review source",
+      "evidence": "December 17, 2026 | December 17, 2026 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Cairo, Egypt"
+    },
+    "checked": "2026-12-14"
+  },
+  {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
     "before": {
       "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -43,7 +133,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 24, 2026 | December 24, 2026 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Bangkok, Thailand"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -89,7 +179,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 11, 2027 | March 11, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Miami, United States"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -135,7 +225,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -181,7 +271,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Barcelona, Spain"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -227,7 +317,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 18, 2027 | March 18, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Prague, Czechia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -273,7 +363,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -319,7 +409,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Singapore, Singapore"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -365,7 +455,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Melbourne, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -411,7 +501,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Madrid, Spain"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -457,7 +547,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 15, 2027 | April 15, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Paris, France"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -503,7 +593,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -549,7 +639,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Sydney, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -595,7 +685,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 14, 2027 | January 14, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Zurich, Switzerland"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -641,7 +731,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Rome, Italy"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -687,7 +777,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 20, 2027 | May 20, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Sydney, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -733,7 +823,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Lisbon, Portugal"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -779,7 +869,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 21, 2027 | January 21, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -825,7 +915,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -871,7 +961,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Singapore, Singapore"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -917,7 +1007,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Mumbai, India"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -963,7 +1053,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -1009,7 +1099,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Lisbon, Portugal"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -1055,7 +1145,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -1101,7 +1191,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "Clinical Sciences Exchange",
@@ -1145,7 +1235,7 @@
       ],
       "origin": "labelled aggregator structured candidate — review source"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -1191,7 +1281,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 17, 2026 | December 17, 2026 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Cairo, Egypt"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -1237,7 +1327,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 24, 2026 | December 24, 2026 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Bangkok, Thailand"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -1283,7 +1373,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 11, 2027 | March 11, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Miami, United States"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -1329,7 +1419,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -1375,7 +1465,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Barcelona, Spain"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -1421,7 +1511,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 18, 2027 | March 18, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Prague, Czechia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -1467,7 +1557,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -1513,7 +1603,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Singapore, Singapore"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -1559,7 +1649,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Melbourne, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -1605,7 +1695,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Madrid, Spain"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -1651,7 +1741,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 15, 2027 | April 15, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Paris, France"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -1697,7 +1787,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -1743,7 +1833,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Sydney, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -1789,7 +1879,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 14, 2027 | January 14, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Zurich, Switzerland"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -1835,7 +1925,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Rome, Italy"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -1881,7 +1971,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 20, 2027 | May 20, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Sydney, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -1927,7 +2017,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Lisbon, Portugal"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -1973,7 +2063,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 21, 2027 | January 21, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -2019,7 +2109,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -2065,7 +2155,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Singapore, Singapore"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -2111,7 +2201,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Mumbai, India"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -2157,7 +2247,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -2203,7 +2293,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Lisbon, Portugal"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -2249,7 +2339,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -2295,7 +2385,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "Physical Therapy Conference",
@@ -2339,7 +2429,7 @@
       ],
       "origin": "labelled aggregator structured candidate — review source"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Biology and Medical Sciences (ICBMS)",
@@ -2385,7 +2475,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Biology and Medical Sciences (ICBMS) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Biology and Medical Sciences (ICBMS)",
@@ -2431,7 +2521,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Biology and Medical Sciences (ICBMS) - Melbourne, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Biology and Medical Sciences (ICBMS)",
@@ -2477,7 +2567,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 11, 2027 | March 11, 2027 International Conference on Biology and Medical Sciences (ICBMS) - Miami, United States"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Biological and Medical Sciences (ICBMS)",
@@ -2523,7 +2613,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Biological and Medical Sciences (ICBMS) - Paris, France"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Biological and Medical Sciences (ICBMS)",
@@ -2569,7 +2659,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 21, 2027 | January 21, 2027 International Conference on Biological and Medical Sciences (ICBMS) - Bangkok, Thailand"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Medical and Health Sciences (ICMHS)",
@@ -2615,7 +2705,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 17, 2026 | December 17, 2026 International Conference on Medical and Health Sciences (ICMHS) - Cairo, Egypt"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Medical and Health Sciences (ICMHS)",
@@ -2661,7 +2751,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 24, 2026 | December 24, 2026 International Conference on Medical and Health Sciences (ICMHS) - Bangkok, Thailand"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Medical and Health Sciences (ICMHS)",
@@ -2707,7 +2797,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 11, 2027 | March 11, 2027 International Conference on Medical and Health Sciences (ICMHS) - Miami, United States"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Medical and Health Sciences (ICMHS)",
@@ -2753,7 +2843,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Medical and Health Sciences (ICMHS) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Medical and Health Sciences (ICMHS)",
@@ -2799,7 +2889,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Medical and Health Sciences (ICMHS) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Medical and Health Sciences (ICMHS)",
@@ -2845,7 +2935,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 18, 2027 | March 18, 2027 International Conference on Medical and Health Sciences (ICMHS) - Dubai, United Arab Emirates"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Medical and Health Sciences (ICMHS)",
@@ -2891,7 +2981,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Medical and Health Sciences (ICMHS) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Medical and Health Sciences (ICMHS)",
@@ -2937,7 +3027,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Medical and Health Sciences (ICMHS) - Singapore, Singapore"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Medical and Health Sciences (ICMHS)",
@@ -2983,7 +3073,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Medical and Health Sciences (ICMHS) - Melbourne, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Medical and Health Sciences (ICMHS)",
@@ -3029,7 +3119,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Medical and Health Sciences (ICMHS) - Sydney, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Medical and Health Sciences (ICMHS)",
@@ -3075,7 +3165,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 15, 2027 | April 15, 2027 International Conference on Medical and Health Sciences (ICMHS) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Medical and Health Sciences (ICMHS)",
@@ -3121,7 +3211,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Medical and Health Sciences (ICMHS) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Medical and Health Sciences (ICMHS)",
@@ -3167,7 +3257,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Medical and Health Sciences (ICMHS) - Paris, France"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Medical and Health Sciences (ICMHS)",
@@ -3213,7 +3303,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Medical and Health Sciences (ICMHS) - Rome, Italy"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Medical and Health Sciences (ICMHS)",
@@ -3259,7 +3349,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 20, 2027 | May 20, 2027 International Conference on Medical and Health Sciences (ICMHS) - Sydney, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -3305,7 +3395,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -3351,7 +3441,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Singapore, Singapore"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -3397,7 +3487,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Mumbai, India"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -3443,7 +3533,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -3489,7 +3579,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Lisbon, Portugal"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -3535,7 +3625,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -3581,7 +3671,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "Allergy Conference",
@@ -3625,7 +3715,7 @@
       ],
       "origin": "labelled aggregator structured candidate — review source"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Medical, Biological and Pharmaceutical Sciences (ICMBPS)",
@@ -3671,7 +3761,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Medical, Biological and Pharmaceutical Sciences (ICMBPS) - Kuala Lumpur, Malaysia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Medical, Biological and Pharmaceutical Sciences (ICMBPS)",
@@ -3717,7 +3807,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Medical, Biological and Pharmaceutical Sciences (ICMBPS) - Buenos Aires, Argentina"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Medical, Biological and Pharmaceutical Sciences (ICMBPS)",
@@ -3763,7 +3853,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 14, 2027 | January 14, 2027 International Conference on Medical, Biological and Pharmaceutical Sciences (ICMBPS) - Rome, Italy"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Medical, Biological and Pharmaceutical Sciences (ICMBPS)",
@@ -3809,7 +3899,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 21, 2027 | January 21, 2027 International Conference on Medical, Biological and Pharmaceutical Sciences (ICMBPS) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Hematology, Immunology and Transfusion Medicine (ICHITM)",
@@ -3855,7 +3945,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 30, 2026 | December 30, 2026 International Conference on Hematology, Immunology and Transfusion Medicine (ICHITM) - Vienna, Austria"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Antibiotics and Antibiotic Resistance (ICAAR)",
@@ -3901,7 +3991,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 17, 2026 | December 17, 2026 International Conference on Antibiotics and Antibiotic Resistance (ICAAR) - Cairo, Egypt"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Antibiotics and Antibiotic Resistance (ICAAR)",
@@ -3947,7 +4037,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 24, 2026 | December 24, 2026 International Conference on Antibiotics and Antibiotic Resistance (ICAAR) - Bangkok, Thailand"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Antibiotics and Antibiotic Resistance (ICAAR)",
@@ -3993,7 +4083,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 11, 2027 | March 11, 2027 International Conference on Antibiotics and Antibiotic Resistance (ICAAR) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Antibiotics and Antibiotic Resistance (ICAAR)",
@@ -4039,7 +4129,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Antibiotics and Antibiotic Resistance (ICAAR) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Antibiotics and Antibiotic Resistance (ICAAR)",
@@ -4085,7 +4175,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Antibiotics and Antibiotic Resistance (ICAAR) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Antibiotics and Antibiotic Resistance (ICAAR)",
@@ -4131,7 +4221,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 18, 2027 | March 18, 2027 International Conference on Antibiotics and Antibiotic Resistance (ICAAR) - Dubai, United Arab Emirates"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Antibiotics and Antibiotic Resistance (ICAAR)",
@@ -4177,7 +4267,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Antibiotics and Antibiotic Resistance (ICAAR) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Antibiotics and Antibiotic Resistance (ICAAR)",
@@ -4223,7 +4313,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Antibiotics and Antibiotic Resistance (ICAAR) - Tokyo, Japan"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Antibiotics and Antibiotic Resistance (ICAAR)",
@@ -4269,7 +4359,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Antibiotics and Antibiotic Resistance (ICAAR) - Melbourne, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Antibiotics and Antibiotic Resistance (ICAAR)",
@@ -4315,7 +4405,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Antibiotics and Antibiotic Resistance (ICAAR) - Sydney, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Antibiotics and Antibiotic Resistance (ICAAR)",
@@ -4361,7 +4451,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 15, 2027 | April 15, 2027 International Conference on Antibiotics and Antibiotic Resistance (ICAAR) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Antibiotics and Antibiotic Resistance (ICAAR)",
@@ -4407,7 +4497,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Antibiotics and Antibiotic Resistance (ICAAR) - Paris, France"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Antibiotics and Antibiotic Resistance (ICAAR)",
@@ -4453,7 +4543,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Antibiotics and Antibiotic Resistance (ICAAR) - Paris, France"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Antibiotics and Antibiotic Resistance (ICAAR)",
@@ -4499,7 +4589,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Antibiotics and Antibiotic Resistance (ICAAR) - Rome, Italy"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -4545,7 +4635,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -4591,7 +4681,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Singapore, Singapore"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -4637,7 +4727,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Mumbai, India"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -4683,7 +4773,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -4729,7 +4819,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Lisbon, Portugal"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -4775,7 +4865,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -4821,7 +4911,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "Pathology Conference",
@@ -4865,7 +4955,7 @@
       ],
       "origin": "labelled aggregator structured candidate — review source"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Biology and Medical Sciences (ICBMS)",
@@ -4911,7 +5001,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Biology and Medical Sciences (ICBMS) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Biology and Medical Sciences (ICBMS)",
@@ -4957,7 +5047,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Biology and Medical Sciences (ICBMS) - Melbourne, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Biology and Medical Sciences (ICBMS)",
@@ -5003,7 +5093,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 11, 2027 | March 11, 2027 International Conference on Biology and Medical Sciences (ICBMS) - Miami, United States"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Biological and Medical Sciences (ICBMS)",
@@ -5049,7 +5139,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Biological and Medical Sciences (ICBMS) - Paris, France"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Biological and Medical Sciences (ICBMS)",
@@ -5095,7 +5185,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 21, 2027 | January 21, 2027 International Conference on Biological and Medical Sciences (ICBMS) - Bangkok, Thailand"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cervical Pathology and Colposcopy (ICCPC)",
@@ -5141,7 +5231,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Cervical Pathology and Colposcopy (ICCPC) - Dubai, United Arab Emirates"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Medical and Health Sciences (ICMHS)",
@@ -5187,7 +5277,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 17, 2026 | December 17, 2026 International Conference on Medical and Health Sciences (ICMHS) - Cairo, Egypt"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Medical and Health Sciences (ICMHS)",
@@ -5233,7 +5323,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 24, 2026 | December 24, 2026 International Conference on Medical and Health Sciences (ICMHS) - Bangkok, Thailand"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Medical and Health Sciences (ICMHS)",
@@ -5279,7 +5369,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 11, 2027 | March 11, 2027 International Conference on Medical and Health Sciences (ICMHS) - Miami, United States"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Medical and Health Sciences (ICMHS)",
@@ -5325,7 +5415,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Medical and Health Sciences (ICMHS) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Medical and Health Sciences (ICMHS)",
@@ -5371,7 +5461,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Medical and Health Sciences (ICMHS) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Medical and Health Sciences (ICMHS)",
@@ -5417,7 +5507,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 18, 2027 | March 18, 2027 International Conference on Medical and Health Sciences (ICMHS) - Dubai, United Arab Emirates"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Medical and Health Sciences (ICMHS)",
@@ -5463,7 +5553,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Medical and Health Sciences (ICMHS) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Medical and Health Sciences (ICMHS)",
@@ -5509,7 +5599,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Medical and Health Sciences (ICMHS) - Tokyo, Japan"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Medical and Health Sciences (ICMHS)",
@@ -5555,7 +5645,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Medical and Health Sciences (ICMHS) - Melbourne, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Medical and Health Sciences (ICMHS)",
@@ -5601,7 +5691,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Medical and Health Sciences (ICMHS) - Sydney, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Medical and Health Sciences (ICMHS)",
@@ -5647,7 +5737,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 15, 2027 | April 15, 2027 International Conference on Medical and Health Sciences (ICMHS) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Medical and Health Sciences (ICMHS)",
@@ -5693,7 +5783,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Medical and Health Sciences (ICMHS) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Medical and Health Sciences (ICMHS)",
@@ -5739,7 +5829,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Medical and Health Sciences (ICMHS) - Paris, France"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Medical and Health Sciences (ICMHS)",
@@ -5785,7 +5875,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Medical and Health Sciences (ICMHS) - Rome, Italy"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -5831,7 +5921,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -5877,7 +5967,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Singapore, Singapore"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -5923,7 +6013,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Mumbai, India"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -5969,7 +6059,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -6015,7 +6105,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Lisbon, Portugal"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -6061,7 +6151,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -6107,7 +6197,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "Cataract Conference",
@@ -6151,7 +6241,7 @@
       ],
       "origin": "labelled aggregator structured candidate — review source"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
@@ -6197,7 +6287,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 17, 2026 | December 17, 2026 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Cairo, Egypt"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
@@ -6243,7 +6333,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 24, 2026 | December 24, 2026 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Bangkok, Thailand"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
@@ -6289,7 +6379,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 11, 2027 | March 11, 2027 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Miami, United States"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
@@ -6335,7 +6425,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
@@ -6381,7 +6471,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Barcelona, Spain"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
@@ -6427,7 +6517,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 18, 2027 | March 18, 2027 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Prague, Czechia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
@@ -6473,7 +6563,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
@@ -6519,7 +6609,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Singapore, Singapore"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
@@ -6565,7 +6655,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Melbourne, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
@@ -6611,7 +6701,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Madrid, Spain"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
@@ -6657,7 +6747,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 15, 2027 | April 15, 2027 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Paris, France"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
@@ -6703,7 +6793,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
@@ -6749,7 +6839,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Sydney, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
@@ -6795,7 +6885,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 14, 2027 | January 14, 2027 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Zurich, Switzerland"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
@@ -6841,7 +6931,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Rome, Italy"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
@@ -6887,7 +6977,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 20, 2027 | May 20, 2027 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Sydney, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
@@ -6933,7 +7023,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Lisbon, Portugal"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
@@ -6979,7 +7069,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 04, 2027 | March 04, 2027 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Rome, Italy"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -7025,7 +7115,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -7071,7 +7161,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Singapore, Singapore"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -7117,7 +7207,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Mumbai, India"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -7163,7 +7253,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -7209,7 +7299,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Lisbon, Portugal"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -7255,7 +7345,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -7301,7 +7391,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "Critical Care Medicine Conference",
@@ -7345,7 +7435,7 @@
       ],
       "origin": "labelled aggregator structured candidate — review source"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Anesthesiology and Critical Care Medicine (ICACCM)",
@@ -7391,7 +7481,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 17, 2026 | December 17, 2026 International Conference on Anesthesiology and Critical Care Medicine (ICACCM) - Cairo, Egypt"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Anesthesiology and Critical Care Medicine (ICACCM)",
@@ -7437,7 +7527,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 24, 2026 | December 24, 2026 International Conference on Anesthesiology and Critical Care Medicine (ICACCM) - Bangkok, Thailand"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Anesthesiology and Critical Care Medicine (ICACCM)",
@@ -7483,7 +7573,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 30, 2026 | December 30, 2026 International Conference on Anesthesiology and Critical Care Medicine (ICACCM) - Vienna, Austria"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Anesthesiology and Critical Care Medicine (ICACCM)",
@@ -7529,7 +7619,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 11, 2027 | March 11, 2027 International Conference on Anesthesiology and Critical Care Medicine (ICACCM) - Miami, United States"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Anesthesiology and Critical Care Medicine (ICACCM)",
@@ -7575,7 +7665,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Anesthesiology and Critical Care Medicine (ICACCM) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Anesthesiology and Critical Care Medicine (ICACCM)",
@@ -7621,7 +7711,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Anesthesiology and Critical Care Medicine (ICACCM) - Barcelona, Spain"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Anesthesiology and Critical Care Medicine (ICACCM)",
@@ -7667,7 +7757,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 18, 2027 | March 18, 2027 International Conference on Anesthesiology and Critical Care Medicine (ICACCM) - Prague, Czechia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Anesthesiology and Critical Care Medicine (ICACCM)",
@@ -7713,7 +7803,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Anesthesiology and Critical Care Medicine (ICACCM) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Anesthesiology and Critical Care Medicine (ICACCM)",
@@ -7759,7 +7849,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Anesthesiology and Critical Care Medicine (ICACCM) - Singapore, Singapore"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Anesthesiology and Critical Care Medicine (ICACCM)",
@@ -7805,7 +7895,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Anesthesiology and Critical Care Medicine (ICACCM) - Melbourne, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Anesthesiology and Critical Care Medicine (ICACCM)",
@@ -7851,7 +7941,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Anesthesiology and Critical Care Medicine (ICACCM) - Madrid, Spain"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Anesthesiology and Critical Care Medicine (ICACCM)",
@@ -7897,7 +7987,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 15, 2027 | April 15, 2027 International Conference on Anesthesiology and Critical Care Medicine (ICACCM) - Paris, France"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Anesthesiology and Critical Care Medicine (ICACCM)",
@@ -7943,7 +8033,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Anesthesiology and Critical Care Medicine (ICACCM) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Anesthesiology and Critical Care Medicine (ICACCM)",
@@ -7989,7 +8079,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Anesthesiology and Critical Care Medicine (ICACCM) - Sydney, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Anesthesiology and Critical Care Medicine (ICACCM)",
@@ -8035,7 +8125,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 14, 2027 | January 14, 2027 International Conference on Anesthesiology and Critical Care Medicine (ICACCM) - Zurich, Switzerland"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Anesthesiology and Critical Care Medicine (ICACCM)",
@@ -8081,7 +8171,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Anesthesiology and Critical Care Medicine (ICACCM) - Rome, Italy"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Anesthesiology and Critical Care Medicine (ICACCM)",
@@ -8127,7 +8217,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 20, 2027 | May 20, 2027 International Conference on Anesthesiology and Critical Care Medicine (ICACCM) - Sydney, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Anesthesiology and Critical Care Medicine (ICACCM)",
@@ -8173,7 +8263,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Anesthesiology and Critical Care Medicine (ICACCM) - Lisbon, Portugal"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Anesthesiology and Critical Care Medicine (ICACCM)",
@@ -8219,7 +8309,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 04, 2027 | March 04, 2027 International Conference on Anesthesiology and Critical Care Medicine (ICACCM) - Rome, Italy"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -8265,7 +8355,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -8311,7 +8401,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Singapore, Singapore"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -8357,7 +8447,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Mumbai, India"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -8403,7 +8493,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -8449,7 +8539,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Lisbon, Portugal"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -8495,7 +8585,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -8541,7 +8631,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "Plastic, Reconstructive and Aesthetic Surgery Conference",
@@ -8585,7 +8675,7 @@
       ],
       "origin": "labelled aggregator structured candidate — review source"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
@@ -8631,7 +8721,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 17, 2026 | December 17, 2026 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Cairo, Egypt"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
@@ -8677,7 +8767,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 24, 2026 | December 24, 2026 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Bangkok, Thailand"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
@@ -8723,7 +8813,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 11, 2027 | March 11, 2027 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Miami, United States"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
@@ -8769,7 +8859,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
@@ -8815,7 +8905,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Barcelona, Spain"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
@@ -8861,7 +8951,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 18, 2027 | March 18, 2027 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Prague, Czechia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
@@ -8907,7 +8997,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
@@ -8953,7 +9043,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Singapore, Singapore"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
@@ -8999,7 +9089,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Melbourne, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
@@ -9045,7 +9135,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Madrid, Spain"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
@@ -9091,7 +9181,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 15, 2027 | April 15, 2027 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Paris, France"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
@@ -9137,7 +9227,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
@@ -9183,7 +9273,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Sydney, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
@@ -9229,7 +9319,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 14, 2027 | January 14, 2027 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Zurich, Switzerland"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
@@ -9275,7 +9365,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Rome, Italy"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
@@ -9321,7 +9411,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 20, 2027 | May 20, 2027 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Sydney, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
@@ -9367,7 +9457,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Lisbon, Portugal"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Dermatology and Dermatologic Surgery (ICDDS)",
@@ -9413,7 +9503,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 04, 2027 | March 04, 2027 International Conference on Dermatology and Dermatologic Surgery (ICDDS) - Rome, Italy"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -9459,7 +9549,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -9505,7 +9595,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Singapore, Singapore"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -9551,7 +9641,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Mumbai, India"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -9597,7 +9687,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -9643,7 +9733,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Lisbon, Portugal"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -9689,7 +9779,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -9735,7 +9825,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Food and Behaviour Research",
@@ -9779,7 +9869,7 @@
       ],
       "origin": "labelled aggregator structured candidate — review source"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -9825,7 +9915,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -9871,7 +9961,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Singapore, Singapore"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Signal Processing and Communication Systems (ICISPCS)",
@@ -9917,7 +10007,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Intelligent Signal Processing and Communication Systems (ICISPCS) - Paris, France"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Unmanned Systems (ICIUS)",
@@ -9963,7 +10053,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 04, 2027 | March 04, 2027 International Conference on Intelligent Unmanned Systems (ICIUS) - Rome, Italy"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Mechatronics, Manufacturing and Industrial Engineering (ICMIE)",
@@ -10009,7 +10099,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 17, 2026 | December 17, 2026 International Conference on Mechatronics, Manufacturing and Industrial Engineering (ICMIE) - Rome, Italy"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Mechatronics, Manufacturing and Industrial Engineering (ICMIE)",
@@ -10055,7 +10145,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 24, 2026 | December 24, 2026 International Conference on Mechatronics, Manufacturing and Industrial Engineering (ICMIE) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Mechatronics, Manufacturing and Industrial Engineering (ICMIE)",
@@ -10101,7 +10191,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 30, 2026 | December 30, 2026 International Conference on Mechatronics, Manufacturing and Industrial Engineering (ICMIE) - Paris, France"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Food and Behaviour Research",
@@ -10145,7 +10235,7 @@
       ],
       "origin": "labelled aggregator structured candidate — review source"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -10191,7 +10281,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -10237,7 +10327,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Singapore, Singapore"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Signal Processing and Communication Systems (ICISPCS)",
@@ -10283,7 +10373,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Intelligent Signal Processing and Communication Systems (ICISPCS) - Paris, France"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Unmanned Systems (ICIUS)",
@@ -10329,7 +10419,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 04, 2027 | March 04, 2027 International Conference on Intelligent Unmanned Systems (ICIUS) - Rome, Italy"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Mechatronics, Manufacturing and Industrial Engineering (ICMIE)",
@@ -10375,7 +10465,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 17, 2026 | December 17, 2026 International Conference on Mechatronics, Manufacturing and Industrial Engineering (ICMIE) - Rome, Italy"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Mechatronics, Manufacturing and Industrial Engineering (ICMIE)",
@@ -10421,7 +10511,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 24, 2026 | December 24, 2026 International Conference on Mechatronics, Manufacturing and Industrial Engineering (ICMIE) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Mechatronics, Manufacturing and Industrial Engineering (ICMIE)",
@@ -10467,7 +10557,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 30, 2026 | December 30, 2026 International Conference on Mechatronics, Manufacturing and Industrial Engineering (ICMIE) - Paris, France"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -10513,7 +10603,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -10559,7 +10649,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Singapore, Singapore"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Signal Processing and Communication Systems (ICISPCS)",
@@ -10605,7 +10695,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Intelligent Signal Processing and Communication Systems (ICISPCS) - Paris, France"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Unmanned Systems (ICIUS)",
@@ -10651,7 +10741,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 04, 2027 | March 04, 2027 International Conference on Intelligent Unmanned Systems (ICIUS) - Rome, Italy"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Mechatronics, Manufacturing and Industrial Engineering (ICMIE)",
@@ -10697,7 +10787,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 17, 2026 | December 17, 2026 International Conference on Mechatronics, Manufacturing and Industrial Engineering (ICMIE) - Rome, Italy"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Mechatronics, Manufacturing and Industrial Engineering (ICMIE)",
@@ -10743,7 +10833,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 24, 2026 | December 24, 2026 International Conference on Mechatronics, Manufacturing and Industrial Engineering (ICMIE) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Mechatronics, Manufacturing and Industrial Engineering (ICMIE)",
@@ -10789,7 +10879,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 30, 2026 | December 30, 2026 International Conference on Mechatronics, Manufacturing and Industrial Engineering (ICMIE) - Paris, France"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Biology and Medical Sciences (ICBMS)",
@@ -10835,7 +10925,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Biology and Medical Sciences (ICBMS) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Biology and Medical Sciences (ICBMS)",
@@ -10881,7 +10971,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Biology and Medical Sciences (ICBMS) - Melbourne, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Biology and Medical Sciences (ICBMS)",
@@ -10927,7 +11017,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 11, 2027 | March 11, 2027 International Conference on Biology and Medical Sciences (ICBMS) - Miami, United States"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Biological and Medical Sciences (ICBMS)",
@@ -10973,7 +11063,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Biological and Medical Sciences (ICBMS) - Paris, France"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Biological and Medical Sciences (ICBMS)",
@@ -11019,7 +11109,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 21, 2027 | January 21, 2027 International Conference on Biological and Medical Sciences (ICBMS) - Bangkok, Thailand"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Lung Cancer (ICLC)",
@@ -11065,7 +11155,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 11, 2027 | March 11, 2027 International Conference on Lung Cancer (ICLC) - Bangkok, Thailand"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Lung Cancer (ICLC)",
@@ -11111,7 +11201,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Lung Cancer (ICLC) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Lung Cancer (ICLC)",
@@ -11157,7 +11247,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Lung Cancer (ICLC) - New York, United States"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Lung Cancer (ICLC)",
@@ -11203,7 +11293,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Lung Cancer (ICLC) - Bali, Indonesia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Lung Cancer (ICLC)",
@@ -11249,7 +11339,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Lung Cancer (ICLC) - Lisbon, Portugal"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Lung Cancer (ICLC)",
@@ -11295,7 +11385,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 01, 2027 | April 01, 2027 International Conference on Lung Cancer (ICLC) - Rome, Italy"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Tumor Immunology and Immunotherapy (ICTII)",
@@ -11341,7 +11431,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 17, 2026 | December 17, 2026 International Conference on Tumor Immunology and Immunotherapy (ICTII) - Cairo, Egypt"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Tumor Immunology and Immunotherapy (ICTII)",
@@ -11387,7 +11477,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 24, 2026 | December 24, 2026 International Conference on Tumor Immunology and Immunotherapy (ICTII) - Bangkok, Thailand"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Tumor Immunology and Immunotherapy (ICTII)",
@@ -11433,7 +11523,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 11, 2027 | March 11, 2027 International Conference on Tumor Immunology and Immunotherapy (ICTII) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Tumor Immunology and Immunotherapy (ICTII)",
@@ -11479,7 +11569,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Tumor Immunology and Immunotherapy (ICTII) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Tumor Immunology and Immunotherapy (ICTII)",
@@ -11525,7 +11615,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Tumor Immunology and Immunotherapy (ICTII) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Tumor Immunology and Immunotherapy (ICTII)",
@@ -11571,7 +11661,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 18, 2027 | March 18, 2027 International Conference on Tumor Immunology and Immunotherapy (ICTII) - Dubai, United Arab Emirates"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Tumor Immunology and Immunotherapy (ICTII)",
@@ -11617,7 +11707,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Tumor Immunology and Immunotherapy (ICTII) - Paris, France"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Tumor Immunology and Immunotherapy (ICTII)",
@@ -11663,7 +11753,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Tumor Immunology and Immunotherapy (ICTII) - Tokyo, Japan"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Tumor Immunology and Immunotherapy (ICTII)",
@@ -11709,7 +11799,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Tumor Immunology and Immunotherapy (ICTII) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Tumor Immunology and Immunotherapy (ICTII)",
@@ -11755,7 +11845,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Tumor Immunology and Immunotherapy (ICTII) - Paris, France"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Tumor Immunology and Immunotherapy (ICTII)",
@@ -11801,7 +11891,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 15, 2027 | April 15, 2027 International Conference on Tumor Immunology and Immunotherapy (ICTII) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Tumor Immunology and Immunotherapy (ICTII)",
@@ -11847,7 +11937,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Tumor Immunology and Immunotherapy (ICTII) - Paris, France"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Computer Science and Information Technology (ICCSIT)",
@@ -11893,7 +11983,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 17, 2026 | December 17, 2026 International Conference on Computer Science and Information Technology (ICCSIT) - Rome, Italy"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Computer Science and Information Technology (ICCSIT)",
@@ -11939,7 +12029,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 30, 2026 | December 30, 2026 International Conference on Computer Science and Information Technology (ICCSIT) - Paris, France"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Computer Science and Information Technology (ICCSIT)",
@@ -11985,7 +12075,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Computer Science and Information Technology (ICCSIT) - Paris, France"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Computer Science and Information Technology (ICCSIT)",
@@ -12031,7 +12121,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 04, 2027 | March 04, 2027 International Conference on Computer Science and Information Technology (ICCSIT) - Rome, Italy"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Computer Science and Information Technology (ICCSIT)",
@@ -12077,7 +12167,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 22, 2027 | April 22, 2027 International Conference on Computer Science and Information Technology (ICCSIT) - Boston, United States"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Computer Science and Information Technology (ICCSIT)",
@@ -12123,7 +12213,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Computer Science and Information Technology (ICCSIT) - Tokyo, Japan"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Computer Science and Mathematics (ICCSM)",
@@ -12169,7 +12259,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Computer Science and Mathematics (ICCSM) - Paris, France"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cognitive Wireless Networks and Communications (ICCWNC)",
@@ -12215,7 +12305,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Cognitive Wireless Networks and Communications (ICCWNC) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cognitive Wireless Networks and Communications (ICCWNC)",
@@ -12261,7 +12351,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Cognitive Wireless Networks and Communications (ICCWNC) - Paris, France"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cognitive Wireless Networks and Communications (ICCWNC)",
@@ -12307,7 +12397,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 22, 2027 | April 22, 2027 International Conference on Cognitive Wireless Networks and Communications (ICCWNC) - Tokyo, Japan"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cognitive Wireless Networks and Communications (ICCWNC)",
@@ -12353,7 +12443,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 18, 2027 | March 18, 2027 International Conference on Cognitive Wireless Networks and Communications (ICCWNC) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Computational Intelligence and Software Engineering (ICCISE)",
@@ -12399,7 +12489,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Computational Intelligence and Software Engineering (ICCISE) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Computational Intelligence and Software Engineering (ICCISE)",
@@ -12445,7 +12535,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Computational Intelligence and Software Engineering (ICCISE) - Paris, France"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Computational Intelligence and Software Engineering (ICCISE)",
@@ -12491,7 +12581,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 22, 2027 | April 22, 2027 International Conference on Computational Intelligence and Software Engineering (ICCISE) - Tokyo, Japan"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Computational Intelligence and Software Engineering (ICCISE)",
@@ -12537,7 +12627,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 18, 2027 | March 18, 2027 International Conference on Computational Intelligence and Software Engineering (ICCISE) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Artificial Intelligence and Neural Networks (ICAINN)",
@@ -12583,7 +12673,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 30, 2026 | December 30, 2026 International Conference on Artificial Intelligence and Neural Networks (ICAINN) - Dubai, United Arab Emirates"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Artificial Intelligence and Neural Networks (ICAINN)",
@@ -12629,7 +12719,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 29, 2027 | April 29, 2027 International Conference on Artificial Intelligence and Neural Networks (ICAINN) - Singapore, Singapore"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Artificial Intelligence and Neural Networks (ICAINN)",
@@ -12675,7 +12765,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 15, 2027 | April 15, 2027 International Conference on Artificial Intelligence and Neural Networks (ICAINN) - Paris, France"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Artificial Intelligence and Neural Networks (ICAINN)",
@@ -12721,7 +12811,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 11, 2027 | March 11, 2027 International Conference on Artificial Intelligence and Neural Networks (ICAINN) - New York, United States"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Artificial Intelligence and Neural Networks (ICAINN)",
@@ -12767,7 +12857,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Artificial Intelligence and Neural Networks (ICAINN) - Paris, France"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Artificial Intelligence and Neural Networks (ICAINN)",
@@ -12813,7 +12903,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Artificial Intelligence and Neural Networks (ICAINN) - Singapore, Singapore"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Artificial Intelligence and Neural Networks (ICAINN)",
@@ -12859,7 +12949,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Artificial Intelligence and Neural Networks (ICAINN) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Artificial Intelligence and Neural Networks (ICAINN)",
@@ -12905,7 +12995,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Artificial Intelligence and Neural Networks (ICAINN) - Jeddah, Saudi Arabia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Artificial Intelligence and Neural Networks (ICAINN)",
@@ -12951,7 +13041,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 18, 2027 | March 18, 2027 International Conference on Artificial Intelligence and Neural Networks (ICAINN) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Artificial Intelligence and Neural Networks (ICAINN)",
@@ -12997,7 +13087,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 04, 2027 | March 04, 2027 International Conference on Artificial Intelligence and Neural Networks (ICAINN) - Rome, Italy"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Pattern Recognition and Computer Vision (ICPRCV)",
@@ -13043,7 +13133,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 29, 2027 | April 29, 2027 International Conference on Pattern Recognition and Computer Vision (ICPRCV) - Jerusalem, Israel"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Pattern Recognition and Computer Vision (ICPRCV)",
@@ -13089,7 +13179,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 11, 2027 | March 11, 2027 International Conference on Pattern Recognition and Computer Vision (ICPRCV) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Pattern Recognition and Computer Vision (ICPRCV)",
@@ -13135,7 +13225,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Pattern Recognition and Computer Vision (ICPRCV) - Paris, France"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery",
@@ -13179,7 +13269,7 @@
       ],
       "origin": "labelled aggregator structured candidate — review source"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -13225,7 +13315,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 17, 2026 | December 17, 2026 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Cairo, Egypt"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -13271,7 +13361,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 24, 2026 | December 24, 2026 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Bangkok, Thailand"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -13317,7 +13407,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -13363,7 +13453,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Barcelona, Spain"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -13409,7 +13499,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 18, 2027 | March 18, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Prague, Czechia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -13455,7 +13545,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -13501,7 +13591,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Singapore, Singapore"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -13547,7 +13637,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Melbourne, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -13593,7 +13683,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Madrid, Spain"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -13639,7 +13729,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 15, 2027 | April 15, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Paris, France"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -13685,7 +13775,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 11, 2027 | March 11, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Miami, United States"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -13731,7 +13821,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -13777,7 +13867,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Sydney, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -13823,7 +13913,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 14, 2027 | January 14, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Zurich, Switzerland"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -13869,7 +13959,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Rome, Italy"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -13915,7 +14005,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 20, 2027 | May 20, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Sydney, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -13961,7 +14051,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Lisbon, Portugal"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -14007,7 +14097,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 21, 2027 | January 21, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -14053,7 +14143,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -14099,7 +14189,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Singapore, Singapore"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -14145,7 +14235,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Mumbai, India"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -14191,7 +14281,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -14237,7 +14327,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Lisbon, Portugal"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -14283,7 +14373,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -14329,7 +14419,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery",
@@ -14373,7 +14463,7 @@
       ],
       "origin": "labelled aggregator structured candidate — review source"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -14419,7 +14509,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 17, 2026 | December 17, 2026 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Cairo, Egypt"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -14465,7 +14555,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 24, 2026 | December 24, 2026 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Bangkok, Thailand"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -14511,7 +14601,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 11, 2027 | March 11, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Miami, United States"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -14557,7 +14647,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Barcelona, Spain"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -14603,7 +14693,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 18, 2027 | March 18, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Prague, Czechia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -14649,7 +14739,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -14695,7 +14785,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Singapore, Singapore"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -14741,7 +14831,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Melbourne, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -14787,7 +14877,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Madrid, Spain"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -14833,7 +14923,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 15, 2027 | April 15, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Paris, France"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -14879,7 +14969,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -14925,7 +15015,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Sydney, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -14971,7 +15061,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 14, 2027 | January 14, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Zurich, Switzerland"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -15017,7 +15107,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Rome, Italy"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -15063,7 +15153,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 20, 2027 | May 20, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Sydney, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -15109,7 +15199,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Lisbon, Portugal"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -15155,7 +15245,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 21, 2027 | January 21, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -15201,7 +15291,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -15247,7 +15337,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Singapore, Singapore"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -15293,7 +15383,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Mumbai, India"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -15339,7 +15429,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -15385,7 +15475,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Lisbon, Portugal"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -15431,7 +15521,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -15477,7 +15567,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery",
@@ -15521,7 +15611,7 @@
       ],
       "origin": "labelled aggregator structured candidate — review source"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -15567,7 +15657,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 17, 2026 | December 17, 2026 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Cairo, Egypt"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -15613,7 +15703,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 24, 2026 | December 24, 2026 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Bangkok, Thailand"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -15659,7 +15749,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 11, 2027 | March 11, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Miami, United States"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -15705,7 +15795,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -15751,7 +15841,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 18, 2027 | March 18, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Prague, Czechia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -15797,7 +15887,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -15843,7 +15933,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Barcelona, Spain"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -15889,7 +15979,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Singapore, Singapore"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -15935,7 +16025,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Melbourne, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -15981,7 +16071,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Madrid, Spain"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -16027,7 +16117,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 15, 2027 | April 15, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Paris, France"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -16073,7 +16163,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -16119,7 +16209,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Sydney, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -16165,7 +16255,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 14, 2027 | January 14, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Zurich, Switzerland"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -16211,7 +16301,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Rome, Italy"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -16257,7 +16347,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 20, 2027 | May 20, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Sydney, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -16303,7 +16393,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Lisbon, Portugal"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -16349,7 +16439,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 21, 2027 | January 21, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -16395,7 +16485,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -16441,7 +16531,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Singapore, Singapore"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -16487,7 +16577,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Mumbai, India"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -16533,7 +16623,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -16579,7 +16669,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Lisbon, Portugal"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -16625,7 +16715,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -16671,7 +16761,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery",
@@ -16715,7 +16805,7 @@
       ],
       "origin": "labelled aggregator structured candidate — review source"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -16761,7 +16851,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 17, 2026 | December 17, 2026 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Cairo, Egypt"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -16807,7 +16897,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 24, 2026 | December 24, 2026 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Bangkok, Thailand"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -16853,7 +16943,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 11, 2027 | March 11, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Miami, United States"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -16899,7 +16989,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -16945,7 +17035,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Barcelona, Spain"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -16991,7 +17081,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -17037,7 +17127,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Singapore, Singapore"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -17083,7 +17173,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Melbourne, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -17129,7 +17219,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Madrid, Spain"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -17175,7 +17265,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 15, 2027 | April 15, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Paris, France"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -17221,7 +17311,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -17267,7 +17357,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Sydney, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -17313,7 +17403,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 14, 2027 | January 14, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Zurich, Switzerland"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -17359,7 +17449,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Rome, Italy"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -17405,7 +17495,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 20, 2027 | May 20, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Sydney, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -17451,7 +17541,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 18, 2027 | March 18, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Prague, Czechia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -17497,7 +17587,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Lisbon, Portugal"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -17543,7 +17633,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 21, 2027 | January 21, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -17589,7 +17679,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -17635,7 +17725,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Singapore, Singapore"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -17681,7 +17771,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Mumbai, India"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -17727,7 +17817,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -17773,7 +17863,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Lisbon, Portugal"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -17819,7 +17909,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -17865,7 +17955,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery",
@@ -17909,7 +17999,7 @@
       ],
       "origin": "labelled aggregator structured candidate — review source"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -17955,7 +18045,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 17, 2026 | December 17, 2026 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Cairo, Egypt"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -18001,7 +18091,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 24, 2026 | December 24, 2026 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Bangkok, Thailand"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -18047,7 +18137,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 11, 2027 | March 11, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Miami, United States"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -18093,7 +18183,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -18139,7 +18229,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Barcelona, Spain"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -18185,7 +18275,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 18, 2027 | March 18, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Prague, Czechia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -18231,7 +18321,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Singapore, Singapore"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -18277,7 +18367,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Melbourne, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -18323,7 +18413,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Madrid, Spain"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -18369,7 +18459,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 15, 2027 | April 15, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Paris, France"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -18415,7 +18505,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -18461,7 +18551,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -18507,7 +18597,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Sydney, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -18553,7 +18643,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 14, 2027 | January 14, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Zurich, Switzerland"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -18599,7 +18689,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Rome, Italy"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -18645,7 +18735,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 20, 2027 | May 20, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Sydney, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -18691,7 +18781,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Lisbon, Portugal"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -18737,7 +18827,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 21, 2027 | January 21, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -18783,7 +18873,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -18829,7 +18919,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Singapore, Singapore"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -18875,7 +18965,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Mumbai, India"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -18921,7 +19011,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -18967,7 +19057,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Lisbon, Portugal"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -19013,7 +19103,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -19059,7 +19149,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery",
@@ -19103,7 +19193,7 @@
       ],
       "origin": "labelled aggregator structured candidate — review source"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -19149,7 +19239,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 17, 2026 | December 17, 2026 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Cairo, Egypt"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -19195,7 +19285,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 24, 2026 | December 24, 2026 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Bangkok, Thailand"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -19241,7 +19331,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 11, 2027 | March 11, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Miami, United States"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -19287,7 +19377,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -19333,7 +19423,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Barcelona, Spain"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -19379,7 +19469,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 18, 2027 | March 18, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Prague, Czechia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -19425,7 +19515,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -19471,7 +19561,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Singapore, Singapore"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -19517,7 +19607,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Melbourne, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -19563,7 +19653,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Madrid, Spain"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -19609,7 +19699,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 15, 2027 | April 15, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Paris, France"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -19655,7 +19745,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -19701,7 +19791,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Sydney, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -19747,7 +19837,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 14, 2027 | January 14, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Zurich, Switzerland"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -19793,7 +19883,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Rome, Italy"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -19839,7 +19929,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 20, 2027 | May 20, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Sydney, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -19885,7 +19975,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Lisbon, Portugal"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -19931,7 +20021,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 21, 2027 | January 21, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -19977,7 +20067,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -20023,7 +20113,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Singapore, Singapore"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -20069,7 +20159,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Mumbai, India"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -20115,7 +20205,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -20161,7 +20251,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Lisbon, Portugal"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -20207,7 +20297,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -20253,7 +20343,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery",
@@ -20297,7 +20387,7 @@
       ],
       "origin": "labelled aggregator structured candidate — review source"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -20343,7 +20433,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 17, 2026 | December 17, 2026 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Cairo, Egypt"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -20389,7 +20479,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "December 24, 2026 | December 24, 2026 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Bangkok, Thailand"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -20435,7 +20525,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 11, 2027 | March 11, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Miami, United States"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -20481,7 +20571,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 06, 2027 | May 06, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -20527,7 +20617,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Barcelona, Spain"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -20573,7 +20663,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 18, 2027 | March 18, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Prague, Czechia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -20619,7 +20709,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 28, 2027 | January 28, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Istanbul, Turkey"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -20665,7 +20755,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Singapore, Singapore"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -20711,7 +20801,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Melbourne, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -20757,7 +20847,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "March 25, 2027 | March 25, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Madrid, Spain"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -20803,7 +20893,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 15, 2027 | April 15, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Paris, France"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -20849,7 +20939,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -20895,7 +20985,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 25, 2027 | February 25, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Sydney, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -20941,7 +21031,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 14, 2027 | January 14, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Zurich, Switzerland"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -20987,7 +21077,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Rome, Italy"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -21033,7 +21123,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 20, 2027 | May 20, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Sydney, Australia"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -21079,7 +21169,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Lisbon, Portugal"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -21125,7 +21215,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 21, 2027 | January 21, 2027 International Conference on Cardiology and Cardiac Surgery (ICCCS) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -21171,7 +21261,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 11, 2027 | February 11, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - London, United Kingdom"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -21217,7 +21307,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "January 07, 2027 | January 07, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Singapore, Singapore"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Robotics and Applications (ICIRA)",
@@ -21263,7 +21353,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 18, 2027 | February 18, 2027 International Conference on Intelligent Robotics and Applications (ICIRA) - Mumbai, India"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -21309,7 +21399,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Intelligent Information and Engineering Systems (ICIIES)",
@@ -21355,7 +21445,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "April 08, 2027 | April 08, 2027 International Conference on Intelligent Information and Engineering Systems (ICIIES) - Lisbon, Portugal"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -21401,7 +21491,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "February 04, 2027 | February 04, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "International Conference on Human-Computer Interaction (ICHCI)",
@@ -21447,65 +21537,7 @@
       "origin": "labelled multi-source candidate — review source",
       "evidence": "May 13, 2027 | May 13, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
     },
-    "checked": "2026-12-13"
-  },
-  {
-    "title": "Quantum Computing Scalability Conference 2027",
-    "before": {
-      "title": "Quantum Computing Scalability Conference 2027",
-      "start": "2027-03-31",
-      "end": "2027-04-02",
-      "source_url": "https://www.nqcc.ac.uk/events/quantum-computing-scalability-conference-2027/",
-      "kind": "학회",
-      "location": "Oxford, United Kingdom",
-      "fields": [
-        "양자컴퓨팅 / Quantum Computing"
-      ],
-      "origin": "official page checked 2026-11-26"
-    },
-    "after": {
-      "title": "Quantum Computing Scalability Conference 2027",
-      "source_url": "https://www.nqcc.ac.uk/news-and-events/events/",
-      "start": "2027-04-02",
-      "end": "2027-04-02",
-      "location": "",
-      "kind": "학회",
-      "fields": [
-        "양자컴퓨팅 / Quantum Computing"
-      ],
-      "origin": "labelled multi-source candidate — review source",
-      "evidence": "2 April 2027 | NQCC Conferences Quantum Computing Scalability Conference 2027 The NQCC’s Quantum Computing Scalability Conference 2027 will take place from 31 March–2 April 2027 at the Mathematical Institute, University of Oxford. The conference is dedicated to addressing the key challenges involved in scaling quantum computing technologies across different hardw"
-    },
-    "checked": "2026-12-13"
-  },
-  {
-    "title": "Quantum Computing Scalability Conference 2027",
-    "before": {
-      "title": "Quantum Computing Scalability Conference 2027",
-      "start": "2027-03-31",
-      "end": "2027-04-02",
-      "source_url": "https://www.nqcc.ac.uk/events/quantum-computing-scalability-conference-2027/",
-      "kind": "학회",
-      "location": "Oxford, United Kingdom",
-      "fields": [
-        "양자컴퓨팅 / Quantum Computing"
-      ],
-      "origin": "official page checked 2026-11-26"
-    },
-    "after": {
-      "title": "Quantum Computing Scalability Conference 2027",
-      "source_url": "https://www.nqcc.ac.uk/news-and-events/events/",
-      "start": "2027-04-02",
-      "end": "2027-04-02",
-      "location": "",
-      "kind": "학회",
-      "fields": [
-        "양자컴퓨팅 / Quantum Computing"
-      ],
-      "origin": "labelled multi-source candidate — review source",
-      "evidence": "2 April 2027 | NQCC Conferences Quantum Computing Scalability Conference 2027 The NQCC’s Quantum Computing Scalability Conference 2027 will take place from 31 March–2 April 2027 at the Mathematical Institute, University of Oxford. The conference is dedicated to addressing the key challenges involved in scaling quantum computing technologies across different hardw"
-    },
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   {
     "title": "IEEE IEDM 2026",

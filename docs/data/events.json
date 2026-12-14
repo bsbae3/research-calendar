@@ -3904,6 +3904,19 @@
     "origin": "labelled aggregator structured candidate — review source"
   },
   {
+    "title": "[글로벌교육센터]2027년 1월 외국어강좌 개설 및 접수 안내 ★개강: 1월 4일(월)★",
+    "source_url": "https://knu.ac.kr/wbbs/wbbs/bbs/btin/list.action?bbs_cde=1&menu_idx=67",
+    "start": "2026-12-14",
+    "end": "2026-12-14",
+    "location": "",
+    "kind": "세미나",
+    "fields": [
+      "반도체 소자 및 공정"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026/12/14 | 259 [글로벌교육센터]2027년 1월 외국어강좌 개설 및 접수 안내 ★개강: 1월 4일(월)★ 글로벌교육센터 2026/12/14 86"
+  },
+  {
     "title": "12월 2026.12.15~2026.12.15 디지털 의료제품 국내 제도와 미국 시장진출 방안 전문가 세미나 참석자 모집 공고 대구테크노파크",
     "source_url": "https://www.bioin.or.kr/index.do",
     "start": "2026-12-15",
@@ -4068,7 +4081,7 @@
     "source_url": "https://www.idec.or.kr/edu/apply/lst2/?type=lst2",
     "origin": "IDEC official application table",
     "application_start": "2026-11-11",
-    "application_end": "2026-11-30"
+    "application_end": "2026-12-11"
   },
   {
     "title": "IDEC — 고속 메모리 인터페이스 회로 개론 — 교육 신청 마감",
@@ -4855,6 +4868,24 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "2026.12.18~2026.12.18 | 12월 2026.12.18~2026.12.18 한국유전학회 2026년 제4차 미니심포지엄 개최 한국유전학회"
+  },
+  {
+    "title": "IDEC — Verilog를 이용한 디지털 시스템 설계의 기초 — 교육 신청 시작",
+    "start": "2026-12-18",
+    "end": "2026-12-18",
+    "location": "전남대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면\t\t\t\t\t\t & \t\t\t\t\t\t온라인",
+    "kind": "교육 신청 시작",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-18",
+    "application_end": "2027-01-14"
   },
   {
     "title": "IDEC — 에너지 하베스팅용 저전력 아날로그 및 전력관리 집적회로 기술 — 교육 신청 마감",
@@ -6383,6 +6414,24 @@
     "evidence": "December 30, 2026 | December 30, 2026 International Conference on Ultrasonics (ICU) - Vienna, Austria"
   },
   {
+    "title": "IDEC — Standard Cell Based Design (RTL-to-GDSII) — 교육 신청 마감",
+    "start": "2026-12-31",
+    "end": "2026-12-31",
+    "location": "광운대, 대한민국",
+    "country": "대한민국",
+    "delivery": "온라인",
+    "kind": "교육 신청 마감",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-13",
+    "application_end": "2026-12-31"
+  },
+  {
     "title": "IDEC — 반도체 테스트 기술 및 고속 신호 이슈 — 교육 신청 마감",
     "start": "2026-12-31",
     "end": "2026-12-31",
@@ -6513,6 +6562,24 @@
     "origin": "IDEC official application table",
     "application_start": "2026-12-03",
     "application_end": "2026-12-27"
+  },
+  {
+    "title": "IDEC — Standard Cell Based Design (RTL-to-GDSII)",
+    "start": "2027-01-04",
+    "end": "2027-01-05",
+    "location": "광운대, 대한민국",
+    "country": "대한민국",
+    "delivery": "온라인",
+    "kind": "교육",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-13",
+    "application_end": "2026-12-31"
   },
   {
     "title": "IDEC — 반도체 테스트 기술 및 고속 신호 이슈",
@@ -7523,6 +7590,24 @@
     "bk21_code": "BKCSA027"
   },
   {
+    "title": "IDEC — Verilog를 이용한 디지털 시스템 설계의 기초 — 교육 신청 마감",
+    "start": "2027-01-14",
+    "end": "2027-01-14",
+    "location": "전남대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면\t\t\t\t\t\t & \t\t\t\t\t\t온라인",
+    "kind": "교육 신청 마감",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-18",
+    "application_end": "2027-01-14"
+  },
+  {
     "title": "IDEC — 인공지능 하드웨어 연구를 위한 딥러닝 기초 및 경량화 기술",
     "start": "2027-01-14",
     "end": "2027-01-15",
@@ -7962,6 +8047,24 @@
     ],
     "organizer": "대한전자공학회",
     "origin": "official page checked 2026-12-13"
+  },
+  {
+    "title": "IDEC — Verilog를 이용한 디지털 시스템 설계의 기초",
+    "start": "2027-01-19",
+    "end": "2027-01-21",
+    "location": "전남대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면\t\t\t\t\t\t & \t\t\t\t\t\t온라인",
+    "kind": "교육",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-18",
+    "application_end": "2027-01-14"
   },
   {
     "title": "IDEC — 정밀 아날로그 회로의 잡음 저감 기법",
