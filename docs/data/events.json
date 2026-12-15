@@ -3956,6 +3956,32 @@
     "application_end": "2026-12-15"
   },
   {
+    "title": "[세미나] 양자정보연구지원센터 2026 제7회 양자정보세미나 개최 안내 2026-12-15 22",
+    "source_url": "https://qcenter.kr/community/events",
+    "start": "2026-12-15",
+    "end": "2026-12-15",
+    "location": "",
+    "kind": "세미나",
+    "fields": [
+      "양자컴퓨팅 / Quantum Computing"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-15 | [세미나] 양자정보연구지원센터 2026 제7회 양자정보세미나 개최 안내 2026-12-15 22"
+  },
+  {
+    "title": "[세미나] 양자정보연구지원센터 2026 제7회 양자정보세미나 개최 안내 2026-12-15 23",
+    "source_url": "https://www.qcenter.kr/community/events",
+    "start": "2026-12-15",
+    "end": "2026-12-15",
+    "location": "",
+    "kind": "교육",
+    "fields": [
+      "양자컴퓨팅 / Quantum Computing"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-15 | [세미나] 양자정보연구지원센터 2026 제7회 양자정보세미나 개최 안내 2026-12-15 23"
+  },
+  {
     "title": "[전국] 2026년 소공인 스마트제조지원사업 스마트역량교육 참여자 통합 모집",
     "source_url": "https://www.bizinfo.go.kr/sie/siea/selectSIEA430View.do",
     "start": "2026-12-15",
@@ -3975,6 +4001,45 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "2026-12-15 | 75 전국 [전국] 2026년 소공인 스마트제조지원사업 스마트역량교육 참여자 통합 모집 2026-12-14 ~ 2027-02-28 소상공인시장진흥공단 2026-12-15 10"
+  },
+  {
+    "title": "산학협력단 단국대학교 Agentic AI 교육과정 기획·운영 위탁 용역 업체 선정 입찰",
+    "source_url": "https://dankook.ac.kr/home",
+    "start": "2026-12-15",
+    "end": "2026-12-15",
+    "location": "",
+    "kind": "세미나",
+    "fields": [
+      "반도체 소자 및 공정"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-15 | 2026-12-15 산학협력단 단국대학교 Agentic AI 교육과정 기획·운영 위탁 용역 업체 선정 입찰"
+  },
+  {
+    "title": "세미나 양자정보연구지원센터 2026 제7회 양자정보세미나 개최 안내 2026-12-15 27",
+    "source_url": "https://qcenter.kr/community/notice",
+    "start": "2026-12-15",
+    "end": "2026-12-15",
+    "location": "",
+    "kind": "세미나",
+    "fields": [
+      "양자컴퓨팅 / Quantum Computing"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-15 | 세미나 양자정보연구지원센터 2026 제7회 양자정보세미나 개최 안내 2026-12-15 27"
+  },
+  {
+    "title": "세미나 양자정보연구지원센터 2026 제7회 양자정보세미나 개최 안내 2026-12-15 27",
+    "source_url": "https://www.qcenter.kr/community/notice",
+    "start": "2026-12-15",
+    "end": "2026-12-15",
+    "location": "",
+    "kind": "교육",
+    "fields": [
+      "양자컴퓨팅 / Quantum Computing"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-15 | 세미나 양자정보연구지원센터 2026 제7회 양자정보세미나 개최 안내 2026-12-15 27"
   },
   {
     "title": "12월 2026.12.16~2026.12.16 2026 Waters Informatics Educational Seminar 워터스코리아",
@@ -4072,6 +4137,19 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "16-17 December 2026 | 16th Bali – International Conference on Social Science & Humanities, 16-17 December 2026 Bali, Indonesia online and in-person"
+  },
+  {
+    "title": "Event 제51회 ICF ISDS-C/G Monthly Forum 소진의 사회에서 회복의 사회로 2026-12-16 16:00 마감",
+    "source_url": "https://postech.ac.kr/kor/index.do",
+    "start": "2026-12-16",
+    "end": "2026-12-16",
+    "location": "",
+    "kind": "세미나",
+    "fields": [
+      "반도체 소자 및 공정"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-16 | Event 제51회 ICF ISDS-C/G Monthly Forum 소진의 사회에서 회복의 사회로 2026-12-16 16:00 마감"
   },
   {
     "title": "Event 제51회 ICF ISDS-C/G Monthly Forum 소진의 사회에서 회복의 사회로 2026-12-16 16:00 안내",
@@ -4947,6 +5025,111 @@
     "origin": "labelled aggregator structured candidate — review source"
   },
   {
+    "title": "International Conference on Advanced Materials and Engineering Materials (ICAMEM)",
+    "source_url": "https://conferenceindex.org/event/world-nursing-research-conference-wnrc-2027-july-singapore-sg-2",
+    "start": "2026-12-18",
+    "end": "2026-12-18",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "December 18, 2026 | December 18, 2026 International Conference on Advanced Materials and Engineering Materials (ICAMEM) - Singapore, Singapore"
+  },
+  {
+    "title": "International Conference on Mechanical, Automotive and Materials Engineering (CMAME)",
+    "source_url": "https://conferenceindex.org/event/world-nursing-research-conference-wnrc-2027-july-singapore-sg-2",
+    "start": "2026-12-18",
+    "end": "2026-12-18",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "December 18, 2026 | December 18, 2026 International Conference on Mechanical, Automotive and Materials Engineering (CMAME) - Singapore, Singapore"
+  },
+  {
+    "title": "International Conference on Mechatronics Systems and Robotics (ICMSR)",
+    "source_url": "https://conferenceindex.org/event/world-nursing-research-conference-wnrc-2027-july-singapore-sg-2",
+    "start": "2026-12-18",
+    "end": "2026-12-18",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "December 18, 2026 | December 18, 2026 International Conference on Mechatronics Systems and Robotics (ICMSR) - Singapore, Singapore"
+  },
+  {
+    "title": "International Conference on Progress in Mechanical and Aerospace Engineering (PMAE)",
+    "source_url": "https://conferenceindex.org/event/world-nursing-research-conference-wnrc-2027-july-singapore-sg-2",
+    "start": "2026-12-18",
+    "end": "2026-12-18",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "December 18, 2026 | December 18, 2026 International Conference on Progress in Mechanical and Aerospace Engineering (PMAE) - Singapore, Singapore"
+  },
+  {
+    "title": "International Conference on Robotics, Automation, and Artificial Intelligence (RAAI)",
+    "source_url": "https://conferenceindex.org/event/world-nursing-research-conference-wnrc-2027-july-singapore-sg-2",
+    "start": "2026-12-18",
+    "end": "2026-12-18",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "December 18, 2026 | December 18, 2026 International Conference on Robotics, Automation, and Artificial Intelligence (RAAI) - Singapore, Singapore"
+  },
+  {
     "title": "lEEE International Conference on Signal Processing and Communication Technology (SPCT)",
     "source_url": "https://conferenceindex.org/event/international-conference-on-electrical-engineering-control-and-robotics-eecr-2027-april-shenzhen-cn-1",
     "start": "2026-12-18",
@@ -5101,7 +5284,7 @@
     "end": "2026-12-21",
     "location": "광운대, 대한민국",
     "country": "대한민국",
-    "delivery": "대면",
+    "delivery": "대면\t\t\t\t\t\t & \t\t\t\t\t\t온라인",
     "kind": "교육 신청 시작",
     "fields": [
       "반도체 소자 및 공정",
@@ -5587,6 +5770,24 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "2026年12月25日 | 2026年12月25日 理化学研究所高校生見学会"
+  },
+  {
+    "title": "IDEC — Cadence APD를 활용한 Pacakage 설계 — 교육 신청 시작",
+    "start": "2026-12-25",
+    "end": "2026-12-25",
+    "location": "전남대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육 신청 시작",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-25",
+    "application_end": "2027-01-21"
   },
   {
     "title": "理化学研究所高校生見学会",
@@ -6267,6 +6468,48 @@
     "evidence": "December 30, 2026 | December 30, 2026 International Conference on Nuclear Medicine and Biology (ICNMB) - Vienna, Austria"
   },
   {
+    "title": "International Conference on Nursing and Emergency Medicine (ICNEM)",
+    "source_url": "https://conferenceindex.org/event/world-nursing-research-conference-wnrc-2027-july-singapore-sg-2",
+    "start": "2026-12-30",
+    "end": "2026-12-30",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "December 30, 2026 | December 30, 2026 International Conference on Nursing and Emergency Medicine (ICNEM) - Dubai, United Arab Emirates"
+  },
+  {
+    "title": "International Conference on Nursing and Healthcare (ICNH)",
+    "source_url": "https://conferenceindex.org/event/world-nursing-research-conference-wnrc-2027-july-singapore-sg-2",
+    "start": "2026-12-30",
+    "end": "2026-12-30",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "December 30, 2026 | December 30, 2026 International Conference on Nursing and Healthcare (ICNH) - Vienna, Austria"
+  },
+  {
     "title": "International Conference on Pattern Recognition and Computer Vision (ICPRCV)",
     "source_url": "https://conferenceindex.org/event/international-conference-on-cognitive-wireless-networks-and-communications-iccwnc-2027-january-paris-fr",
     "start": "2026-12-30",
@@ -6813,6 +7056,27 @@
     "evidence": "2027年1月5日 | 2027年1月5日 理研よこはまキャンパス 冬の見学会 中学生 高校生 神奈川県横浜市"
   },
   {
+    "title": "1월 2027.01.06~2027.01.08 2027년 하이원 신약개발 심포지아 대한약학회",
+    "source_url": "https://www.bioin.or.kr/index.do",
+    "start": "2027-01-06",
+    "end": "2027-01-08",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2027.01.06~2027.01.08 | 1월 2027.01.06~2027.01.08 2027년 하이원 신약개발 심포지아 대한약학회"
+  },
+  {
     "title": "CES 2027",
     "start": "2027-01-06",
     "end": "2027-01-09",
@@ -7220,7 +7484,7 @@
     "end": "2027-01-08",
     "location": "광운대, 대한민국",
     "country": "대한민국",
-    "delivery": "대면",
+    "delivery": "대면\t\t\t\t\t\t & \t\t\t\t\t\t온라인",
     "kind": "교육 신청 마감",
     "fields": [
       "반도체 소자 및 공정",
@@ -7355,6 +7619,27 @@
     "evidence": "2027.01.11~2027.01.13 | 1월 2027.01.11~2027.01.13 제14회 NAPA 국제학술대회 개최 NAPA"
   },
   {
+    "title": "1월 2027.01.11~2027.01.22 [AKOYA 방문 세미나] RNA와 Protein의 통합 분석, 공간생물학의 새로운 가능성 비엠에스",
+    "source_url": "https://www.bioin.or.kr/index.do",
+    "start": "2027-01-11",
+    "end": "2027-01-22",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2027.01.11~2027.01.22 | 1월 2027.01.11~2027.01.22 [AKOYA 방문 세미나] RNA와 Protein의 통합 분석, 공간생물학의 새로운 가능성 비엠에스"
+  },
+  {
     "title": "IDEC — High-Speed Serial Link and CDR Designs",
     "start": "2027-01-11",
     "end": "2027-01-12",
@@ -7430,7 +7715,7 @@
     "end": "2027-01-13",
     "location": "광운대, 대한민국",
     "country": "대한민국",
-    "delivery": "대면",
+    "delivery": "대면\t\t\t\t\t\t & \t\t\t\t\t\t온라인",
     "kind": "교육",
     "fields": [
       "반도체 소자 및 공정",
@@ -7448,7 +7733,7 @@
     "end": "2027-01-12",
     "location": "광운대, 대한민국",
     "country": "대한민국",
-    "delivery": "대면",
+    "delivery": "대면\t\t\t\t\t\t & \t\t\t\t\t\t온라인",
     "kind": "교육 신청 마감",
     "fields": [
       "반도체 소자 및 공정",
@@ -7634,7 +7919,7 @@
     "end": "2027-01-15",
     "location": "광운대, 대한민국",
     "country": "대한민국",
-    "delivery": "대면",
+    "delivery": "대면\t\t\t\t\t\t & \t\t\t\t\t\t온라인",
     "kind": "교육",
     "fields": [
       "반도체 소자 및 공정",
@@ -8057,6 +8342,27 @@
     "origin": "official page checked 2026-12-13"
   },
   {
+    "title": "1월 2027.01.19~2027.01.19 [Agilent 온오프라인 세미나] ADC부터 GLP-1, 세포치료제까지 한국애질런트테크놀로지스",
+    "source_url": "https://www.bioin.or.kr/index.do",
+    "start": "2027-01-19",
+    "end": "2027-01-19",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2027.01.19~2027.01.19 | 1월 2027.01.19~2027.01.19 [Agilent 온오프라인 세미나] ADC부터 GLP-1, 세포치료제까지 한국애질런트테크놀로지스"
+  },
+  {
     "title": "2027년 영상이해·영상처리 연구회 합동 겨울학교",
     "start": "2027-01-19",
     "end": "2027-01-21",
@@ -8183,6 +8489,27 @@
     "origin": "manual import"
   },
   {
+    "title": "1월 2027.01.21~2027.01.21 임상 진입을 위한 CMC 실무교육 KIMCo, Merck",
+    "source_url": "https://www.bioin.or.kr/index.do",
+    "start": "2027-01-21",
+    "end": "2027-01-21",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2027.01.21~2027.01.21 | 1월 2027.01.21~2027.01.21 임상 진입을 위한 CMC 실무교육 KIMCo, Merck"
+  },
+  {
     "title": "1월 2027.01.21~2027.01.21 제1회 한국뇌신경과학회 환경신경분과 학술대회 한국뇌신경과학회 환경신경분과",
     "source_url": "https://www.bioin.or.kr/index.do",
     "start": "2027-01-21",
@@ -8202,6 +8529,24 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "2027.01.21~2027.01.21 | 1월 2027.01.21~2027.01.21 제1회 한국뇌신경과학회 환경신경분과 학술대회 한국뇌신경과학회 환경신경분과"
+  },
+  {
+    "title": "IDEC — Cadence APD를 활용한 Pacakage 설계 — 교육 신청 마감",
+    "start": "2027-01-21",
+    "end": "2027-01-21",
+    "location": "전남대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육 신청 마감",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-25",
+    "application_end": "2027-01-21"
   },
   {
     "title": "International Conference on Anesthesiology and Critical Care Medicine (ICACCM)",
@@ -8474,6 +8819,27 @@
     "evidence": "January 21, 2027 | January 21, 2027 International Conference on Medicine and Pharmacological Sciences (ICMPS) - Mandalay, Myanmar"
   },
   {
+    "title": "International Conference on Nursing and Healthcare (ICNH)",
+    "source_url": "https://conferenceindex.org/event/world-nursing-research-conference-wnrc-2027-july-singapore-sg-2",
+    "start": "2027-01-21",
+    "end": "2027-01-21",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "January 21, 2027 | January 21, 2027 International Conference on Nursing and Healthcare (ICNH) - Amsterdam, Netherlands"
+  },
+  {
     "title": "International Conference on Obstetrics and Gynaecology (ICOG)",
     "source_url": "https://conferenceindex.org/event/pcos-nutrition-and-lifestyle-medicine-conference-pcos-2027-november-dubai-ae",
     "start": "2027-01-21",
@@ -8534,7 +8900,7 @@
     "end": "2027-01-22",
     "location": "광운대, 대한민국",
     "country": "대한민국",
-    "delivery": "대면",
+    "delivery": "대면\t\t\t\t\t\t & \t\t\t\t\t\t온라인",
     "kind": "교육 신청 마감",
     "fields": [
       "반도체 소자 및 공정",
@@ -8599,7 +8965,7 @@
     "end": "2027-01-27",
     "location": "광운대, 대한민국",
     "country": "대한민국",
-    "delivery": "대면",
+    "delivery": "대면\t\t\t\t\t\t & \t\t\t\t\t\t온라인",
     "kind": "교육",
     "fields": [
       "반도체 소자 및 공정",
@@ -8624,6 +8990,24 @@
       "소재 및 나노 기술"
     ],
     "origin": "legacy V3.1 import — review source"
+  },
+  {
+    "title": "IDEC — Cadence APD를 활용한 Pacakage 설계",
+    "start": "2027-01-26",
+    "end": "2027-01-27",
+    "location": "전남대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-25",
+    "application_end": "2027-01-21"
   },
   {
     "title": "KCS 2027 — The 34th Korean Conference on Semiconductors",
@@ -11084,6 +11468,27 @@
       "Computer Science"
     ],
     "origin": "labelled aggregator structured candidate — review source"
+  },
+  {
+    "title": "International Conference on Nursing and Emergency Medicine (ICNEM)",
+    "source_url": "https://conferenceindex.org/event/world-nursing-research-conference-wnrc-2027-july-singapore-sg-2",
+    "start": "2027-03-18",
+    "end": "2027-03-18",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "March 18, 2027 | March 18, 2027 International Conference on Nursing and Emergency Medicine (ICNEM) - Istanbul, Turkey"
   },
   {
     "title": "International Conference on Pharmacology and Pharmaceutical Medicine",
@@ -13869,6 +14274,26 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "15-17 July 2027 | 15th Twentieth Global Studies Conference, Sorbonne Université, Paris, France, 15-17 July 2027 Paris, France online and in-person"
+  },
+  {
+    "title": "World Nursing Research Conference",
+    "source_url": "https://conferenceindex.org/event/world-nursing-research-conference-wnrc-2027-july-singapore-sg-2",
+    "start": "2027-07-16",
+    "end": "2027-07-18",
+    "location": "Singapore, Singapore, Singapore, Singapore",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled aggregator structured candidate — review source"
   },
   {
     "title": "The Creativity Workshop in New York City — Professional Development in Creativity",
