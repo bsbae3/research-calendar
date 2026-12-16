@@ -1,141 +1,5 @@
 [
   {
-    "title": "International Conference on Human-Computer Interaction (ICHCI)",
-    "before": {
-      "title": "International Conference on Human-Computer Interaction (ICHCI)",
-      "source_url": "https://conferenceindex.org/event/international-conference-on-cognitive-wireless-networks-and-communications-iccwnc-2027-january-paris-fr",
-      "start": "2027-01-21",
-      "end": "2027-01-21",
-      "location": "",
-      "kind": "학회",
-      "fields": [
-        "TFT / Oxide TFT",
-        "LCD / OLED / Display",
-        "반도체 소자 및 공정",
-        "TFT 집적회로",
-        "AI 반도체",
-        "Micro LED / AR / VR",
-        "소재 및 나노 기술",
-        "센서",
-        "Computer Science"
-      ],
-      "origin": "labelled multi-source candidate — review source",
-      "evidence": "January 21, 2027 | January 21, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
-    },
-    "after": {
-      "title": "International Conference on Human-Computer Interaction (ICHCI)",
-      "source_url": "https://conferenceindex.org/event/allied-health-conference-allicare-2027-february-new-york-us",
-      "start": "2027-05-13",
-      "end": "2027-05-13",
-      "location": "",
-      "kind": "학회",
-      "fields": [
-        "TFT / Oxide TFT",
-        "LCD / OLED / Display",
-        "반도체 소자 및 공정",
-        "TFT 집적회로",
-        "AI 반도체",
-        "Micro LED / AR / VR",
-        "소재 및 나노 기술",
-        "센서",
-        "Computer Science"
-      ],
-      "origin": "labelled multi-source candidate — review source",
-      "evidence": "May 13, 2027 | May 13, 2027 International Conference on Human-Computer Interaction (ICHCI) - Amsterdam, Netherlands"
-    },
-    "checked": "2026-12-16"
-  },
-  {
-    "title": "Pioneering Medical Futures Summit",
-    "before": {
-      "title": "Pioneering Medical Futures Summit",
-      "source_url": "https://conferenceindex.org/event/pioneering-medical-futures-summit-innoheal-2027-january-bali-id",
-      "start": "2027-01-07",
-      "end": "2027-01-07",
-      "location": "",
-      "kind": "학회",
-      "fields": [
-        "TFT / Oxide TFT",
-        "LCD / OLED / Display",
-        "반도체 소자 및 공정",
-        "TFT 집적회로",
-        "AI 반도체",
-        "Micro LED / AR / VR",
-        "소재 및 나노 기술",
-        "센서",
-        "Computer Science"
-      ],
-      "origin": "labelled aggregator structured candidate — review source"
-    },
-    "after": {
-      "title": "Pioneering Medical Futures Summit",
-      "source_url": "https://conferenceindex.org/event/pioneering-medical-futures-summit-innoheal-2027-february-new-york-us",
-      "start": "2027-02-18",
-      "end": "2027-02-18",
-      "location": "",
-      "kind": "학회",
-      "fields": [
-        "TFT / Oxide TFT",
-        "LCD / OLED / Display",
-        "반도체 소자 및 공정",
-        "TFT 집적회로",
-        "AI 반도체",
-        "Micro LED / AR / VR",
-        "소재 및 나노 기술",
-        "센서",
-        "Computer Science"
-      ],
-      "origin": "labelled aggregator structured candidate — review source"
-    },
-    "checked": "2026-12-16"
-  },
-  {
-    "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
-    "before": {
-      "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
-      "source_url": "https://conferenceindex.org/event/international-conference-on-cardiology-and-cardiac-surgery-icccs-2027-february-bangkok-th",
-      "start": "2026-12-30",
-      "end": "2026-12-30",
-      "location": "",
-      "kind": "학회",
-      "fields": [
-        "TFT / Oxide TFT",
-        "LCD / OLED / Display",
-        "반도체 소자 및 공정",
-        "TFT 집적회로",
-        "AI 반도체",
-        "Micro LED / AR / VR",
-        "소재 및 나노 기술",
-        "센서",
-        "Computer Science"
-      ],
-      "origin": "labelled multi-source candidate — review source",
-      "evidence": "December 30, 2026 | December 30, 2026 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Vienna, Austria"
-    },
-    "after": {
-      "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
-      "source_url": "https://conferenceindex.org/event/pioneering-medical-futures-summit-innoheal-2027-february-new-york-us",
-      "start": "2026-12-17",
-      "end": "2026-12-17",
-      "location": "",
-      "kind": "학회",
-      "fields": [
-        "TFT / Oxide TFT",
-        "LCD / OLED / Display",
-        "반도체 소자 및 공정",
-        "TFT 집적회로",
-        "AI 반도체",
-        "Micro LED / AR / VR",
-        "소재 및 나노 기술",
-        "센서",
-        "Computer Science"
-      ],
-      "origin": "labelled multi-source candidate — review source",
-      "evidence": "December 17, 2026 | December 17, 2026 International Conference on Cardiology and Cardiac Surgery (ICCCS) - Cairo, Egypt"
-    },
-    "checked": "2026-12-16"
-  },
-  {
     "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
     "before": {
       "title": "International Conference on Cardiology and Cardiac Surgery (ICCCS)",
@@ -22120,51 +21984,6 @@
     "checked": "2026-12-16"
   },
   {
-    "title": "IEEE IEDM 2026",
-    "before": {
-      "title": "IEEE IEDM 2026",
-      "source_url": "https://calendar.vlsi.kr/en/events/iedm-2026/",
-      "start": "2026-12-12",
-      "end": "2026-12-16",
-      "location": "",
-      "kind": "학회",
-      "fields": [
-        "TFT / Oxide TFT",
-        "LCD / OLED / Display",
-        "반도체 소자 및 공정",
-        "TFT 집적회로",
-        "AI 반도체",
-        "Micro LED / AR / VR",
-        "소재 및 나노 기술",
-        "센서",
-        "Computer Science"
-      ],
-      "origin": "labelled multi-source candidate — review source",
-      "evidence": "2026-12-12 – 2026-12-16 |  2026-12-12 – 2026-12-16"
-    },
-    "after": {
-      "title": "IEEE IEDM 2026",
-      "source_url": "https://calendar.vlsi.kr/en/events/iedm-2026/",
-      "start": "2026-12-12",
-      "end": "2026-12-16",
-      "location": "Hilton San Francisco Union Square, San Francisco, CA, CA, US",
-      "kind": "학회",
-      "fields": [
-        "TFT / Oxide TFT",
-        "LCD / OLED / Display",
-        "반도체 소자 및 공정",
-        "TFT 집적회로",
-        "AI 반도체",
-        "Micro LED / AR / VR",
-        "소재 및 나노 기술",
-        "센서",
-        "Computer Science"
-      ],
-      "origin": "labelled aggregator structured candidate — review source"
-    },
-    "checked": "2026-12-16"
-  },
-  {
     "title": "Industry Strategy Symposium 2027",
     "before": {
       "title": "Industry Strategy Symposium 2027",
@@ -22230,6 +22049,164 @@
       "start": "2027-01-24",
       "end": "2027-01-27",
       "location": "Hilton Fukuoka Sea Hawk, Fukuoka, JP",
+      "kind": "학회",
+      "fields": [
+        "TFT / Oxide TFT",
+        "LCD / OLED / Display",
+        "반도체 소자 및 공정",
+        "TFT 집적회로",
+        "AI 반도체",
+        "Micro LED / AR / VR",
+        "소재 및 나노 기술",
+        "센서",
+        "Computer Science"
+      ],
+      "origin": "labelled aggregator structured candidate — review source"
+    },
+    "checked": "2026-12-16"
+  },
+  {
+    "title": "ASP-DAC 2027",
+    "before": {
+      "title": "ASP-DAC 2027",
+      "source_url": "https://www.aspdac.com/aspdac2027/index.html",
+      "start": "2027-01-25",
+      "end": "2027-01-28",
+      "location": "Hitotsubashi Hall, Tokyo, Japan",
+      "kind": "학회",
+      "fields": [
+        "AI 반도체",
+        "반도체 소자 및 공정"
+      ],
+      "origin": "legacy V3.1 import — review source"
+    },
+    "after": {
+      "title": "ASP-DAC 2027",
+      "source_url": "https://calendar.vlsi.kr/en/events/asp-dac-2027/",
+      "start": "2027-01-25",
+      "end": "2027-01-28",
+      "location": "Hitotsubashi Hall, Tokyo, JP",
+      "kind": "학회",
+      "fields": [
+        "TFT / Oxide TFT",
+        "LCD / OLED / Display",
+        "반도체 소자 및 공정",
+        "TFT 집적회로",
+        "AI 반도체",
+        "Micro LED / AR / VR",
+        "소재 및 나노 기술",
+        "센서",
+        "Computer Science"
+      ],
+      "origin": "labelled aggregator structured candidate — review source"
+    },
+    "checked": "2026-12-16"
+  },
+  {
+    "title": "ASP-DAC 2027",
+    "before": {
+      "title": "ASP-DAC 2027",
+      "source_url": "https://www.aspdac.com/aspdac2027/index.html",
+      "start": "2027-01-25",
+      "end": "2027-01-28",
+      "location": "Hitotsubashi Hall, Tokyo, Japan",
+      "kind": "학회",
+      "fields": [
+        "AI 반도체",
+        "반도체 소자 및 공정"
+      ],
+      "origin": "legacy V3.1 import — review source"
+    },
+    "after": {
+      "title": "ASP-DAC 2027",
+      "source_url": "https://calendar.vlsi.kr/en/events/asp-dac-2027/",
+      "start": "2027-01-25",
+      "end": "2027-01-28",
+      "location": "",
+      "kind": "학회",
+      "fields": [
+        "TFT / Oxide TFT",
+        "LCD / OLED / Display",
+        "반도체 소자 및 공정",
+        "TFT 집적회로",
+        "AI 반도체",
+        "Micro LED / AR / VR",
+        "소재 및 나노 기술",
+        "센서",
+        "Computer Science"
+      ],
+      "origin": "labelled multi-source candidate — review source",
+      "evidence": "2027-01-25 – 2027-01-28 |  2027-01-25 – 2027-01-28"
+    },
+    "checked": "2026-12-16"
+  },
+  {
+    "title": "IEEE IEDM 2026",
+    "before": {
+      "title": "IEEE IEDM 2026",
+      "source_url": "https://calendar.vlsi.kr/en/events/iedm-2026/",
+      "start": "2026-12-12",
+      "end": "2026-12-16",
+      "location": "",
+      "kind": "학회",
+      "fields": [
+        "TFT / Oxide TFT",
+        "LCD / OLED / Display",
+        "반도체 소자 및 공정",
+        "TFT 집적회로",
+        "AI 반도체",
+        "Micro LED / AR / VR",
+        "소재 및 나노 기술",
+        "센서",
+        "Computer Science"
+      ],
+      "origin": "labelled multi-source candidate — review source",
+      "evidence": "2026-12-12 – 2026-12-16 |  2026-12-12 – 2026-12-16"
+    },
+    "after": {
+      "title": "IEEE IEDM 2026",
+      "source_url": "https://calendar.vlsi.kr/events/iedm-2026/",
+      "start": "2026-12-12",
+      "end": "2026-12-16",
+      "location": "Hilton San Francisco Union Square, San Francisco, CA, CA, US",
+      "kind": "학회",
+      "fields": [
+        "TFT / Oxide TFT",
+        "LCD / OLED / Display",
+        "반도체 소자 및 공정",
+        "TFT 집적회로",
+        "AI 반도체",
+        "Micro LED / AR / VR",
+        "소재 및 나노 기술",
+        "센서",
+        "Computer Science"
+      ],
+      "origin": "labelled aggregator structured candidate — review source"
+    },
+    "checked": "2026-12-16"
+  },
+  {
+    "title": "DATE 2027",
+    "before": {
+      "title": "DATE 2027",
+      "start": "2027-03-22",
+      "end": "2027-03-24",
+      "kind": "학회",
+      "location": "Dresden, Germany",
+      "source_url": "https://www.date-conference.com/",
+      "fields": [
+        "컴퓨터 사이언스",
+        "반도체 소자 및 공정"
+      ],
+      "origin": "official page checked 2026-12-08",
+      "bk21_code": "BKCSA088"
+    },
+    "after": {
+      "title": "DATE 2027",
+      "source_url": "https://calendar.vlsi.kr/en/events/date-2027/",
+      "start": "2027-03-22",
+      "end": "2027-03-24",
+      "location": "Dresden, Dresden, DE",
       "kind": "학회",
       "fields": [
         "TFT / Oxide TFT",

@@ -4358,6 +4358,32 @@
     "evidence": "2026-12-16 | 교육 2027년도 고등학생을 위한 양자컴퓨팅 교육 프로그램 모집 안내 2026-12-16 492"
   },
   {
+    "title": "교육 2027년도 고등학생을 위한 양자컴퓨팅 교육 프로그램 모집 안내 2026-12-16 509",
+    "source_url": "https://qcenter.kr/community/notice",
+    "start": "2026-12-16",
+    "end": "2026-12-16",
+    "location": "",
+    "kind": "세미나",
+    "fields": [
+      "양자컴퓨팅 / Quantum Computing"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-16 | 교육 2027년도 고등학생을 위한 양자컴퓨팅 교육 프로그램 모집 안내 2026-12-16 509"
+  },
+  {
+    "title": "교육 2027년도 고등학생을 위한 양자컴퓨팅 교육 프로그램 모집 안내 2026-12-16 509",
+    "source_url": "https://www.qcenter.kr/community/notice",
+    "start": "2026-12-16",
+    "end": "2026-12-16",
+    "location": "",
+    "kind": "교육",
+    "fields": [
+      "양자컴퓨팅 / Quantum Computing"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-16 | 교육 2027년도 고등학생을 위한 양자컴퓨팅 교육 프로그램 모집 안내 2026-12-16 509"
+  },
+  {
     "title": "포토뉴스 경북 앵커사업 지원받은 축산BT학과 대학원생 2명, 국제 심포지엄서 수상 축산BT학과 대학원생 2명이 국제 학술 심포지엄에서 우수포스터상을 수상했다. 2026-12-16",
     "source_url": "https://knu.ac.kr/wbbs/wbbs/main/main.action",
     "start": "2026-12-16",
@@ -7083,7 +7109,7 @@
   },
   {
     "title": "General-Purpose AI Agents for Analog and Mixed-Signal IC Design w/ Zhishuai Zhang | SSCS Webinars for Young Excellence",
-    "source_url": "https://sscs.ieee.org/events/category/upcoming-events/",
+    "source_url": "https://sscs.ieee.org/events/category/young-professionals/",
     "start": "2027-01-05",
     "end": "2027-01-05",
     "location": "Online",
@@ -10018,7 +10044,7 @@
   },
   {
     "title": "Networking Bingo &#8211; SSCS Women in Circuits | ISSCC 2027",
-    "source_url": "https://sscs.ieee.org/event/networking-bingo-sscs-women-in-circuits-isscc-2027/",
+    "source_url": "https://sscs.ieee.org/events/category/women-in-circuits/",
     "start": "2027-02-14",
     "end": "2027-02-14",
     "location": "San Francisco Marriott Marquis &#8211; Room: SoMa Room, 780 Mission St, San Francisco, CA, United States",
@@ -10043,7 +10069,7 @@
   },
   {
     "title": "The Analog Renaissance: Can Unconventional Physical Computing and Optical Interconnects define the next strategic leap? &#8211; SSCS Women in Circuits Evening Panel | ISSCC 2027",
-    "source_url": "https://sscs.ieee.org/event/the-analog-renaissance-can-unconventional-physical-computing-and-optical-interconnects-define-the-next-strategic-leap-women-in-circuits-evening-panel-isscc-2027/",
+    "source_url": "https://sscs.ieee.org/events/category/women-in-circuits/",
     "start": "2027-02-14",
     "end": "2027-02-14",
     "location": "San Francisco Marriott Marquis &#8211; Room: SoMa Room, 780 Mission St, San Francisco, CA, United States",
@@ -10055,7 +10081,7 @@
   },
   {
     "title": "The Inner Node: Meditation, Resilience, and Well-Being by Women in Technology w/ Dr. Vinita Deodhar &#8211; SSCS Women in Circuits Retreat | ISSCC 2027",
-    "source_url": "https://sscs.ieee.org/event/the-inner-node-meditation-resilience-and-well-being-by-women-in-technology-w-dr-vinita-deodhar-women-in-circuits-retreat-isscc-2027/",
+    "source_url": "https://sscs.ieee.org/events/category/women-in-circuits/",
     "start": "2027-02-14",
     "end": "2027-02-14",
     "location": "San Francisco Marriott Marquis &#8211; Room: SoMa Room, 780 Mission St, San Francisco, CA, United States",
@@ -10088,7 +10114,7 @@
   },
   {
     "title": "Committee Luncheon – SSCS Women in Circuits | ISSCC 2027",
-    "source_url": "https://sscs.ieee.org/event/committee-luncheon-sscs-women-in-circuits-isscc-2027/",
+    "source_url": "https://sscs.ieee.org/events/category/women-in-circuits/",
     "start": "2027-02-15",
     "end": "2027-02-15",
     "location": "San Francisco Marriott Marquis &#8211; Room: Pacific A/B, 780 Mission St, San Francisco, CA, United States",
