@@ -5018,6 +5018,19 @@
     "evidence": "2026-12-17 | ⦁ [12.17] 3차 BESS 중앙계약시장 제도 변화와 기업 대응전략 세미나 2026-12-17"
   },
   {
+    "title": "[재공고] 2027 도쿄과학대학 국제 학술교류 프로그램 운영 용역",
+    "source_url": "https://dankook.ac.kr/home",
+    "start": "2026-12-17",
+    "end": "2026-12-17",
+    "location": "",
+    "kind": "세미나",
+    "fields": [
+      "반도체 소자 및 공정"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-17 | 2026-12-17 [재공고] 2027 도쿄과학대학 국제 학술교류 프로그램 운영 용역"
+  },
+  {
     "title": "「의료기기 인허가·품질관리 및 기술사업화 실무 세미나」 개최",
     "source_url": "https://www.bioin.or.kr/EventEdc.do?bid=semina",
     "start": "2026-12-17",
@@ -5391,7 +5404,7 @@
     "title": "IDEC — 고속 메모리 인터페이스 회로 개론",
     "start": "2026-12-21",
     "end": "2026-12-22",
-    "location": "한양대, 대한민국",
+    "location": "한양대-아카데미, 대한민국",
     "country": "대한민국",
     "delivery": "대면\t\t\t\t\t\t & \t\t\t\t\t\t온라인",
     "kind": "교육",
@@ -5400,7 +5413,7 @@
       "TFT 집적회로"
     ],
     "organizer": "IDEC",
-    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "source_url": "https://www.idec.or.kr/edu/apply/lst2/?type=lst2",
     "origin": "IDEC official application table",
     "application_start": "2026-11-16",
     "application_end": "2026-12-16"
