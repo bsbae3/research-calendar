@@ -5091,6 +5091,24 @@
     "application_end": "2027-01-14"
   },
   {
+    "title": "IDEC — 아날로그 회로의 노이즈와 피드백 해석 — 교육 신청 시작",
+    "start": "2026-12-18",
+    "end": "2026-12-18",
+    "location": "경북대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육 신청 시작",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-18",
+    "application_end": "2027-01-11"
+  },
+  {
     "title": "IDEC — 에너지 하베스팅용 저전력 아날로그 및 전력관리 집적회로 기술 — 교육 신청 마감",
     "start": "2026-12-18",
     "end": "2026-12-18",
@@ -7255,6 +7273,18 @@
     "origin": "labelled aggregator structured candidate — review source"
   },
   {
+    "title": "CES Foundry",
+    "source_url": "https://www.ibm.com/quantum/events",
+    "start": "2027-01-06",
+    "end": "2027-01-08",
+    "location": "Las Vegas, NV, US",
+    "kind": "교육",
+    "fields": [
+      "양자컴퓨팅 / Quantum Computing"
+    ],
+    "origin": "structured feed"
+  },
+  {
     "title": "IDEC — NAND Flash메모리 반도체 기초",
     "start": "2027-01-06",
     "end": "2027-01-08",
@@ -7804,6 +7834,24 @@
     "application_end": "2027-01-05"
   },
   {
+    "title": "IDEC — 아날로그 회로의 노이즈와 피드백 해석 — 교육 신청 마감",
+    "start": "2027-01-11",
+    "end": "2027-01-11",
+    "location": "경북대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육 신청 마감",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-18",
+    "application_end": "2027-01-11"
+  },
+  {
     "title": "1월 2027.01.12~2027.01.12 제약·바이오 글로벌 GMP 품질경영 및 Validation 고도화 실무교육 개최(1/12) 한국제약기술교육원",
     "source_url": "https://www.bioin.or.kr/index.do",
     "start": "2027-01-12",
@@ -7910,6 +7958,18 @@
       "Computer Science"
     ],
     "origin": "labelled aggregator structured candidate — review source"
+  },
+  {
+    "title": "PLanQC Workshop",
+    "source_url": "https://www.ibm.com/quantum/events",
+    "start": "2027-01-12",
+    "end": "2027-01-12",
+    "location": "Mexico City, Mexico",
+    "kind": "워크숍",
+    "fields": [
+      "양자컴퓨팅 / Quantum Computing"
+    ],
+    "origin": "structured feed"
   },
   {
     "title": "1월 2027.01.13~2027.01.15 2027년 한국줄기세포학회 동계학술대회 한국줄기세포학회",
@@ -8457,6 +8517,24 @@
     "application_end": "2027-01-15"
   },
   {
+    "title": "IDEC — 아날로그 회로의 노이즈와 피드백 해석",
+    "start": "2027-01-18",
+    "end": "2027-01-19",
+    "location": "경북대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면",
+    "kind": "교육",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-18",
+    "application_end": "2027-01-11"
+  },
+  {
     "title": "IDEC — 저전력 집적회로 설계 기초 및 Hspice 활용 — 교육 신청 마감",
     "start": "2027-01-18",
     "end": "2027-01-18",
@@ -8556,6 +8634,18 @@
     "origin": "IDEC official application table",
     "application_start": "2026-12-14",
     "application_end": "2027-01-13"
+  },
+  {
+    "title": "WEF/Davos",
+    "source_url": "https://www.ibm.com/quantum/events",
+    "start": "2027-01-19",
+    "end": "2027-01-23",
+    "location": "Davos-Klosters, Switzerland",
+    "kind": "교육",
+    "fields": [
+      "양자컴퓨팅 / Quantum Computing"
+    ],
+    "origin": "structured feed"
   },
   {
     "title": "ICGHIT 2027",
@@ -9910,6 +10000,18 @@
     "evidence": "February 04, 2027 | February 04, 2027 International Conference on Wireless and Mobile Communication Systems (ICWMCS) - Guangzhou, China"
   },
   {
+    "title": "JxCDC Webinar: MATRIX Open-Source PDKs for Advanced DRAM Design and Pathfinding | SSCS February Technical Webinar",
+    "source_url": "https://sscs.ieee.org/events/category/upcoming-events/",
+    "start": "2027-02-04",
+    "end": "2027-02-04",
+    "location": "Online",
+    "kind": "세미나",
+    "fields": [
+      "AI 반도체"
+    ],
+    "origin": "structured feed"
+  },
+  {
     "title": "Optica Online Industry Meeting on Next-Generation Datacenter Infrastructure",
     "source_url": "https://www.optica.org/events/webinar/2027/february/next-generation_datacenter_infrastructure/",
     "start": "2027-02-09",
@@ -10127,7 +10229,7 @@
   },
   {
     "title": "Committee Luncheon – SSCS Women in Circuits | ISSCC 2027",
-    "source_url": "https://sscs.ieee.org/events/category/women-in-circuits/",
+    "source_url": "https://sscs.ieee.org/event/committee-luncheon-sscs-women-in-circuits-isscc-2027/",
     "start": "2027-02-15",
     "end": "2027-02-15",
     "location": "San Francisco Marriott Marquis &#8211; Room: Pacific A/B, 780 Mission St, San Francisco, CA, United States",
@@ -10213,6 +10315,18 @@
       "과학기술 행사"
     ],
     "origin": "official page checked 2026-12-08"
+  },
+  {
+    "title": "Quantum Australia Conference",
+    "source_url": "https://www.ibm.com/quantum/events",
+    "start": "2027-02-17",
+    "end": "2027-02-19",
+    "location": "Sydney & Canberra, Australia",
+    "kind": "학회",
+    "fields": [
+      "양자컴퓨팅 / Quantum Computing"
+    ],
+    "origin": "structured feed"
   },
   {
     "title": "SEMICON Korea 2027",
