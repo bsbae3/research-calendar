@@ -8291,6 +8291,18 @@
     "origin": "structured feed"
   },
   {
+    "title": "OJ-SSCS Webinar: The Interconnect Bottleneck: Chiplet, 3D-IC, and Photonic Paths to Next-Generation Compute, Presented by Shenggao Li | SSCS January Technical Webinar",
+    "source_url": "https://sscs.ieee.org/events/category/upcoming-events/",
+    "start": "2027-01-13",
+    "end": "2027-01-13",
+    "location": "Online",
+    "kind": "세미나",
+    "fields": [
+      "AI 반도체"
+    ],
+    "origin": "structured feed"
+  },
+  {
     "title": "ICML 2027 — Abstract submission (AoE)",
     "start": "2027-01-14",
     "end": "2027-01-14",
@@ -10349,6 +10361,18 @@
   },
   {
     "title": "JxCDC Webinar: MATRIX Open-Source PDKs for Advanced DRAM Design and Pathfinding | SSCS February Technical Webinar",
+    "source_url": "https://sscs.ieee.org/events/category/upcoming-events/",
+    "start": "2027-02-04",
+    "end": "2027-02-04",
+    "location": "Online",
+    "kind": "세미나",
+    "fields": [
+      "AI 반도체"
+    ],
+    "origin": "structured feed"
+  },
+  {
+    "title": "JxCDC Webinar: MATRIX Open-Source PDKs for Advanced DRAM Design and Pathfinding, Presented by Shimeng Yu | SSCS February Technical Webinar",
     "source_url": "https://sscs.ieee.org/events/category/upcoming-events/",
     "start": "2027-02-04",
     "end": "2027-02-04",
