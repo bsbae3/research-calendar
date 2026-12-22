@@ -5767,6 +5767,19 @@
     "origin": "legacy V3.1 import — review source"
   },
   {
+    "title": "단국대학교(천안) 교육기자재(데스크톱(PC) 1종 59점) 구매",
+    "source_url": "https://dankook.ac.kr/home",
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "location": "",
+    "kind": "세미나",
+    "fields": [
+      "반도체 소자 및 공정"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-22 | 2026-12-22 단국대학교(천안) 교육기자재(데스크톱(PC) 1종 59점) 구매"
+  },
+  {
     "title": "바이오접합체 Linker-Payload 기술 및 사업화 전략 세미나 개최 안내",
     "source_url": "https://www.bioin.or.kr/EventEdc.do?bid=semina",
     "start": "2026-12-22",
@@ -5916,6 +5929,24 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "2026-12-23 ~  12-23 | 11945 예정 제30회 CLEVERcns 세미나 참가신청서 서울대학교병원 신경-정신질환 유효성평가센터 2026-12-23 ~  12-23 의생명연구원 6층 사이버랩"
+  },
+  {
+    "title": "IDEC — Vivado 기반의 FPGA 설계 실습 — 교육 신청 시작",
+    "start": "2026-12-24",
+    "end": "2026-12-24",
+    "location": "한양대, 대한민국",
+    "country": "대한민국",
+    "delivery": "온라인",
+    "kind": "교육 신청 시작",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-24",
+    "application_end": "2027-01-10"
   },
   {
     "title": "International Conference on Applied Physics and Materials Science (ICAPMS)",
@@ -8042,6 +8073,24 @@
     "application_end": "2027-01-10"
   },
   {
+    "title": "IDEC — Vivado 기반의 FPGA 설계 실습 — 교육 신청 마감",
+    "start": "2027-01-10",
+    "end": "2027-01-10",
+    "location": "한양대, 대한민국",
+    "country": "대한민국",
+    "delivery": "온라인",
+    "kind": "교육 신청 마감",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-24",
+    "application_end": "2027-01-10"
+  },
+  {
     "title": "Industry Strategy Symposium 2027",
     "source_url": "https://calendar.vlsi.kr/en/events/iss-2027/",
     "start": "2027-01-10",
@@ -8328,6 +8377,24 @@
     "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
     "origin": "IDEC official application table",
     "application_start": "2026-12-11",
+    "application_end": "2027-01-10"
+  },
+  {
+    "title": "IDEC — Vivado 기반의 FPGA 설계 실습",
+    "start": "2027-01-13",
+    "end": "2027-01-14",
+    "location": "한양대, 대한민국",
+    "country": "대한민국",
+    "delivery": "온라인",
+    "kind": "교육",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-24",
     "application_end": "2027-01-10"
   },
   {
@@ -9131,6 +9198,19 @@
       "양자컴퓨팅 / Quantum Computing"
     ],
     "origin": "structured feed"
+  },
+  {
+    "title": "[행사/세미나]\n\t\t\t\t제4회 성균관대학교 동아시아학술원 연구기관 공동학술회의(2027.01.19)",
+    "source_url": "https://www.skku.edu/skku/index.do",
+    "start": "2027-01-19",
+    "end": "2027-01-19",
+    "location": "",
+    "kind": "세미나",
+    "fields": [
+      "반도체 소자 및 공정"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2027.01.19 | [행사/세미나]\n\t\t\t\t제4회 성균관대학교 동아시아학술원 연구기관 공동학술회의(2027.01.19) 12.22"
   },
   {
     "title": "ICGHIT 2027",
