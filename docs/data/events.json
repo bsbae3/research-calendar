@@ -6256,6 +6256,19 @@
     "evidence": "December 24, 2026 | December 24, 2026 International Conference on Systems and Software Engineering (ICSSE) - Istanbul, Turkey"
   },
   {
+    "title": "사범대학 한문교육과 학사조교 채용 공고(3월 임용)",
+    "source_url": "https://dankook.ac.kr/home",
+    "start": "2026-12-24",
+    "end": "2026-12-24",
+    "location": "",
+    "kind": "세미나",
+    "fields": [
+      "반도체 소자 및 공정"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-24 | 2026-12-24 사범대학 한문교육과 학사조교 채용 공고(3월 임용)"
+  },
+  {
     "title": "2026年12月25日 理化学研究所高校生見学会",
     "source_url": "https://www.riken.jp/",
     "start": "2026-12-25",
@@ -6441,6 +6454,24 @@
     "origin": "IDEC official application table",
     "application_start": "2026-12-07",
     "application_end": "2026-12-29"
+  },
+  {
+    "title": "IDEC — Flash ADC 이론 및 실습 — 교육 신청 시작",
+    "start": "2026-12-30",
+    "end": "2026-12-30",
+    "location": "전남대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면\t\t\t\t\t\t & \t\t\t\t\t\t온라인",
+    "kind": "교육 신청 시작",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-30",
+    "application_end": "2027-01-26"
   },
   {
     "title": "IDEC — 집적회로 기초 실무교육(full custom IC 설계_Layout) — 교육 신청 마감",
@@ -7425,6 +7456,24 @@
     "origin": "IDEC official application table",
     "application_start": "2026-12-13",
     "application_end": "2026-12-31"
+  },
+  {
+    "title": "IDEC — TI SAR ADC 설계 실습 — 교육 신청 시작",
+    "start": "2027-01-04",
+    "end": "2027-01-04",
+    "location": "전남대-아카데미, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면\t\t\t\t\t\t & \t\t\t\t\t\t온라인",
+    "kind": "교육 신청 시작",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/lst2/?type=lst2",
+    "origin": "IDEC official application table",
+    "application_start": "2027-01-04",
+    "application_end": "2027-01-29"
   },
   {
     "title": "IDEC — [Siemens-Tessent] 실습 중심 메모리 테스트 구현 및 검증 프로세스 — 교육 신청 시작",
@@ -10223,6 +10272,24 @@
     "application_end": "2027-01-21"
   },
   {
+    "title": "IDEC — Flash ADC 이론 및 실습 — 교육 신청 마감",
+    "start": "2027-01-26",
+    "end": "2027-01-26",
+    "location": "전남대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면\t\t\t\t\t\t & \t\t\t\t\t\t온라인",
+    "kind": "교육 신청 마감",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-30",
+    "application_end": "2027-01-26"
+  },
+  {
     "title": "KCS 2027 — The 34th Korean Conference on Semiconductors",
     "source_url": "https://calendar.vlsi.kr/events/kcs-2027/",
     "start": "2027-01-26",
@@ -10564,6 +10631,24 @@
     "evidence": "2027.01.29~2027.01.29 | 1월 2027.01.29~2027.01.29 제19회 대한암학회 동계 워크샵 대한암학회"
   },
   {
+    "title": "IDEC — TI SAR ADC 설계 실습 — 교육 신청 마감",
+    "start": "2027-01-29",
+    "end": "2027-01-29",
+    "location": "전남대-아카데미, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면\t\t\t\t\t\t & \t\t\t\t\t\t온라인",
+    "kind": "교육 신청 마감",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/lst2/?type=lst2",
+    "origin": "IDEC official application table",
+    "application_start": "2027-01-04",
+    "application_end": "2027-01-29"
+  },
+  {
     "title": "제19회 대한암학회 동계 워크샵",
     "source_url": "https://www.bioin.or.kr/EventEdc.do?bid=semina",
     "start": "2027-01-29",
@@ -10650,6 +10735,24 @@
     "origin": "official page checked 2026-11-26"
   },
   {
+    "title": "IDEC — Flash ADC 이론 및 실습",
+    "start": "2027-02-01",
+    "end": "2027-02-02",
+    "location": "전남대, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면\t\t\t\t\t\t & \t\t\t\t\t\t온라인",
+    "kind": "교육",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/list/?type=list",
+    "origin": "IDEC official application table",
+    "application_start": "2026-12-30",
+    "application_end": "2027-01-26"
+  },
+  {
     "title": "IDEC — [Siemens-Tessent] 실습 중심 메모리 테스트 구현 및 검증 프로세스",
     "start": "2027-02-01",
     "end": "2027-02-02",
@@ -10704,6 +10807,24 @@
       "Computer Science"
     ],
     "origin": "labelled aggregator structured candidate — review source"
+  },
+  {
+    "title": "IDEC — TI SAR ADC 설계 실습",
+    "start": "2027-02-03",
+    "end": "2027-02-05",
+    "location": "전남대-아카데미, 대한민국",
+    "country": "대한민국",
+    "delivery": "대면\t\t\t\t\t\t & \t\t\t\t\t\t온라인",
+    "kind": "교육",
+    "fields": [
+      "반도체 소자 및 공정",
+      "TFT 집적회로"
+    ],
+    "organizer": "IDEC",
+    "source_url": "https://www.idec.or.kr/edu/apply/lst2/?type=lst2",
+    "origin": "IDEC official application table",
+    "application_start": "2027-01-04",
+    "application_end": "2027-01-29"
   },
   {
     "title": "Intelligent Automation Conference Global",
