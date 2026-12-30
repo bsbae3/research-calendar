@@ -6607,6 +6607,27 @@
     "evidence": "2026-12-29 | 포토뉴스 경북대신문, ‘2026 세명 대학언론상’ 본상 최우수상 수상 경북대신문 기자 김동준, 공다연, 김휘래, 류현정, 유준상 등 5명은 12월 23일 세명대학교 학술관에서 열린 ‘2026 세명 대학언론상’ 시상식에서 본상 부문 최우수상을 수상했다. 2026-12-29"
   },
   {
+    "title": "2026-12-30 조선일보 새글 주사 한 번으로 몸속 유전자 고친다… 간 넘어 골수까지 유전병 환자의 세포를 몸 밖으로 꺼내지 않고, 주사 한 방으로 몸속 유전자를 고치는 치료법이 개발되고 있다. 미국 바이오 기업 테세라 테라퓨틱스는 이달 미국 혈액학회에서 겸상적혈구병 치료 후보 물질의 원숭이 실험 결과를 발표했다. 겸상적혈구병은 DNA 글자 하나가 잘못",
+    "source_url": "https://www.bioin.or.kr/index.do",
+    "start": "2026-12-30",
+    "end": "2026-12-30",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-30 | 2026-12-30 조선일보 새글 주사 한 번으로 몸속 유전자 고친다… 간 넘어 골수까지 유전병 환자의 세포를 몸 밖으로 꺼내지 않고, 주사 한 방으로 몸속 유전자를 고치는 치료법이 개발되고 있다. 미국 바이오 기업 테세라 테라퓨틱스는 이달 미국 혈액학회에서 겸상적혈구병 치료 후보 물질의 원숭이 실험 결과를 발표했다. 겸상적혈구병은 DNA 글자 하나가 잘못"
+  },
+  {
     "title": "IDEC — Flash ADC 이론 및 실습 — 교육 신청 시작",
     "start": "2026-12-30",
     "end": "2026-12-30",
@@ -7502,6 +7523,32 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "December 30, 2026 | December 30, 2026 International Conference on Ultrasonics (ICU) - Vienna, Austria"
+  },
+  {
+    "title": "세미나 양자정보연구지원센터 2027 양자정보특강 개최 안내 2026-12-30 1",
+    "source_url": "https://qcenter.kr/community/notice",
+    "start": "2026-12-30",
+    "end": "2026-12-30",
+    "location": "",
+    "kind": "세미나",
+    "fields": [
+      "양자컴퓨팅 / Quantum Computing"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-30 | 세미나 양자정보연구지원센터 2027 양자정보특강 개최 안내 2026-12-30 1"
+  },
+  {
+    "title": "세미나 양자정보연구지원센터 2027 양자정보특강 개최 안내 2026-12-30 1",
+    "source_url": "https://www.qcenter.kr/community/notice",
+    "start": "2026-12-30",
+    "end": "2026-12-30",
+    "location": "",
+    "kind": "교육",
+    "fields": [
+      "양자컴퓨팅 / Quantum Computing"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-30 | 세미나 양자정보연구지원센터 2027 양자정보특강 개최 안내 2026-12-30 1"
   },
   {
     "title": "IDEC — Standard Cell Based Design (RTL-to-GDSII) — 교육 신청 마감",
@@ -11312,6 +11359,27 @@
     "origin": "official page checked 2026-11-26"
   },
   {
+    "title": "2월 2027.02.01~2027.02.02 [KOGO] 2027 제23회 한국유전체학회 동계워크샵 한국유전체학회",
+    "source_url": "https://www.bioin.or.kr/index.do",
+    "start": "2027-02-01",
+    "end": "2027-02-02",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2027.02.01~2027.02.02 | 2월 2027.02.01~2027.02.02 [KOGO] 2027 제23회 한국유전체학회 동계워크샵 한국유전체학회"
+  },
+  {
     "title": "IDEC — Flash ADC 이론 및 실습",
     "start": "2027-02-01",
     "end": "2027-02-02",
@@ -14067,6 +14135,26 @@
     ],
     "origin": "labelled multi-source candidate — review source",
     "evidence": "2027.03.25~2027.03.27 | 3월 2027.03.25~2027.03.27 대한혈액학회 ICKSH 2027 대한혈액학회"
+  },
+  {
+    "title": "Health & Clinical Nutrition Conference",
+    "source_url": "https://conferenceindex.org/event/health-clinical-nutrition-conference-2027-march-amman-jo",
+    "start": "2027-03-25",
+    "end": "2027-03-27",
+    "location": "Amman, Hashemite Kingdom of Jordan, Amman, Hashemite Kingdom of Jordan",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled aggregator structured candidate — review source"
   },
   {
     "title": "International Conference on Biological and Medical Sciences (ICBMS)",
@@ -17566,6 +17654,26 @@
     "start": "2027-11-29",
     "end": "2027-11-30",
     "location": "Dubai, United Arab Emirates, Dubai, United Arab Emirates",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled aggregator structured candidate — review source"
+  },
+  {
+    "title": "Annual Congress on Nanotechnology & Materials Science",
+    "source_url": "https://conferenceindex.org/event/annual-congress-on-nanotechnology-materials-science-2027-december-slough-gb",
+    "start": "2027-12-02",
+    "end": "2027-12-03",
+    "location": "Slough, United Kingdom, Slough, United Kingdom",
     "kind": "학회",
     "fields": [
       "TFT / Oxide TFT",
