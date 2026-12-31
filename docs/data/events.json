@@ -7657,6 +7657,27 @@
     "evidence": "2026-12-31 | 2026-12-31 2026년 인문사회 융합인재양성사업(HUSS) 글로벌·문화 컨소시엄 동계 워크숍 운영 용역"
   },
   {
+    "title": "2027년 의료기기 글로벌 교육훈련 지원사업 모집 공고",
+    "source_url": "https://www.bioin.or.kr/board.do?bid=notice&cmd=list&cPage=1&cate1=all&cate2=all2&s_str=&sdate=2026/10/01&edate=2028/12/31&listCnt=15",
+    "start": "2026-12-31",
+    "end": "2027-01-29",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-31 ~ 2027-01-29 | 125 진행 2027년 의료기기 글로벌 교육훈련 지원사업 모집 공고 한국보건산업진흥원 2026-12-31 ~ 2027-01-29 96"
+  },
+  {
     "title": "2027년 의료기기 글로벌 교육훈련 지원사업 모집 공고 새글",
     "source_url": "https://www.bioin.or.kr/board.do?bid=notice&cmd=list&cPage=1&cate1=all&cate2=all2&s_str=&sdate=2026/01/01&edate=2027/12/31&listCnt=15",
     "start": "2026-12-31",
@@ -7730,6 +7751,19 @@
     "origin": "IDEC official application table",
     "application_start": "2026-12-07",
     "application_end": "2026-12-31"
+  },
+  {
+    "title": "제4회 동양학연구원 국내학술심포지엄: 한국 사상사와 지식의 재해석 —문헌·번역·분류—",
+    "source_url": "https://dankook.ac.kr/home",
+    "start": "2026-12-31",
+    "end": "2026-12-31",
+    "location": "",
+    "kind": "세미나",
+    "fields": [
+      "반도체 소자 및 공정"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2026-12-31 | 2026-12-31 제4회 동양학연구원 국내학술심포지엄: 한국 사상사와 지식의 재해석 —문헌·번역·분류—"
   },
   {
     "title": "1월 2027.01.01~2027.01.30 [의약품 개발 전주기 이해] 연구개발(R&D) 기본교육 한국제약바이오협회 제약바이오아카데미",
