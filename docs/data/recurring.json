@@ -1,21 +1,5 @@
 [
   {
-    "title": "IEDM 2026",
-    "month": "2026-12",
-    "source_url": "https://ieee-iedm.org/",
-    "field": "반도체 소자 및 공정",
-    "status": "예상 개최 월 · 공식 날짜 미확정",
-    "location": ""
-  },
-  {
-    "title": "NeurIPS 2026",
-    "month": "2026-12",
-    "source_url": "https://neurips.cc/",
-    "field": "AI 반도체",
-    "status": "예상 개최 월 · 공식 날짜 미확정",
-    "location": ""
-  },
-  {
     "title": "IMID 2027",
     "month": "2027-08",
     "source_url": "https://www.imid.or.kr/",
