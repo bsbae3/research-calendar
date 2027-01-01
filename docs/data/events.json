@@ -11845,6 +11845,27 @@
     "evidence": "January 28, 2027 | January 28, 2027 International Conference on Telecommunications and Data Communications (ICTDC) - Bengaluru, India"
   },
   {
+    "title": "메타브랜딩 네이밍교육",
+    "source_url": "https://event-us.kr/search?category=%EB%A7%88%EC%BC%80%ED%8C%85&order=score&date=%EB%AA%A8%EB%93%A0%EB%82%A0&page=1",
+    "start": "2027-01-28",
+    "end": "2027-01-28",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "TFT / Oxide TFT",
+      "LCD / OLED / Display",
+      "반도체 소자 및 공정",
+      "TFT 집적회로",
+      "AI 반도체",
+      "Micro LED / AR / VR",
+      "소재 및 나노 기술",
+      "센서",
+      "Computer Science"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "2027년 1월 28일 | 2027년 1월 28일(목) 서울 중구 메타브랜딩 네이밍교육"
+  },
+  {
     "title": "1월 2027.01.29~2027.01.29 제19회 대한암학회 동계 워크샵 대한암학회",
     "source_url": "https://www.bioin.or.kr/index.do",
     "start": "2027-01-29",
@@ -12970,6 +12991,19 @@
       "TFT 집적회로"
     ],
     "origin": "manual import"
+  },
+  {
+    "title": "Young Professionals & Students Mentoring & Networking Session | ISSCC 2027",
+    "source_url": "https://sscs.ieee.org/events/category/young-professionals/",
+    "start": "2027-02-16",
+    "end": "2027-02-16",
+    "location": "",
+    "kind": "학회",
+    "fields": [
+      "AI 반도체"
+    ],
+    "origin": "labelled multi-source candidate — review source",
+    "evidence": "February 16, 2027 | Young Professionals & Students Mentoring & Networking Session | ISSCC 2027 16 February @ 6:00 pm – 8:00 pm PST IEEE International Solid-State  Circuits Conference (ISSCC) San Francisco Marriott Marquis - Room: Foothill E 780 Mission Street, San Francisco, CA, United States In conjunction with ISSCC 2027, the IEEE SSCS Young Professionals committee "
   },
   {
     "title": "Young Professionals &#038; Students Mentoring &#038; Networking Session | ISSCC 2027",
